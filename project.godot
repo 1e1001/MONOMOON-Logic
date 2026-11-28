@@ -14,6 +14,11 @@ config/name="MONOMOON Logic"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
+[global_group]
+
+Events=""
+Regions=""
+
 [physics]
 
 3d/physics_engine="Jolt Physics"

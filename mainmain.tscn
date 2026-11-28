@@ -111,7 +111,7 @@ metadata/_custom_type_script = "uid://dsh5g2ydiho11"
 
 [sub_resource type="Resource" id="Resource_021r8"]
 script = ExtResource("13_iaru6")
-item_names = Array[String](["Lyre", "Directional Blocks"])
+item_names = Array[String](["Pulleys", "ButtonPulleyAboveDen"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_vbsug"]
@@ -211,6 +211,9 @@ metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
+
+[node name="Map" parent="." index="1" unique_id=930682606]
+visible = false
 
 [node name="Subregions" type="Node2D" parent="." index="3" unique_id=901554257]
 
@@ -639,6 +642,14 @@ connection_name = "GladeEast -> GladeEastBeforeDenEntrance"
 connects_to = NodePath("../../GladeEastBeforeDenEntrance")
 rule = SubResource("Resource_dhjsk")
 
+[node name="ToGladeEastAboveDen" parent="Subregions/GladeEast" index="2" unique_id=1376426439 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(11, -42)
+rotation = 4.712389
+connection_name = "GladeEast -> GladeEastAboveDen"
+connects_to = NodePath("../../GladeEastAboveDen")
+rule = SubResource("Resource_021r8")
+
 [node name="GladeEastBeforeDenEntrance" parent="Subregions" index="13" unique_id=1049755723 instance=ExtResource("2_kv4ac")]
 position = Vector2(2489, 342)
 color = Color(1, 0, 1, 0.41960785)
@@ -702,10 +713,23 @@ polygon = PackedVector2Array(-171, -37, -164, -37, -164, -22, -154, -22, -130, -
 uv = PackedVector2Array(-171, -37, -92, -28, -105, 7, -171, 0)
 metadata/_edit_lock_ = true
 
-[node name="ButtonPulleyAboveDen" parent="Subregions/GladeEastAboveDen" index="0" unique_id=231400761 instance=ExtResource("8_q0n7l")]
-position = Vector2(-150, -16)
+[node name="Quill21;14" parent="Subregions/GladeEastAboveDen" index="0" unique_id=138633929 instance=ExtResource("4_3a20b")]
+position = Vector2(-41, -37)
+texture = ExtResource("6_3a20b")
+location_name = "Glade Quill (21,14)"
+location_id = 2001
 
-[node name="ToGladeEast" parent="Subregions/GladeEastAboveDen" index="1" unique_id=115442405 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="Checkpoint22;14" parent="Subregions/GladeEastAboveDen" index="1" unique_id=763249769 instance=ExtResource("4_3a20b")]
+position = Vector2(47, -43)
+texture = ExtResource("5_v3fto")
+location_name = "Glade Checkpoint (22,14)"
+location_id = 10055
+
+[node name="ButtonPulleyAboveDen" parent="Subregions/GladeEastAboveDen" index="2" unique_id=231400761 instance=ExtResource("8_q0n7l")]
+position = Vector2(-150, -16)
+event_name = "ButtonPulleyAboveDen"
+
+[node name="ToGladeEast" parent="Subregions/GladeEastAboveDen" index="3" unique_id=115442405 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(-183, -4)
 rotation = 2.3561945

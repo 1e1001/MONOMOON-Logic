@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="1_ruury"]
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="1_wi3ac"]
 
-[node name="Event" type="Sprite2D" unique_id=660489408]
+[node name="Event" type="Sprite2D" unique_id=660489408 groups=["Events"]]
 z_index = 1
 texture_filter = 1
 texture = ExtResource("1_ruury")
