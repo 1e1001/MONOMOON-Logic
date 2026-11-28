@@ -111,7 +111,7 @@ metadata/_custom_type_script = "uid://dsh5g2ydiho11"
 
 [sub_resource type="Resource" id="Resource_021r8"]
 script = ExtResource("13_iaru6")
-item_names = Array[String](["Lyre", "DirectionalBlocks"])
+item_names = Array[String](["Lyre", "Directional Blocks"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_vbsug"]
@@ -131,7 +131,7 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_5rkah"]
 script = ExtResource("13_iaru6")
-item_names = Array[String](["MovablePlatforms", "BoxCrabs", "BouncyFlowers"])
+item_names = Array[String](["Rail Platforms", "Box Crabs", "Bouncy Flowers"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_jw7f1"]
@@ -156,7 +156,7 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_spdr1"]
 script = ExtResource("13_iaru6")
-item_names = Array[String](["MovablePlatforms", "ProgressiveAcornsSquirrels", "BubblePumps"])
+item_names = Array[String](["Rail Platforms", "Progressive Acorns+Squirrels", "Bubble Pumps"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_xs3j2"]
@@ -171,7 +171,7 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_ta4lk"]
 script = ExtResource("9_o4lsl")
-item = "MoonlightPlatforms"
+item = "Moonlight Platforms"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_xsutu"]
@@ -186,7 +186,7 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_5u6qc"]
 script = ExtResource("9_o4lsl")
-item = "MoonlightPlatforms"
+item = "Moonlight Platforms"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5v5oc"]
@@ -195,12 +195,12 @@ region = Rect2(20, 0, 15, 0)
 
 [sub_resource type="Resource" id="Resource_33a8q"]
 script = ExtResource("9_o4lsl")
-item = "AbilitySelfInfusion"
+item = "Ability: Self Infusion"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_yqmwg"]
 script = ExtResource("9_o4lsl")
-item = "MoonFragment"
+item = "Moon Fragments"
 count = 4
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
@@ -852,7 +852,7 @@ rule = SubResource("Resource_33a8q")
 
 [node name="CastleSpirePeak" parent="Subregions" index="25" unique_id=1010679264 instance=ExtResource("2_kv4ac")]
 color = Color(0.16862746, 0.101960786, 1, 0.41960785)
-polygon = PackedVector2Array(1777, 2, 1778, 65, 1937, 66, 1937, 90, 1998, 90, 1997, 80, 2020, 55, 2035, 55, 2035, 1, 1875, 1, 1875, 40, 1847, 40, 1847, 1)
+polygon = PackedVector2Array(1777, 2, 1778, 65, 1937, 66, 1937, 90, 1983.9775, 90.000015, 1998, 90, 1997, 80, 2020, 55, 2035, 55, 2035, 1, 1875, 1, 1875, 40, 1847, 40, 1847, 1)
 
 [node name="Fix Moon Reward" parent="Subregions/CastleSpirePeak" index="0" unique_id=1208229117 instance=ExtResource("4_3a20b")]
 position = Vector2(1968, 19)
