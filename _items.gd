@@ -75,5 +75,25 @@ enum Item {
 	PipeLevers,
 	SwingingHammers,
 	Mech,
-	Braziers
+	Braziers,
+	
+	WindBlowers = 11000,
+	BoxCrabs,
+	Grabbers,
+	Moles,
+	Porcupines,
+	Frogs,
+	Bumpers,
+	Grapplers,
+	Armadillos,
+	Goats,
+	LilyBads,
+	Worms,
+	
+	AbilityDizzy = 12000,
+	AbilitySleep,
+	AbilityRoll,
+	AbilitySelfInfusion,
+	AbilityFrameLocking,
+	AbilityMoonSeparation
 }
