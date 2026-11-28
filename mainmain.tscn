@@ -154,6 +154,41 @@ script = ExtResource("9_o4lsl")
 item = "Pulleys"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
+[sub_resource type="Resource" id="Resource_xxl2e"]
+script = ExtResource("12_hhja0")
+item_names = Array[String](["Ability: Self Infusion", "Ability: Frame Locking"])
+metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
+
+[sub_resource type="Resource" id="Resource_qs5c0"]
+script = ExtResource("9_o4lsl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_5eo21"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Sky Emblem", "Sea Emblem", "Earth Emblem", "Crown Emblem"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_bmbm8"]
+script = ExtResource("9_o4lsl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_i7rp7"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_5v5oc"]
+script = ExtResource("9_o4lsl")
+item = "Bouncy Flowers"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_gnug1"]
+script = ExtResource("12_hhja0")
+item_names = Array[String](["Ability: Self Infusion", "Pulleys"])
+metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
+
 [sub_resource type="Resource" id="Resource_spdr1"]
 script = ExtResource("13_iaru6")
 item_names = Array[String](["Rail Platforms", "Progressive Acorns+Squirrels", "Bubble Pumps"])
@@ -686,12 +721,32 @@ connection_name = "GladeEastBeforeDenEntrance -> GladeEastAboveDen"
 connects_to = NodePath("../../GladeEastAboveDen")
 rule = SubResource("Resource_d8f0l")
 
+[node name="ToSkyRuinsEntrance" parent="Subregions/GladeEastBeforeDenEntrance" index="3" unique_id=1540965228 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-275, -11)
+scale = Vector2(-1, -1)
+connection_name = "GladeEastBeforeDenEntrance -> SkyRuinsEntrance"
+connects_to = NodePath("../../SkyRuinsEntrance")
+rule = SubResource("Resource_xxl2e")
+
 [node name="GladeEastCastleQuill" parent="Subregions" index="14" unique_id=1908397195 instance=ExtResource("2_kv4ac")]
 position = Vector2(2288, 345)
 color = Color(1, 1, 0, 0.41960785)
 polygon = PackedVector2Array(-201, -61, -160, -61, -156, -57, -150, -57, -146, -53, -146, -44, -163, -44, -173, -34, -173, -26, -181, -26, -186, -21, -186, -16, -201, -16)
 uv = PackedVector2Array(-201, -61, -126, -53, -140, -19, -222, -30)
 metadata/_edit_lock_ = true
+
+[node name="Location" parent="Subregions/GladeEastCastleQuill" index="0" unique_id=924290069 instance=ExtResource("4_3a20b")]
+position = Vector2(-157, -50)
+texture = ExtResource("6_3a20b")
+location_name = "Glade Quill (18,14)"
+location_id = 2000
+
+[node name="ToSkyRuinsEntrance" parent="Subregions/GladeEastCastleQuill" index="1" unique_id=1762949559 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-143, -49)
+connection_name = "GladeEastCastleQuill -> SkyRuinsEntrance"
+connects_to = NodePath("../../SkyRuinsEntrance")
 
 [node name="GladeEastBottomLeftSkyRuins" parent="Subregions" index="15" unique_id=425047784 instance=ExtResource("2_kv4ac")]
 position = Vector2(2546, 312)
@@ -707,12 +762,60 @@ scale = Vector2(-1, -1)
 connection_name = "GladeEastBottomLeftSkyRuins -> GladeEastBeforeDenEntrance"
 connects_to = NodePath("../../GladeEastBeforeDenEntrance")
 
+[node name="ToGladeLeftSkyRuins" parent="Subregions/GladeEastBottomLeftSkyRuins" index="1" unique_id=1693668977 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(-187, -61)
+rotation = 4.712389
+connection_name = "GladeEastBottomLeftSkyRuins -> GladeLeftSkyRuins"
+connects_to = NodePath("../../GladeLeftSkyRuins")
+rule = SubResource("Resource_qs5c0")
+
 [node name="SkyRuinsEntrance" parent="Subregions" index="16" unique_id=79369077 instance=ExtResource("2_kv4ac")]
 position = Vector2(2369, 251)
 color = Color(1, 0, 0, 0.41960785)
 polygon = PackedVector2Array(-281, -42, -54, -42, -54, 2, -82, 2, -88, 8, -207, 9, -214, 2, -232, 2, -236, 6, -231, 6, -231, 13, -220, 24, -213, 24, -207, 30, -190, 30, -184, 24, -143, 24, -143, 50, -178, 50, -184, 56, -202, 56, -208, 62, -219, 62, -224, 67, -207, 84, -202, 84, -190, 72, -184, 72, -178, 66, -160, 66, -155, 62, -155, 86, -178, 86, -190, 98, -196, 98, -202, 92, -214, 92, -232, 75, -239, 75, -239, 60, -231, 60, -227, 56, -227, 41, -220, 48, -189, 48, -184, 43, -179, 43, -184, 38, -214, 38, -226, 26, -232, 26, -256, 2, -281, 2)
 uv = PackedVector2Array(-185, -42, -124, -37, -124, 6, -204, 13)
 metadata/_edit_lock_ = true
+
+[node name="Checkpoint19;14" parent="Subregions/SkyRuinsEntrance" index="0" unique_id=1449057753 instance=ExtResource("4_3a20b")]
+position = Vector2(-162, 45)
+texture = ExtResource("5_v3fto")
+location_name = "Glade Checkpoint (19,14)"
+location_id = 10003
+
+[node name="AcquireAllEmblems" parent="Subregions/SkyRuinsEntrance" index="1" unique_id=1107142503 instance=ExtResource("8_q0n7l")]
+position = Vector2(-143, -15)
+rule = SubResource("Resource_5eo21")
+
+[node name="ToGladeLeftSkyRuins" parent="Subregions/SkyRuinsEntrance" index="2" unique_id=224432442 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(-43, -25)
+connection_name = "SkyRuinsEntrance -> GladeLeftSkyRuins"
+connects_to = NodePath("../../GladeLeftSkyRuins")
+rule = SubResource("Resource_bmbm8")
+
+[node name="ToGladeEastBottomLeftSkyRuins" parent="Subregions/SkyRuinsEntrance" index="3" unique_id=1495213158 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-50, -1)
+rotation = 1.5707964
+connection_name = "SkyRuinsEntrance -> GladeEastBottomLeftSkyRuins"
+connects_to = NodePath("../../GladeEastBottomLeftSkyRuins")
+
+[node name="ToGladeEastBeforeDenEntrance" parent="Subregions/SkyRuinsEntrance" index="4" unique_id=87512848 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+self_modulate = Color(1, 0, 1, 1)
+position = Vector2(-135, 42)
+rotation = 1.5707964
+connection_name = "SkyRuinsLeft -> GladeEastBeforeDenEntrance"
+connects_to = NodePath("../../GladeEastBeforeDenEntrance")
+
+[node name="ToGladeEastCastleQuill" parent="Subregions/SkyRuinsEntrance" index="5" unique_id=643196528 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "Technically this is via GladeEast, but you cannot trigger the pulley unless you are in SkyRuinsEntrance"
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-249, 69)
+scale = Vector2(-1, -1)
+connection_name = "SkyRuinsEntrance -> GladeEastCastleQuill"
+connects_to = NodePath("../../GladeEastCastleQuill")
+rule = SubResource("Resource_i7rp7")
 
 [node name="GladeEastAboveDen" parent="Subregions" index="17" unique_id=1753713167 instance=ExtResource("2_kv4ac")]
 position = Vector2(2501, 357)
@@ -744,11 +847,50 @@ rotation = 2.3561945
 connection_name = "GladeEastAboveDen -> GladeEast"
 connects_to = NodePath("../../GladeEast")
 
+[node name="ToGladeEastBouncyFlowers" parent="Subregions/GladeEastAboveDen" index="4" unique_id=115613765 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(1, 1, 0, 1)
+position = Vector2(85, -63)
+connection_name = "GladeEastAboveDen -> GladeEastBouncyFlowers"
+connects_to = NodePath("../../GladeEastBouncyFlowers")
+rule = SubResource("Resource_5v5oc")
+
 [node name="GladeLeftSkyRuins" parent="Subregions" index="18" unique_id=1384642516 instance=ExtResource("2_kv4ac")]
 position = Vector2(2599, 264)
 color = Color(0, 1, 1, 0.41960785)
 polygon = PackedVector2Array(-246, -67, -222, -67, -208, -53, -208, -41, -204, -37, -180, -37, -175, -42, -157, -42, -157, -11, -174, -11, -192, -29, -210, -29, -216, -23, -246, -23)
 uv = PackedVector2Array(-235, -65, -184, -57, -199, -23, -246, -31)
+metadata/_edit_lock_ = true
+
+[node name="ToGladeEastAboveDen" parent="Subregions/GladeLeftSkyRuins" index="0" unique_id=1686474110 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(-157, -4)
+rotation = 1.5707964
+connection_name = "GladeLeftSkyRuins -> GladeEastAboveDen"
+connects_to = NodePath("../../GladeEastAboveDen")
+
+[node name="ToGladeEastBottomLeftSkyRuins" parent="Subregions/GladeLeftSkyRuins" index="1" unique_id=2048189733 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-257, -14)
+rotation = 1.5707964
+connection_name = "GladeLeftSkyRuins -> GladeEastBottomLeftSkyRuins"
+connects_to = NodePath("../../GladeEastBottomLeftSkyRuins")
+
+[node name="ToSkyRuinsEntrance" parent="Subregions/GladeLeftSkyRuins" index="2" unique_id=179215610 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+editor_description = "Free with a slide jump"
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-257, -31)
+scale = Vector2(-1, -1)
+connection_name = "GladeLeftSkyRuins -> SkyRuinsEntrance"
+connects_to = NodePath("../../SkyRuinsEntrance")
+rule = SubResource("Resource_gnug1")
+
+[node name="Label" type="Label" parent="Subregions/GladeLeftSkyRuins/ToSkyRuinsEntrance" index="0" unique_id=2093219988]
+offset_left = 5.0
+offset_top = 12.0
+offset_right = 45.0
+offset_bottom = 35.0
+rotation = 3.1415927
+text = "!"
 metadata/_edit_lock_ = true
 
 [node name="GladeEastBouncyFlowers" parent="Subregions" index="19" unique_id=2067796559 instance=ExtResource("2_kv4ac")]
@@ -758,9 +900,17 @@ polygon = PackedVector2Array(-13, 20, -13, -17, -7, -23, -13, -29, -18, -34, -24
 uv = PackedVector2Array(-163, -62, -71, -35, -83, 2, -179, 2)
 metadata/_edit_lock_ = true
 
+[node name="ToGladeEastAboveDen" parent="Subregions/GladeEastBouncyFlowers" index="0" unique_id=957689255 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(-12, 18)
+scale = Vector2(-1, -1)
+connection_name = "GladeEastBouncyFlowers -> GladeEastAboveDen"
+connects_to = NodePath("../../GladeEastAboveDen")
+
 [node name="GreenhouseTop" parent="Subregions" index="20" unique_id=1214492833 instance=ExtResource("2_kv4ac")]
 color = Color(0, 0.6156863, 1, 0.41960785)
 polygon = PackedVector2Array(1488, 87, 1488, 79, 1477, 79, 1461, 60, 1445, 59, 1444, 12, 1451, 4, 1518, 4, 1526, 14, 1526, 23, 1519, 27, 1518, 36, 1535, 35, 1534, 24, 1554, 24, 1555, 88, 1507.3438, 87.28873)
+metadata/_edit_lock_ = true
 
 [node name="ToGreenhouseBottom" parent="Subregions/GreenhouseTop" index="0" unique_id=984331789 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0, 1, 0, 1)
@@ -785,6 +935,7 @@ rule = SubResource("Resource_spdr1")
 [node name="CastleSpirePostGreenhouse" parent="Subregions" index="21" unique_id=1148314488 instance=ExtResource("2_kv4ac")]
 color = Color(0.30588236, 0.47843137, 1, 0.41960785)
 polygon = PackedVector2Array(1555, 76, 1555, 88, 1626, 88, 1626, 84, 1644, 84, 1644, 90, 1668, 90, 1668, 78, 1653, 78, 1653, 72, 1644, 72, 1644, 78, 1636, 78, 1631, 72, 1614, 72, 1610, 78, 1593, 78, 1590, 72, 1584, 72, 1581, 77)
+metadata/_edit_lock_ = true
 
 [node name="ToGreenhouseBottom" parent="Subregions/CastleSpirePostGreenhouse" index="0" unique_id=476188074 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0, 1, 0, 1)
@@ -803,6 +954,7 @@ rule = SubResource("Resource_xs3j2")
 [node name="CastleSpireSternumLeft" parent="Subregions" index="22" unique_id=87367965 instance=ExtResource("2_kv4ac")]
 color = Color(1, 0, 0.18431373, 0.41960785)
 polygon = PackedVector2Array(1668, 78, 1668, 90, 1725, 90, 1752, 119, 1782, 120, 1782, 128, 1773, 138, 1746, 137, 1746, 143, 1849, 143, 1848, 75, 1757, 75, 1758, 101, 1743, 101, 1727, 84, 1701, 84, 1696, 78)
+metadata/_edit_lock_ = true
 
 [node name="ToCastleSpirePostGreenhouse" parent="Subregions/CastleSpireSternumLeft" index="0" unique_id=2129453567 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0.30588236, 0.47843137, 1, 1)
@@ -837,6 +989,7 @@ rule = SubResource("Resource_xsutu")
 [node name="CastleSpirePeakLeft" parent="Subregions" index="23" unique_id=454494606 instance=ExtResource("2_kv4ac")]
 color = Color(1, 1, 0.15686275, 0.41960785)
 polygon = PackedVector2Array(1757, 84, 1746, 85, 1726, 61, 1708, 60, 1707, 2, 1777, 1, 1778, 57, 1788, 70, 1788, 74, 1757, 74)
+metadata/_edit_lock_ = true
 
 [node name="Checkpoint15;18" parent="Subregions/CastleSpirePeakLeft" index="0" unique_id=831592008 instance=ExtResource("4_3a20b")]
 position = Vector2(1718, 47)
@@ -868,6 +1021,7 @@ rule = SubResource("Resource_5u6qc")
 [node name="CastleSpireOrb" parent="Subregions" index="24" unique_id=841940354 instance=ExtResource("2_kv4ac")]
 color = Color(1, 1, 1, 0.41960785)
 polygon = PackedVector2Array(1848, 75, 1873, 75, 1873, 143, 1849, 143)
+metadata/_edit_lock_ = true
 
 [node name="Glade Yellow Orb" parent="Subregions/CastleSpireOrb" index="0" unique_id=1975303881 instance=ExtResource("4_3a20b")]
 position = Vector2(1860, 110)
@@ -885,6 +1039,7 @@ rule = SubResource("Resource_33a8q")
 [node name="CastleSpirePeak" parent="Subregions" index="25" unique_id=1010679264 instance=ExtResource("2_kv4ac")]
 color = Color(0.16862746, 0.101960786, 1, 0.41960785)
 polygon = PackedVector2Array(1777, 2, 1778, 65, 1937, 66, 1937, 90, 1983.9775, 90.000015, 1998, 90, 1997, 80, 2020, 55, 2035, 55, 2035, 1, 1875, 1, 1875, 40, 1847, 40, 1847, 1)
+metadata/_edit_lock_ = true
 
 [node name="Fix Moon Reward" parent="Subregions/CastleSpirePeak" index="0" unique_id=1208229117 instance=ExtResource("4_3a20b")]
 position = Vector2(1968, 19)
@@ -918,3 +1073,4 @@ editor_description = "this region's only purpose is for roomsanity. if roomsanit
 or if this region becomes a potential start location for some reason (in which case it needs outgoing connections)"
 color = Color(0.972549, 0.48235294, 0.2627451, 0.41960785)
 polygon = PackedVector2Array(1873, 74, 1873, 143, 1977, 143, 1973, 137, 1953, 137, 1944, 127, 1944, 119, 2016, 120, 2025, 106, 2035, 107, 2035, 89, 2027, 84, 1998, 84, 1998, 104, 1994, 108, 1971, 108, 1967, 101, 1942, 101, 1938, 98, 1937, 69, 1873, 68)
+metadata/_edit_lock_ = true

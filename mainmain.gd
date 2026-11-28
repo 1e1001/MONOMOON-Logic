@@ -60,7 +60,7 @@ var list_of_items = [
 	"Ability: Roll Wall Smash",
 	"Ability: Self Infusion",
 	"Ability: Frame Locking",
-	"Ability: Moon Separation",
+	"Ability: Soul Bond",
 	"Braziers",
 	"Castle Power",
 	"Pulleys",
