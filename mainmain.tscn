@@ -12,9 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="8_q0n7l"]
 [ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="9_o4lsl"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="9_tj8uw"]
-[ext_resource type="Script" uid="uid://dh8hag7hy0535" path="res://rules/rule_base.gd" id="13_04ivm"]
-[ext_resource type="Script" uid="uid://brojiosbcfdih" path="res://rules/rule_and.gd" id="14_35jlv"]
-[ext_resource type="Script" uid="uid://m14o5tan0nb4" path="res://rules/rule_true.gd" id="15_k6xoq"]
+[ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="13_iaru6"]
 
 [sub_resource type="Resource" id="Resource_04ivm"]
 script = ExtResource("9_o4lsl")
@@ -42,34 +40,14 @@ item = "CastlePowerSwitch"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_mb71y"]
-script = ExtResource("9_o4lsl")
-item = "RepelStones"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Repel Stones"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_340bl"]
-script = ExtResource("9_o4lsl")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_fjoxh"]
-script = ExtResource("14_35jlv")
-children = Array[ExtResource("13_04ivm")]([SubResource("Resource_mb71y"), SubResource("Resource_340bl")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
-
-[sub_resource type="Resource" id="Resource_hdneo"]
-script = ExtResource("9_o4lsl")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_bryhg"]
-script = ExtResource("9_o4lsl")
-item = "RepelStones"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_etcax"]
-script = ExtResource("14_35jlv")
-children = Array[ExtResource("13_04ivm")]([SubResource("Resource_hdneo"), SubResource("Resource_bryhg")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Repel Stones"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_p1eyy"]
 script = ExtResource("9_o4lsl")
@@ -101,62 +79,35 @@ script = ExtResource("9_o4lsl")
 item = "CastleDrawbridge"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
-[sub_resource type="Resource" id="Resource_tc83x"]
+[sub_resource type="Resource" id="Resource_fjoxh"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Repel Stones"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_bryhg"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["FlowersPulleyOpen", "Pulleys"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_etcax"]
 script = ExtResource("9_o4lsl")
-item = "Pulleys"
+item = "Lyre"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_gl1ta"]
-script = ExtResource("9_o4lsl")
-item = "RepelStones"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_dhjsk"]
-script = ExtResource("14_35jlv")
-children = Array[ExtResource("13_04ivm")]([SubResource("Resource_tc83x"), SubResource("Resource_gl1ta")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
-
-[sub_resource type="Resource" id="Resource_d8f0l"]
-script = ExtResource("15_k6xoq")
-metadata/_custom_type_script = "uid://m14o5tan0nb4"
-
-[sub_resource type="Resource" id="Resource_021r8"]
-script = ExtResource("15_k6xoq")
-metadata/_custom_type_script = "uid://m14o5tan0nb4"
 
 [sub_resource type="Resource" id="Resource_vbsug"]
 script = ExtResource("9_o4lsl")
 item = "Pulleys"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
-[sub_resource type="Resource" id="Resource_jw7f1"]
-script = ExtResource("9_o4lsl")
-item = "Lyre"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_spdr1"]
-script = ExtResource("9_o4lsl")
-item = "Directional Blocks"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_xs3j2"]
-script = ExtResource("9_o4lsl")
-item = "Bouncy Flowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_gcg27"]
-script = ExtResource("14_35jlv")
-children = Array[ExtResource("13_04ivm")]([SubResource("Resource_jw7f1"), SubResource("Resource_spdr1"), SubResource("Resource_xs3j2")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
+[sub_resource type="Resource" id="Resource_hdneo"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["OpenDirectionalBlocks", "Pulleys"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_8cm2f"]
 script = ExtResource("9_o4lsl")
 item = "Bouncy Flowers"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_xsutu"]
-script = ExtResource("15_k6xoq")
-metadata/_custom_type_script = "uid://m14o5tan0nb4"
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
@@ -314,14 +265,14 @@ position = Vector2(114, -64)
 rotation = -1.5707964
 connection_name = "CastlePaintings -> CastleAboveThrone"
 connects_to = NodePath("../../CastleAboveThrone")
-rule = SubResource("Resource_fjoxh")
+rule = SubResource("Resource_mb71y")
 
 [node name="ToCastleFireRoom" parent="Subregions/CastlePaintings" index="11" unique_id=1476183830 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 editor_description = "Also needs Roll+Dizzy"
 position = Vector2(281, -62)
 connection_name = "CastlePaintings -> CastleFireRoom"
 connects_to = NodePath("../../CastleFireRoom")
-rule = SubResource("Resource_etcax")
+rule = SubResource("Resource_340bl")
 
 [node name="CastleEast" parent="Subregions" index="3" unique_id=374396416 instance=ExtResource("2_kv4ac")]
 position = Vector2(2187, -26)
@@ -414,7 +365,8 @@ connects_to = NodePath("../../CastleSpireBase")
 
 [node name="CastleFireRoom" parent="Subregions" index="7" unique_id=143088400 instance=ExtResource("2_kv4ac")]
 color = Color(1, 0.0627451, 0.078431375, 0.41960785)
-polygon = PackedVector2Array(2045, -81, 2045, -113, 2051, -119, 2094, -119, 2101, -112, 2101, -82)
+polygon = PackedVector2Array(2044, -81, 2044, -112, 2052, -120, 2093, -120, 2101, -112, 2101, -81)
+metadata/_edit_lock_ = true
 
 [node name="ToCastlePaintings" parent="Subregions/CastleFireRoom" index="0" unique_id=2074090677 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 editor_description = "unsure whether to put requirements here since you have to have already broken the wall"
@@ -422,32 +374,31 @@ position = Vector2(2040, -110)
 rotation = 3.1415927
 connection_name = "CastleFireRoom -> CastlePaintings"
 connects_to = NodePath("../../CastlePaintings")
-rule = SubResource("Resource_dhjsk")
+rule = SubResource("Resource_fjoxh")
 
 [node name="CastleSpireBase" parent="Subregions" index="8" unique_id=2103806423 instance=ExtResource("2_kv4ac")]
 color = Color(0.84705883, 0.44705883, 1, 0.41960785)
 polygon = PackedVector2Array(1976, 223, 2024, 223, 2024, 143, 1746, 143, 1746, 162, 1735, 173, 1735, 191, 1722, 204, 1716, 204, 1710, 210, 1710, 222, 1747, 222, 1781, 187, 1941, 187)
+metadata/_edit_lock_ = true
 
-[node name="ToCastleAboveThrone" parent="Subregions/CastleSpireBase" index="0" unique_id=464987645 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
-position = Vector2(1859, 177)
-connection_name = "CastleSpireBase -> CastleAboveThrone"
-connects_to = NodePath("../../CastleAboveThrone")
-
-[node name="Checkpoint15;15" parent="Subregions/CastleSpireBase" index="1" unique_id=2122686379 instance=ExtResource("4_3a20b")]
+[node name="Checkpoint15;15" parent="Subregions/CastleSpireBase" index="0" unique_id=2122686379 instance=ExtResource("4_3a20b")]
 position = Vector2(1728.9999, 216.99998)
 scale = Vector2(0.3846154, 0.35897437)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (15,15)"
 location_id = 10056
-rule = SubResource("Resource_d8f0l")
 
-[node name="Checkpoint17;15" parent="Subregions/CastleSpireBase" index="2" unique_id=497631595 instance=ExtResource("4_3a20b")]
+[node name="Checkpoint17;15" parent="Subregions/CastleSpireBase" index="1" unique_id=497631595 instance=ExtResource("4_3a20b")]
 position = Vector2(1993, 217.00002)
 scale = Vector2(0.2820513, 0.2820513)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (17,15)"
 location_id = 10069
-rule = SubResource("Resource_021r8")
+
+[node name="ToCastleAboveThrone" parent="Subregions/CastleSpireBase" index="2" unique_id=464987645 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+position = Vector2(1859, 177)
+connection_name = "CastleSpireBase -> CastleAboveThrone"
+connects_to = NodePath("../../CastleAboveThrone")
 
 [node name="ToCastleSpireLyrePuzzle" parent="Subregions/CastleSpireBase" index="3" unique_id=1140555968 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(2026, 213)
@@ -455,30 +406,44 @@ rotation = 1.5707964
 connection_name = "CastleSpireBase -> CastleSpireLyrePuzzle"
 connects_to = NodePath("../../CastleSpireLyrePuzzle")
 
+[node name="ToCastleSpireFlowers" parent="Subregions/CastleSpireBase" index="4" unique_id=99257152 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+position = Vector2(1740, 183)
+scale = Vector2(-1, -1)
+connection_name = "CastleSpireBase -> CastleSpireFlowers"
+connects_to = NodePath("../../CastleSpireFlowers")
+rule = SubResource("Resource_bryhg")
+
 [node name="CastleSpireLyrePuzzle" parent="Subregions" index="9" unique_id=119499978 instance=ExtResource("2_kv4ac")]
 color = Color(0.41960785, 0, 1, 0.41960785)
 polygon = PackedVector2Array(1645, 222, 1645, 241, 1693, 241, 1698, 246, 1698, 254, 1856, 254, 1856, 247, 1866, 247, 1866, 254, 2024, 254, 2024, 246, 2029, 241, 2084, 241, 2084, 203, 2071, 203, 2065, 209, 2059, 209, 2053, 203, 2029, 203, 2024, 198, 2024, 223, 1976, 223, 1941, 187, 1781, 187, 1747, 222, 1710, 222, 1710, 227, 1706, 227, 1706, 222)
+metadata/_edit_lock_ = true
 
-[node name="ToCastleSpireBase" parent="Subregions/CastleSpireLyrePuzzle" index="0" unique_id=1719027366 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="OpenDirectionalBlocks" parent="Subregions/CastleSpireLyrePuzzle" index="0" unique_id=80030158 instance=ExtResource("8_q0n7l")]
+position = Vector2(1861, 224)
+event_name = "OpenDirectionalBlocks"
+rule = SubResource("Resource_etcax")
+
+[node name="ToCastleSpireBase" parent="Subregions/CastleSpireLyrePuzzle" index="1" unique_id=1719027366 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(2009, 216)
 rotation = -1.5707964
 connection_name = "CastleSpireLyrePuzzle -> CastleSpireBase"
 connects_to = NodePath("../../CastleSpireBase")
 rule = SubResource("Resource_vbsug")
 
-[node name="ToCastleSpireFlowers" parent="Subregions/CastleSpireLyrePuzzle" index="1" unique_id=1028335334 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToCastleSpireFlowers" parent="Subregions/CastleSpireLyrePuzzle" index="2" unique_id=1028335334 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(1657, 218)
 rotation = -1.5707964
 connection_name = "CastleSpireLyrePuzzle -> CastleSpireFlowers"
 connects_to = NodePath("../../CastleSpireFlowers")
-rule = SubResource("Resource_gcg27")
+rule = SubResource("Resource_hdneo")
 
 [node name="CastleSpireFlowers" parent="Subregions" index="10" unique_id=26564842 instance=ExtResource("2_kv4ac")]
 color = Color(0, 0.41960785, 1, 0.41960785)
 polygon = PackedVector2Array(1638, 222, 1638, 217, 1626, 217, 1626, 211, 1614, 211, 1614, 187, 1609, 187, 1591, 169, 1577, 169, 1577, 151, 1604, 151, 1604, 156, 1615, 167, 1627, 167, 1633, 173, 1735, 173, 1735, 187, 1729, 181, 1711, 181, 1705, 187, 1633, 187, 1622, 198, 1627, 203, 1651, 203, 1659, 210, 1659, 217, 1664, 222)
+metadata/_edit_lock_ = true
 
 [node name="ToCastleSpireBase" parent="Subregions/CastleSpireFlowers" index="0" unique_id=1628001463 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
-position = Vector2(1741, 177)
+position = Vector2(1738, 162)
 connection_name = "CastleSpireFlower -> CastleSpireBase"
 connects_to = NodePath("../../CastleSpireBase")
 
@@ -489,9 +454,14 @@ connection_name = "CastleSpireFlowers-> GreenhouseBottom"
 connects_to = NodePath("../../GreenhouseBottom")
 rule = SubResource("Resource_8cm2f")
 
+[node name="FlowersPulleyOpen" parent="Subregions/CastleSpireFlowers" index="2" unique_id=2017077843 instance=ExtResource("8_q0n7l")]
+position = Vector2(1717, 177)
+event_name = "FlowersPulleyOpen"
+
 [node name="GreenhouseBottom" parent="Subregions" index="11" unique_id=1874530108 instance=ExtResource("2_kv4ac")]
 color = Color(0, 1, 0.41960785, 0.41960785)
 polygon = PackedVector2Array(1577, 151, 1592, 136, 1622, 136, 1632, 126, 1627, 121, 1579, 121, 1573, 115, 1543, 115, 1537, 121, 1490, 121, 1490, 127, 1446, 127, 1446, 89, 1628, 89, 1639, 101, 1675, 101, 1688, 113, 1688, 121, 1651, 121, 1621, 151)
+metadata/_edit_lock_ = true
 
 [node name="Checkpoint14;17" parent="Subregions/GreenhouseBottom" index="0" unique_id=254742394 instance=ExtResource("4_3a20b")]
 position = Vector2(1592.0001, 115.00001)
@@ -499,7 +469,6 @@ scale = Vector2(0.2820513, 0.2820513)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (14,17)"
 location_id = 10070
-rule = SubResource("Resource_xsutu")
 
 [node name="ToCastleSpireFlowers" parent="Subregions/GreenhouseBottom" index="1" unique_id=679218098 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(1607, 149)
