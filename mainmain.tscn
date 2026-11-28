@@ -350,41 +350,49 @@ connects_to = NodePath("../../CastleInterior")
 position = Vector2(-29, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Cliffs"
+skip_verify = true
 
 [node name="PaintingTundra" parent="Subregions/CastlePaintings" index="2" unique_id=1119416545 instance=ExtResource("7_v3fto")]
 position = Vector2(-8, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Tundra"
+skip_verify = true
 
 [node name="PaintingCoast" parent="Subregions/CastlePaintings" index="3" unique_id=1050402533 instance=ExtResource("7_v3fto")]
 position = Vector2(10, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Coast"
+skip_verify = true
 
 [node name="PaintingSwamp" parent="Subregions/CastlePaintings" index="4" unique_id=332399457 instance=ExtResource("7_v3fto")]
 position = Vector2(28, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Swamp"
+skip_verify = true
 
 [node name="PaintingLab" parent="Subregions/CastlePaintings" index="5" unique_id=2052628896 instance=ExtResource("7_v3fto")]
 position = Vector2(175, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Lab"
+skip_verify = true
 
 [node name="PaintingCatacombs" parent="Subregions/CastlePaintings" index="6" unique_id=822578366 instance=ExtResource("7_v3fto")]
 position = Vector2(214, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Catacombs"
+skip_verify = true
 
 [node name="PaintingForest" parent="Subregions/CastlePaintings" index="7" unique_id=1164641247 instance=ExtResource("7_v3fto")]
 position = Vector2(195, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Forest"
+skip_verify = true
 
 [node name="PaintingCity" parent="Subregions/CastlePaintings" index="8" unique_id=2127054371 instance=ExtResource("7_v3fto")]
 position = Vector2(232, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> City"
+skip_verify = true
 
 [node name="ToCastleEast" parent="Subregions/CastlePaintings" index="9" unique_id=28684811 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(1, 0, 1, 1)

@@ -114,7 +114,7 @@ func compress_rule(rule: RuleBase) -> Array[String]:
 
 func verify() -> bool:
 	var subregions = []
-	for node: Region in get_tree().get_nodes_in_group(&"Regions"):
+	for node: Region in $Subregions.get_children():
 		if node.name in subregions:
 			push_error("Duplicate subregion name '%s'" % node.name)
 			return false
@@ -128,15 +128,25 @@ func verify() -> bool:
 			return false
 		events.append(n)
 	
-	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
+	for region: Region in $Subregions.get_children():
 		for child in region.get_children():
 			if child is LogicalBase:
 				var items = compress_rule(child.rule)
-				if items.is_empty(): continue
-				for i in items:
-					if i in list_of_items: continue
-					if i in events: continue
-					push_error("Unknown item or event '%s' (%s)" % [i, child.get_path()])
+				if not items.is_empty():
+					for i in items:
+						if i in list_of_items: continue
+						if i in events: continue
+						push_error("Unknown item or event '%s' (%s)" % [i, child.get_path()])
+						return false
+			if child is Connection:
+				if child.skip_verify:
+					push_warning("Skipping verification for %s" % child.get_path())
+					continue
+				if child.connects_to == null:
+					push_error("Connection is null at %s" % child.get_path())
+					return false
+				if child.connects_to.name not in subregions:
+					push_error("Unknown region '%s' (%s)" % [child.connects_to.name, child.get_path()])
 					return false
 	
 	return true
