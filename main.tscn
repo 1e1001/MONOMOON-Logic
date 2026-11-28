@@ -15,16 +15,6 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_lock_ = true
 
-[node name="Map" type="TextureRect" parent="." unique_id=930682606]
-texture_filter = 1
-layout_mode = 0
-offset_left = -51.0
-offset_top = -75.0
-offset_right = 3414.0
-offset_bottom = 1260.0
-texture = ExtResource("1_ig7tw")
-metadata/_edit_lock_ = true
-
 [node name="Map2" type="TextureRect" parent="." unique_id=1101992068]
 texture_filter = 1
 layout_mode = 0
@@ -35,6 +25,16 @@ offset_bottom = 2158.0
 scale = Vector2(0.622, 0.622)
 texture = ExtResource("2_1bvp3")
 expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="Map" type="TextureRect" parent="." unique_id=930682606]
+texture_filter = 1
+layout_mode = 0
+offset_left = -51.0
+offset_top = -75.0
+offset_right = 3414.0
+offset_bottom = 1260.0
+texture = ExtResource("1_ig7tw")
 metadata/_edit_lock_ = true
 
 [node name="Grid" type="TextureRect" parent="." unique_id=1398263289]

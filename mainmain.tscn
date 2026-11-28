@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="8_q0n7l"]
 [ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="9_o4lsl"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="9_tj8uw"]
+[ext_resource type="Texture2D" uid="uid://22lhgnaquhfe" path="res://monomoon-mapmarker.png" id="11_35jlv"]
 [ext_resource type="Script" uid="uid://dh8hag7hy0535" path="res://rules/rule_base.gd" id="13_04ivm"]
 [ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="13_iaru6"]
 [ext_resource type="Script" uid="uid://dsh5g2ydiho11" path="res://rules/rule_or.gd" id="15_04ivm"]
@@ -134,7 +135,7 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
 
-[node name="Map" parent="." index="0" unique_id=930682606]
+[node name="Map" parent="." index="1" unique_id=930682606]
 visible = false
 
 [node name="Subregions" type="Node2D" parent="." index="3" unique_id=901554257]
@@ -142,7 +143,7 @@ visible = false
 [node name="START" parent="Subregions" index="0" unique_id=1025167529 instance=ExtResource("2_kv4ac")]
 position = Vector2(1430, 371)
 color = Color(0, 1, 0, 0.41960785)
-polygon = PackedVector2Array(-212, -2, -212, -44, -110, -44, -95, -29, -80, -26, -65, -11, -35, -11, -44, -14, -77, -47, -92, -50, -95, -53, -92, -68, -83, -80, 64, -80, 64, -56, 40, -32, 31, -29, 16, -14, 1, -5, -5, -2, -5, 16, -14, 16, -23, 7, -35, 4, -35, 13, -38, 16, -56, 16, -59, 13, -68, 10, -71, 7, -77, 7, -80, 10, -86, 10, -89, 7, -92, -2, -95, -5, -107, -5, -110, -2, -113, 1, -116, 4, -125, 7, -128, 10, -137, 13, -140, 16, -212, 16)
+polygon = PackedVector2Array(-212, -2, -212, -40, -107, -40, -91, -24, -79, -24, -61, -6, -36, -6, -27, -15, -43, -15, -80, -52, -92, -52, -92, -77, 64, -77, 64, -57, 40, -33, 35, -33, 17, -15, 10, -15, -1, -4, -10, -4, -7, 0, -5, 0, -5, 15, -12, 15, -20, 7, -20, 2, -31, 2, -36, 7, -36, 15, -54, 15, -61, 8, -67, 8, -73, 2, -78, 2, -78, 8, -86, 8, -86, -4, -92, -4, -92, -10, -103, -10, -114, 2, -126, 2, -126, 8, -133, 8, -140, 15, -212, 15)
 metadata/_edit_lock_ = true
 
 [node name="Spawnpoint" parent="Subregions/START" index="0" unique_id=1225598389 instance=ExtResource("3_yel3j")]
@@ -150,7 +151,6 @@ position = Vector2(-172, 0)
 
 [node name="Checkpoint12;14" parent="Subregions/START" index="1" unique_id=1991404265 instance=ExtResource("4_3a20b")]
 position = Vector2(-39.00005, -70.999985)
-scale = Vector2(0.41025642, 0.3846154)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (12,14)"
 location_id = 10051
@@ -174,12 +174,12 @@ metadata/_edit_lock_ = true
 [node name="Map" parent="Subregions/GladeCastleEntrance" index="0" unique_id=2069832682 instance=ExtResource("4_3a20b")]
 position = Vector2(1502, 358)
 scale = Vector2(0.6666667, 0.6666667)
+texture = ExtResource("11_35jlv")
 location_name = "Map"
 location_id = 1000
 
 [node name="Checkpoint17;13" parent="Subregions/GladeCastleEntrance" index="1" unique_id=1540761500 instance=ExtResource("4_3a20b")]
 position = Vector2(2018, 365)
-scale = Vector2(0.41025642, 0.41025642)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (17,13)"
 location_id = 10001
@@ -223,7 +223,6 @@ location_id = 2005
 
 [node name="Checkpoint16;13" parent="Subregions/CastleInterior" index="1" unique_id=115138406 instance=ExtResource("4_3a20b")]
 position = Vector2(-203.00006, -46)
-scale = Vector2(0.46153846, 0.43589744)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (16,13)"
 location_id = 10000
@@ -275,17 +274,17 @@ texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Tundra"
 
 [node name="PaintingCoast" parent="Subregions/CastlePaintings" index="3" unique_id=1050402533 instance=ExtResource("7_v3fto")]
-position = Vector2(13, -39)
+position = Vector2(10, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Coast"
 
 [node name="PaintingSwamp" parent="Subregions/CastlePaintings" index="4" unique_id=332399457 instance=ExtResource("7_v3fto")]
-position = Vector2(34, -39)
+position = Vector2(28, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Swamp"
 
 [node name="PaintingLab" parent="Subregions/CastlePaintings" index="5" unique_id=2052628896 instance=ExtResource("7_v3fto")]
-position = Vector2(172, -39)
+position = Vector2(175, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Lab"
 
@@ -295,12 +294,12 @@ texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Catacombs"
 
 [node name="PaintingForest" parent="Subregions/CastlePaintings" index="7" unique_id=1164641247 instance=ExtResource("7_v3fto")]
-position = Vector2(193, -39)
+position = Vector2(195, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> Forest"
 
 [node name="PaintingCity" parent="Subregions/CastlePaintings" index="8" unique_id=2127054371 instance=ExtResource("7_v3fto")]
-position = Vector2(235, -39)
+position = Vector2(232, -39)
 texture = ExtResource("9_tj8uw")
 connection_name = "Painting: Castle -> City"
 
@@ -385,9 +384,8 @@ connects_to = NodePath("../../CastleEast")
 [node name="GladeEast" parent="Subregions" index="6" unique_id=1145885596 instance=ExtResource("2_kv4ac")]
 position = Vector2(2325, 407)
 color = Color(0, 1, 1, 0.41960785)
-polygon = PackedVector2Array(-252, -41, -234, -41, -234, -69, -210, -77, -201, -74, -198, -71, -189, -68, -180, -59, -171, -56, -162, -47, -144, -47, -135, -56, -99, -38, -90, -29, 24, -29, 24, -17, 21, -14, -15, -14, -18, -17, -54, -17, -57, -14, -135, -14, -138, -17, -159, -20, -162, -23, -171, -26, -177, -32, -204, -32, -204, -29, -252, -29)
+polygon = PackedVector2Array(-252, -41, -234, -41, -234, -78, -206, -78, -194, -66, -188, -66, -176, -54, -170, -54, -158, -42, -145, -42, -129, -59, -96, -41, -86, -30, 24, -30, 24, -15, -13, -15, -20, -22, -50, -22, -56, -15, -133, -15, -140, -21, -157, -21, -164, -28, -170, -28, -175, -33, -252, -33)
 uv = PackedVector2Array(-239, -78, -166, -65, -176, -12, -232, -31)
-metadata/_edit_lock_ = true
 
 [node name="ToSTART" parent="Subregions/GladeEast" index="0" unique_id=727904038 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 editor_description = "Float also works"
@@ -409,7 +407,7 @@ connection_name = "CastleAboveThrone -> CastlePaintings"
 connects_to = NodePath("../../CastlePaintings")
 
 [node name="ToCastleSpireBase" parent="Subregions/CastleAboveThrone" index="1" unique_id=426105300 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
-position = Vector2(1864, -246)
+position = Vector2(1861, -246)
 connection_name = "CastleAboveThrone -> CastleSpireBase"
 connects_to = NodePath("../../CastleSpireBase")
 
@@ -431,14 +429,12 @@ metadata/_edit_lock_ = true
 
 [node name="Checkpoint15;15" parent="Subregions/CastleSpireBase" index="0" unique_id=2122686379 instance=ExtResource("4_3a20b")]
 position = Vector2(1728.9999, 216.99998)
-scale = Vector2(0.3846154, 0.35897437)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (15,15)"
 location_id = 10056
 
 [node name="Checkpoint17;15" parent="Subregions/CastleSpireBase" index="1" unique_id=497631595 instance=ExtResource("4_3a20b")]
 position = Vector2(1993, 217.00002)
-scale = Vector2(0.2820513, 0.2820513)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (17,15)"
 location_id = 10069
@@ -519,7 +515,6 @@ metadata/_edit_lock_ = true
 
 [node name="Checkpoint14;17" parent="Subregions/GreenhouseBottom" index="0" unique_id=254742394 instance=ExtResource("4_3a20b")]
 position = Vector2(1592.0001, 115.00001)
-scale = Vector2(0.2820513, 0.2820513)
 texture = ExtResource("5_v3fto")
 location_name = "Checkpoint (14,17)"
 location_id = 10070
