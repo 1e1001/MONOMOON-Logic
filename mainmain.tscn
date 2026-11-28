@@ -398,7 +398,8 @@ rule = SubResource("Resource_35jlv")
 
 [node name="CastleAboveThrone" parent="Subregions" index="6" unique_id=1707709862 instance=ExtResource("2_kv4ac")]
 color = Color(0.44313726, 1, 1, 0.41960785)
-polygon = PackedVector2Array(1807, -123, 1828, -143, 1829, -149, 1811, -166, 1804, -167, 1804, -192, 1811, -198, 1846, -198, 1830, -215, 1805, -215, 1804, -265, 1813, -272, 1909, -270, 1916, -262, 1916, -214, 1890, -214, 1873, -199, 1908, -198, 1916, -189, 1916, -165, 1905, -165, 1892, -149, 1892, -141, 1912, -121, 1871.2998, -121.77524)
+polygon = PackedVector2Array(1807, -121, 1828, -143, 1828, -149, 1811, -166, 1804, -166, 1804, -190, 1811, -197, 1846, -197, 1830, -213, 1805, -213, 1805, -263, 1811, -269, 1908, -269, 1915, -262, 1915, -213, 1890, -213, 1875, -198, 1907, -198, 1915, -190, 1915, -165, 1908, -165, 1891, -148, 1891, -142, 1912, -121)
+metadata/_edit_lock_ = true
 
 [node name="ToCastlePaintings" parent="Subregions/CastleAboveThrone" index="0" unique_id=1527009041 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(1833, -124)
@@ -424,8 +425,8 @@ connects_to = NodePath("../../CastlePaintings")
 rule = SubResource("Resource_dhjsk")
 
 [node name="CastleSpireBase" parent="Subregions" index="8" unique_id=2103806423 instance=ExtResource("2_kv4ac")]
-color = Color(0.21960784, 0.44705883, 1, 0.41960785)
-polygon = PackedVector2Array(1977, 223, 2000.8379, 223, 2025, 223, 2024.645, 208.97638, 2023, 144, 1774, 146, 1724, 203, 1716, 204, 1710, 208, 1710, 222, 1747, 222, 1781, 186, 1853.9404, 186.00002, 1941, 186)
+color = Color(0.84705883, 0.44705883, 1, 0.41960785)
+polygon = PackedVector2Array(1976, 223, 2024, 223, 2024, 143, 1746, 143, 1746, 162, 1735, 173, 1735, 191, 1722, 204, 1716, 204, 1710, 210, 1710, 222, 1747, 222, 1781, 187, 1941, 187)
 
 [node name="ToCastleAboveThrone" parent="Subregions/CastleSpireBase" index="0" unique_id=464987645 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(1859, 177)
@@ -456,7 +457,7 @@ connects_to = NodePath("../../CastleSpireLyrePuzzle")
 
 [node name="CastleSpireLyrePuzzle" parent="Subregions" index="9" unique_id=119499978 instance=ExtResource("2_kv4ac")]
 color = Color(0.41960785, 0, 1, 0.41960785)
-polygon = PackedVector2Array(1640, 222, 1640, 253, 2088, 253, 2087, 202, 2025, 202, 2025, 223, 1976, 223, 1940, 186, 1781, 186, 1749, 221)
+polygon = PackedVector2Array(1645, 222, 1645, 241, 1693, 241, 1698, 246, 1698, 254, 1856, 254, 1856, 247, 1866, 247, 1866, 254, 2024, 254, 2024, 246, 2029, 241, 2084, 241, 2084, 203, 2071, 203, 2065, 209, 2059, 209, 2053, 203, 2029, 203, 2024, 198, 2024, 223, 1976, 223, 1941, 187, 1781, 187, 1747, 222, 1710, 222, 1710, 227, 1706, 227, 1706, 222)
 
 [node name="ToCastleSpireBase" parent="Subregions/CastleSpireLyrePuzzle" index="0" unique_id=1719027366 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(2009, 216)
@@ -474,7 +475,7 @@ rule = SubResource("Resource_gcg27")
 
 [node name="CastleSpireFlowers" parent="Subregions" index="10" unique_id=26564842 instance=ExtResource("2_kv4ac")]
 color = Color(0, 0.41960785, 1, 0.41960785)
-polygon = PackedVector2Array(1638, 221, 1638, 216, 1626, 217, 1626, 212, 1616, 211, 1615, 188, 1610, 187, 1591, 169, 1578, 169, 1578, 150, 1604, 150, 1604, 156, 1614, 167, 1628, 167, 1634, 173, 1750, 173, 1735, 191, 1735, 185, 1732, 185, 1728, 180, 1712, 180, 1706, 187, 1633, 187, 1623, 197, 1627, 203, 1652, 204, 1658, 210, 1658, 217, 1664, 222)
+polygon = PackedVector2Array(1638, 222, 1638, 217, 1626, 217, 1626, 211, 1614, 211, 1614, 187, 1609, 187, 1591, 169, 1577, 169, 1577, 151, 1604, 151, 1604, 156, 1615, 167, 1627, 167, 1633, 173, 1735, 173, 1735, 187, 1729, 181, 1711, 181, 1705, 187, 1633, 187, 1622, 198, 1627, 203, 1651, 203, 1659, 210, 1659, 217, 1664, 222)
 
 [node name="ToCastleSpireBase" parent="Subregions/CastleSpireFlowers" index="0" unique_id=1628001463 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 position = Vector2(1741, 177)
@@ -490,7 +491,7 @@ rule = SubResource("Resource_8cm2f")
 
 [node name="GreenhouseBottom" parent="Subregions" index="11" unique_id=1874530108 instance=ExtResource("2_kv4ac")]
 color = Color(0, 1, 0.41960785, 0.41960785)
-polygon = PackedVector2Array(1578, 149, 1592, 136, 1622, 136, 1632, 126, 1627, 120, 1579, 121, 1573, 114, 1543, 114, 1537, 120, 1490, 120, 1490, 127, 1446, 126, 1446, 89, 1628, 88, 1638, 100, 1675, 100, 1687, 112, 1687, 120, 1651, 120, 1622, 150)
+polygon = PackedVector2Array(1577, 151, 1592, 136, 1622, 136, 1632, 126, 1627, 121, 1579, 121, 1573, 115, 1543, 115, 1537, 121, 1490, 121, 1490, 127, 1446, 127, 1446, 89, 1628, 89, 1639, 101, 1675, 101, 1688, 113, 1688, 121, 1651, 121, 1621, 151)
 
 [node name="Checkpoint14;17" parent="Subregions/GreenhouseBottom" index="0" unique_id=254742394 instance=ExtResource("4_3a20b")]
 position = Vector2(1592.0001, 115.00001)
