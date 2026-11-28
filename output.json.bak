@@ -1,0 +1,293 @@
+{
+    "START": {
+        "connections": [
+            {
+                "name": "START -> CastlePaintings",
+                "connects": "CastlePaintings",
+                "rule": {
+                    "rule": "Has",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+                        "item_name": "CastlePowerSwitch",
+                        "count": 1
+                    }
+                }
+            },
+            {
+                "name": "START -> GladeEast",
+                "connects": "GladeEast",
+                "rule": {
+                    "rule": "Has",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+                        "item_name": "CastleDrawbridge",
+                        "count": 1
+                    }
+                }
+            }
+        ],
+        "locations": [
+            {
+                "name": "Checkpoint (12,14)",
+                "id": 10051,
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Checkpoint (16,13)",
+                "id": 10000,
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Checkpoint (17,13)",
+                "id": 10001,
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Castle Quill West",
+                "id": 2005,
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Castle Quill East",
+                "id": 2004,
+                "rule": {
+                    "rule": "Has",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+                        "item_name": "CastlePowerSwitch",
+                        "count": 1
+                    }
+                }
+            }
+        ],
+        "events": [
+            {
+                "name": "CastlePowerSwitch",
+                "rule": {
+                    "rule": "Has",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+                        "item_name": "Pulleys",
+                        "count": 1
+                    }
+                }
+            }
+        ],
+        "Spawnpoint": {
+            "pos": [
+                1258,
+                371
+            ]
+        }
+    },
+    "CastlePaintings": {
+        "connections": [
+            {
+                "name": "CastlePaintings -> START",
+                "connects": "START",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "CastlePaintings -> GladeCastleEast",
+                "connects": "GladeCastleEast",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> Cliffs",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> Tundra",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> Coast",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> Swamp",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> Lab",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> Catacombs",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> Forest",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            },
+            {
+                "name": "Painting: Castle -> City",
+                "connects": "UNDEFINED",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            }
+        ],
+        "locations": [],
+        "events": [],
+        "spawnpoint": null
+    },
+    "GladeCastleEast": {
+        "connections": [
+            {
+                "name": "GladeCastleEast -> GladeEast",
+                "connects": "GladeEast",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            }
+        ],
+        "locations": [],
+        "events": [
+            {
+                "name": "CastleDrawbridge",
+                "rule": {
+                    "rule": "True_",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+
+                    }
+                }
+            }
+        ],
+        "spawnpoint": null
+    },
+    "GladeEast": {
+        "connections": [
+            {
+                "name": "GladeEast -> START",
+                "connects": "START",
+                "rule": {
+                    "rule": "Has",
+                    "options": [],
+                    "filtered_resolution": false,
+                    "args": {
+                        "item_name": "CastleDrawbridge",
+                        "count": 1
+                    }
+                }
+            }
+        ],
+        "locations": [],
+        "events": [],
+        "spawnpoint": null
+    }
+}

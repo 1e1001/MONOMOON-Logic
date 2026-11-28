@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c01fvlbxcvbm1"]
+
+[ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="1_7vasj"]
+[ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="1_tnite"]
+
+[node name="Location" type="Sprite2D" unique_id=1991404265]
+z_index = 1
+texture_filter = 1
+texture = ExtResource("1_7vasj")
+script = ExtResource("1_tnite")

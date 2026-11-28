@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://mje4xli86i0d"]
+
+[ext_resource type="Texture2D" uid="uid://b73kekdqp8is7" path="res://player.png" id="1_y74wa"]
+[ext_resource type="Script" uid="uid://nvmcqnughjv4" path="res://spawnpoint.gd" id="2_ki04a"]
+
+[node name="Spawnpoint" type="Sprite2D" unique_id=1225598389]
+z_index = 1
+texture_filter = 1
+texture = ExtResource("1_y74wa")
+script = ExtResource("2_ki04a")
