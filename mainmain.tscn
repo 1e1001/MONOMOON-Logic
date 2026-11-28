@@ -179,7 +179,6 @@ location_id = 10001
 
 [node name="ToGladeEast" parent="Subregions/GladeCastleEntrance" index="2" unique_id=2096369397 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 editor_description = "Float also works"
-visible = false
 position = Vector2(2078, 368)
 connection_name = "GladeCastleEntrance -> GladeEast"
 connects_to = NodePath("../../GladeEast")
@@ -386,7 +385,6 @@ metadata/_edit_lock_ = true
 
 [node name="ToSTART" parent="Subregions/GladeEast" index="0" unique_id=727904038 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 editor_description = "Float also works"
-visible = false
 position = Vector2(-250, -21)
 scale = Vector2(-1, -1)
 connection_name = "GladeEast -> GladeCastleEntrance"
