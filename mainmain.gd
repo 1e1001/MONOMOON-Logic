@@ -152,7 +152,9 @@ func verify() -> bool:
 	return true
 
 func _ready() -> void:
-	if not verify(): return
+	if not verify():
+		get_tree().quit(1)
+		return
 	
 	var data: Dictionary = {}
 	
