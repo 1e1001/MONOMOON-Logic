@@ -15,7 +15,7 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_lock_ = true
 
-[node name="Map2" type="TextureRect" parent="." unique_id=1101992068]
+[node name="InGame" type="TextureRect" parent="." unique_id=1101992068]
 texture_filter = 1
 layout_mode = 0
 offset_left = -199.00002
