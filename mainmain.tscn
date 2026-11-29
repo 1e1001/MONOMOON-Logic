@@ -264,6 +264,7 @@ visible = false
 
 [node name="Glade" type="Node2D" parent="Subregions" index="0" unique_id=1133920121]
 position = Vector2(1261, 344)
+metadata/_edit_lock_ = true
 
 [node name="START" parent="Subregions/Glade" index="0" unique_id=1025167529 instance=ExtResource("2_kv4ac")]
 position = Vector2(169, 27)
@@ -560,6 +561,7 @@ connects_to = NodePath("../../GladeEastAboveDen")
 
 [node name="Castle" type="Node2D" parent="Subregions" index="1" unique_id=74411671]
 position = Vector2(1860, 242)
+metadata/_edit_lock_ = true
 
 [node name="CastleInterior" parent="Subregions/Castle" index="0" unique_id=999390009 instance=ExtResource("2_kv4ac")]
 position = Vector2(106, -226)
@@ -1060,6 +1062,7 @@ metadata/_edit_lock_ = true
 
 [node name="Sky Ruins" type="Node2D" parent="Subregions" index="2" unique_id=1082381228]
 position = Vector2(2221, 99)
+metadata/_edit_lock_ = true
 
 [node name="SkyRuinsEntrance" parent="Subregions/Sky Ruins" index="0" unique_id=79369077 instance=ExtResource("2_kv4ac")]
 position = Vector2(148, 152)
