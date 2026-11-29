@@ -34,6 +34,11 @@ script = ExtResource("9_o4lsl")
 item = "CastleOpenDoor"
 metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
+[sub_resource type="Resource" id="Resource_6ca01"]
+script = ExtResource("9_o4lsl")
+item = "GladeMapButton"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
 [sub_resource type="Resource" id="Resource_ssnfm"]
 script = ExtResource("9_o4lsl")
 item = "Pulleys"
@@ -165,9 +170,9 @@ item_names = Array[String](["Ability: Self Infusion", "Ability: Frame Locking"])
 metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
 
 [sub_resource type="Resource" id="Resource_qs5c0"]
-script = ExtResource("9_o4lsl")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_5eo21"]
 script = ExtResource("13_iaru6")
@@ -316,17 +321,17 @@ connection_name = "GladeCastleEntrance -> CastleInterior"
 connects_to = NodePath("../../CastleInterior")
 rule = SubResource("Resource_b2nf2")
 
-[node name="CastleOpenDoor" parent="Subregions/GladeCastleEntrance" index="4" unique_id=2065191707 instance=ExtResource("8_q0n7l")]
-position = Vector2(1860, 342)
-event_name = "CastleOpenDoor"
-
-[node name="ToGladeCastleEntrance2" parent="Subregions/GladeCastleEntrance" index="5" unique_id=488377615 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToGladeCastleEntrance" parent="Subregions/GladeCastleEntrance" index="4" unique_id=488377615 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1429, 384)
-scale = Vector2(-1, -1)
+rotation = 3.1415927
 connection_name = "START -> GladeCastleEntrance"
 connects_to = NodePath("..")
-rule = SubResource("Resource_tc83x")
+rule = SubResource("Resource_6ca01")
+
+[node name="CastleOpenDoor" parent="Subregions/GladeCastleEntrance" index="5" unique_id=2065191707 instance=ExtResource("8_q0n7l")]
+position = Vector2(1860, 342)
+event_name = "CastleOpenDoor"
 
 [node name="CastleInterior" parent="Subregions" index="2" unique_id=999390009 instance=ExtResource("2_kv4ac")]
 position = Vector2(1966, 16)

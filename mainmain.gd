@@ -98,9 +98,18 @@ var list_of_items = [
 	"Worms",
 ]
 
+var used_rule_ids: Array[int] = []
+
 func compress_rule(rule: RuleBase) -> Array[String]:
+	if rule.get_instance_id() in used_rule_ids and rule is not RuleTrue:
+		push_error("Duplicate resource ID found for '%s'" % rule)
+	else:
+		used_rule_ids.append(rule.get_instance_id())
+	
 	if rule is RuleTrue: return []
+	
 	var r: Array[String] = []
+	
 	if rule is RuleHas:
 		r.append(rule.item)
 	elif rule is RuleHasAll or rule is RuleHasAny:
