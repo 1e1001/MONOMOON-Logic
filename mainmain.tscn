@@ -1144,14 +1144,20 @@ location_name = "Complete Crown Constellation"
 location_id = 5007
 rule = ExtResource("19_eiqr5")
 
-[node name="ToSkyRuinsEntrance" parent="Subregions/Sky Ruins/SkyRuins" index="2" unique_id=159623436 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="Checkpoint19;16" parent="Subregions/Sky Ruins/SkyRuins" index="2" unique_id=1433131773 instance=ExtResource("4_3a20b")]
+position = Vector2(-40, 83)
+texture = ExtResource("5_v3fto")
+location_name = "Sky Ruins Checkpoint (19,16)"
+location_id = 10093
+
+[node name="ToSkyRuinsEntrance" parent="Subregions/Sky Ruins/SkyRuins" index="3" unique_id=159623436 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-12, 98)
 rotation = 1.5707964
 connection_name = "SkyRuins -> SkyRuinsEntrance"
 connects_to = NodePath("../../SkyRuinsEntrance")
 
-[node name="ToGladeLeftSkyRuins" parent="Subregions/Sky Ruins/SkyRuins" index="3" unique_id=180686386 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToGladeLeftSkyRuins" parent="Subregions/Sky Ruins/SkyRuins" index="4" unique_id=180686386 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 self_modulate = Color(0, 1, 1, 1)
 position = Vector2(118, 98)
 rotation = 0.7853982
