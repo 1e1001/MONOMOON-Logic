@@ -111,7 +111,7 @@ metadata/_custom_type_script = "uid://dsh5g2ydiho11"
 
 [sub_resource type="Resource" id="Resource_021r8"]
 script = ExtResource("13_iaru6")
-item_names = Array[String](["Pulleys", "ButtonPulleyAboveDen"])
+item_names = Array[String](["Lyre", "Directional Blocks"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_vbsug"]
@@ -142,6 +142,11 @@ metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
 [sub_resource type="Resource" id="Resource_dhjsk"]
 script = ExtResource("13_iaru6")
 item_names = Array[String](["Bouncy Flowers", "Pulleys"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_7cspd"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "ButtonPulleyAboveDen"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_3y3ot"]
@@ -691,7 +696,7 @@ position = Vector2(11, -42)
 rotation = 4.712389
 connection_name = "GladeEast -> GladeEastAboveDen"
 connects_to = NodePath("../../GladeEastAboveDen")
-rule = SubResource("Resource_021r8")
+rule = SubResource("Resource_7cspd")
 
 [node name="GladeEastBeforeDenEntrance" parent="Subregions" index="13" unique_id=1049755723 instance=ExtResource("2_kv4ac")]
 position = Vector2(2489, 342)
