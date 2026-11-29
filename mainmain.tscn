@@ -18,6 +18,7 @@
 [ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="13_iaru6"]
 [ext_resource type="Script" uid="uid://dsh5g2ydiho11" path="res://rules/rule_or.gd" id="15_04ivm"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="18_eiqr5"]
+[ext_resource type="Resource" uid="uid://bx7vv7ky84jmh" path="res://rules/rule_false.tres" id="19_eiqr5"]
 
 [sub_resource type="Resource" id="Resource_tc83x"]
 script = ExtResource("9_o4lsl")
@@ -252,6 +253,11 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 [sub_resource type="Resource" id="Resource_i7rp7"]
 script = ExtResource("13_iaru6")
 item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_4slts"]
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Earth Emblem", "Sea Emblem", "Sky Emblem", "Crown Emblem"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
@@ -1110,3 +1116,44 @@ scale = Vector2(-1, -1)
 connection_name = "SkyRuinsEntrance -> GladeEastCastleQuill"
 connects_to = NodePath("../../../Glade/GladeEastCastleQuill")
 rule = SubResource("Resource_i7rp7")
+
+[node name="ToSkyRuins" parent="Subregions/Sky Ruins/SkyRuinsEntrance" index="6" unique_id=838787645 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-142, -53)
+rotation = 4.712389
+connection_name = "SkyRuinsEntrance -> SkyRuins"
+connects_to = NodePath("../../SkyRuins")
+rule = SubResource("Resource_4slts")
+
+[node name="SkyRuins" parent="Subregions/Sky Ruins" index="1" unique_id=256010124 instance=ExtResource("2_kv4ac")]
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-178, -96, 179, -96, 179, 98, -178, 98)
+uv = PackedVector2Array(-129, -41, -27, -22, -43, 20, -129, -2)
+metadata/_edit_lock_ = true
+
+[node name="Quill19;16" parent="Subregions/Sky Ruins/SkyRuins" index="0" unique_id=1700858548 instance=ExtResource("4_3a20b")]
+position = Vector2(1, 62)
+texture = ExtResource("6_3a20b")
+location_name = "Sky Ruins Quill (19,16)"
+location_id = 2026
+
+[node name="CrownRelic" parent="Subregions/Sky Ruins/SkyRuins" index="1" unique_id=1779752034 instance=ExtResource("4_3a20b")]
+editor_description = "Requires the 12 events set up, do not touch yet"
+position = Vector2(1, 23)
+location_name = "Complete Crown Constellation"
+location_id = 5007
+rule = ExtResource("19_eiqr5")
+
+[node name="ToSkyRuinsEntrance" parent="Subregions/Sky Ruins/SkyRuins" index="2" unique_id=159623436 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-12, 98)
+rotation = 1.5707964
+connection_name = "SkyRuins -> SkyRuinsEntrance"
+connects_to = NodePath("../../SkyRuinsEntrance")
+
+[node name="ToGladeLeftSkyRuins" parent="Subregions/Sky Ruins/SkyRuins" index="3" unique_id=180686386 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(118, 98)
+rotation = 0.7853982
+connection_name = "SkyRuins -> GladeLeftSkyRuins"
+connects_to = NodePath("../../../Glade/GladeLeftSkyRuins")
