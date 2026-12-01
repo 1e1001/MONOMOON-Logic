@@ -98,13 +98,13 @@ var list_of_items = [
 	"Worms",
 ]
 
-var used_rule_ids: Array[int] = []
+var used_rule_ids: Dictionary[int, Node] = {}
 
-func compress_rule(rule: RuleBase) -> Array[String]:
+func compress_rule(rule: RuleBase, parent: Node) -> Array[String]:
 	if rule.get_instance_id() in used_rule_ids and rule is not RuleTrue:
-		push_error("Duplicate resource ID found for '%s'" % rule)
+		push_error("Duplicate resource ID found for '%s' (%s and %s)" % [rule, parent.get_path(), used_rule_ids[rule.get_instance_id()].get_path()])
 	else:
-		used_rule_ids.append(rule.get_instance_id())
+		used_rule_ids[rule.get_instance_id()] = parent
 	
 	if rule is RuleTrue or rule is RuleFalse: return []
 	
@@ -116,7 +116,7 @@ func compress_rule(rule: RuleBase) -> Array[String]:
 		r.append_array(rule.item_names)
 	elif rule is RuleOr or rule is RuleAnd:
 		for child in rule.children:
-			r.append_array(compress_rule(child))
+			r.append_array(compress_rule(child, parent))
 	else:
 		push_error("Unknown rule '%s'" % rule.resource_name)
 	return r
@@ -140,7 +140,7 @@ func verify() -> bool:
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
 			if child is LogicalBase:
-				var items = compress_rule(child.rule)
+				var items = compress_rule(child.rule, child)
 				if not items.is_empty():
 					for i in items:
 						if i in list_of_items: continue
