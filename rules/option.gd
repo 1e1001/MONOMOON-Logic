@@ -1,9 +1,16 @@
 class_name RuleOption
 extends Resource
 
-@export var option: String
-@export var value: String
-@export var operator: String
+@export_enum(
+	"worlds.monomoon.options.ShuffleAbilities",
+	"worlds.monomoon.options.CheckpointSanity",
+	"worlds.monomoon.options.StartWithMap",
+	"worlds.monomoon.options.ProgressiveRoll"
+) var option: String
+@export var value: int
+@export_enum(
+	"eq", "ne", "gt", "ge", "lt", "le"
+) var operator: String
 
 func to_json() -> Dictionary:
 	return {
