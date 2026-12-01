@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://cy7rfjlfta2ws"]
+
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="1_75gr4"]
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_708md"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="2_708md"]
+[ext_resource type="Script" uid="uid://dbvqn76tp8ja5" path="res://rules/option.gd" id="3_0j3bu"]
+[ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="4_qsvhl"]
+
+[sub_resource type="Resource" id="Resource_kasqs"]
+script = ExtResource("4_qsvhl")
+item = "Directional Blocks"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[node name="Cliffs" type="Node2D" unique_id=1100834256]
+
+[node name="MAP" type="TextureRect" parent="." unique_id=794504456]
+visible = false
+offset_left = -199.00002
+offset_top = -270.00003
+offset_right = 5801.0
+offset_bottom = 2158.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_708md")
+metadata/_edit_lock_ = true
+
+[node name="CliffsTemporaryRegion" parent="." unique_id=1025167529 instance=ExtResource("1_75gr4")]
+editor_description = "region made just for the block event for sky dragon"
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(918, 66, 918, 115, 956, 115, 956, 101, 933, 101, 933, 66)
+
+[node name="CliffsSkyDragonBlockMoved" parent="CliffsTemporaryRegion" unique_id=660489408 instance=ExtResource("2_708md")]
+position = Vector2(929, 103)
+event_name = "CliffsSkyDragonBlockMoved"
+rule = SubResource("Resource_kasqs")

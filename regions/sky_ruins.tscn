@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://dau21uyuj1kwk"]
+
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_161ut"]
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="1_we0l8"]
+[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="2_161ut"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="3_8k6ll"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="4_3b2vq"]
+[ext_resource type="Script" uid="uid://dbvqn76tp8ja5" path="res://rules/option.gd" id="5_g0p72"]
+[ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="6_84vtp"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="7_1b8ys"]
+[ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="8_ri4pl"]
+[ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_xxs41"]
+[ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="10_q1n8u"]
+
+[sub_resource type="Resource" id="Resource_5eo21"]
+script = ExtResource("6_84vtp")
+item_names = Array[String](["Sky Emblem", "Sea Emblem", "Earth Emblem", "Crown Emblem"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_bmbm8"]
+script = ExtResource("8_ri4pl")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_i7rp7"]
+script = ExtResource("6_84vtp")
+item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[sub_resource type="Resource" id="Resource_4slts"]
+script = ExtResource("8_ri4pl")
+item = "AcquireAllEmblems"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[node name="Sky Ruins" type="Node2D" unique_id=1549419138]
+metadata/_edit_lock_ = true
+
+[node name="MAP" type="TextureRect" parent="." unique_id=897761765]
+visible = false
+offset_left = -2420.0002
+offset_top = -369.00003
+offset_right = 3579.9998
+offset_bottom = 2059.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_161ut")
+metadata/_edit_lock_ = true
+
+[node name="SkyRuinsEntrance" parent="." unique_id=1025167529 instance=ExtResource("1_we0l8")]
+position = Vector2(148, 152)
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(-281, -42, -54, -42, -54, 2, -82, 2, -88, 8, -207, 9, -214, 2, -232, 2, -236, 6, -231, 6, -231, 13, -220, 24, -213, 24, -207, 30, -190, 30, -184, 24, -143, 24, -143, 50, -178, 50, -184, 56, -202, 56, -208, 62, -219, 62, -224, 67, -207, 84, -202, 84, -190, 72, -184, 72, -178, 66, -160, 66, -155, 62, -155, 86, -178, 86, -190, 98, -196, 98, -202, 92, -214, 92, -232, 75, -239, 75, -239, 60, -231, 60, -227, 56, -227, 41, -220, 48, -189, 48, -184, 43, -179, 43, -184, 38, -214, 38, -226, 26, -232, 26, -256, 2, -281, 2)
+uv = PackedVector2Array(-185, -42, -124, -37, -124, 6, -204, 13)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint19;14" parent="SkyRuinsEntrance" unique_id=1991404265 instance=ExtResource("2_161ut")]
+position = Vector2(-162, 45)
+texture = ExtResource("3_8k6ll")
+location_name = "Glade Checkpoint (19,14)"
+location_id = 10003
+
+[node name="AcquireAllEmblems" parent="SkyRuinsEntrance" unique_id=660489408 instance=ExtResource("4_3b2vq")]
+position = Vector2(-143, -15)
+rule = SubResource("Resource_5eo21")
+
+[node name="ToGladeLeftSkyRuins" parent="SkyRuinsEntrance" unique_id=1020294716 instance=ExtResource("7_1b8ys")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(-43, -25)
+connects_to = "GladeLeftSkyRuins"
+rule = SubResource("Resource_bmbm8")
+
+[node name="ToGladeEastBottomLeftSkyRuins" parent="SkyRuinsEntrance" unique_id=653289193 instance=ExtResource("7_1b8ys")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-50, -1)
+rotation = 1.5707964
+connects_to = "GladeEastBottomLeftSkyRuins"
+
+[node name="ToGladeEastBeforeDenEntrance" parent="SkyRuinsEntrance" unique_id=880301532 instance=ExtResource("7_1b8ys")]
+self_modulate = Color(1, 0, 1, 1)
+position = Vector2(-135, 42)
+rotation = 1.5707964
+connects_to = "GladeEastBeforeDenEntrance"
+
+[node name="ToGladeEastCastleQuill" parent="SkyRuinsEntrance" unique_id=947628495 instance=ExtResource("7_1b8ys")]
+editor_description = "Technically this is via GladeEast, but you cannot trigger the pulley unless you are in SkyRuinsEntrance"
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-249, 69)
+scale = Vector2(-1, -1)
+connects_to = "GladeEastCastleQuill"
+rule = SubResource("Resource_i7rp7")
+
+[node name="ToSkyRuins" parent="SkyRuinsEntrance" unique_id=500294315 instance=ExtResource("7_1b8ys")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-142, -53)
+rotation = 4.712389
+connects_to = "SkyRuins"
+rule = SubResource("Resource_4slts")
+
+[node name="SkyRuins" parent="." unique_id=563000688 instance=ExtResource("1_we0l8")]
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-178, -96, 179, -96, 179, 98, -178, 98)
+uv = PackedVector2Array(-129, -41, -27, -22, -43, 20, -129, -2)
+metadata/_edit_lock_ = true
+
+[node name="Quill19;16" parent="SkyRuins" unique_id=2080578418 instance=ExtResource("2_161ut")]
+position = Vector2(1, 62)
+texture = ExtResource("9_xxs41")
+location_name = "Sky Ruins Quill (19,16)"
+location_id = 2026
+
+[node name="CrownRelic" parent="SkyRuins" unique_id=1730766188 instance=ExtResource("2_161ut")]
+editor_description = "Requires the 12 events set up, do not touch yet"
+position = Vector2(1, 23)
+location_name = "Complete Crown Constellation"
+location_id = 5007
+rule = ExtResource("10_q1n8u")
+
+[node name="Checkpoint19;16" parent="SkyRuins" unique_id=1055091518 instance=ExtResource("2_161ut")]
+position = Vector2(-40, 83)
+texture = ExtResource("3_8k6ll")
+location_name = "Sky Ruins Checkpoint (19,16)"
+location_id = 10093
+
+[node name="ToSkyRuinsEntrance" parent="SkyRuins" unique_id=1191520112 instance=ExtResource("7_1b8ys")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-12, 98)
+rotation = 1.5707964
+connects_to = "SkyRuinsEntrance"
+
+[node name="ToGladeLeftSkyRuins" parent="SkyRuins" unique_id=386555078 instance=ExtResource("7_1b8ys")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(118, 98)
+rotation = 0.7853982
+connects_to = "GladeLeftSkyRuins"

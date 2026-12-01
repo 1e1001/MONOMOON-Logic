@@ -2,15 +2,18 @@
 class_name Connection
 extends LogicalBase
 
-@export var connection_name: String
-@export var connects_to: Region
-
+@export var connects_to: String
+## Use this for connections that currently do not exist, such as the Castle Paintings.
 @export var skip_verify := false
+
+var connection_name: String:
+	get:
+		return get_parent().name + " -> " + connects_to if connects_to else "UNDEFINED"
 
 func to_json() -> Dictionary:
 	return {
-		"name": connection_name if connection_name else name,
+		"name": connection_name,
 		# man
-		"connects": connects_to.name if connects_to else &"UNDEFINED",
+		"connects": connects_to if connects_to else "UNDEFINED",
 		"rule": rule.to_json()
 	}

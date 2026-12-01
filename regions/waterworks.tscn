@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bd371qitfurwu"]
+
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="1_ak1o5"]
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_bro33"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="2_bro33"]
+[ext_resource type="Script" uid="uid://dbvqn76tp8ja5" path="res://rules/option.gd" id="3_rkrr4"]
+[ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="4_he1gb"]
+[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="5_0k4sc"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="6_gmov3"]
+[ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="7_jnlrf"]
+
+[sub_resource type="Resource" id="Resource_2eugp"]
+script = ExtResource("4_he1gb")
+item = "Box Crabs"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_6k4i1"]
+script = ExtResource("4_he1gb")
+item = "Pulleys"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_rywte"]
+script = ExtResource("4_he1gb")
+item = "Box Crabs"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
+
+[sub_resource type="Resource" id="Resource_qkfo2"]
+script = ExtResource("7_jnlrf")
+item_names = Array[String](["Pulleys", "Box Crabs"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+
+[node name="Waterworks" type="Node2D" unique_id=1710472746]
+
+[node name="MAP" type="TextureRect" parent="." unique_id=611923691]
+visible = false
+offset_left = -1371.0001
+offset_top = -830.0
+offset_right = 4629.0
+offset_bottom = 1598.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_bro33")
+metadata/_edit_lock_ = true
+
+[node name="WaterworksEntrance" parent="." unique_id=1025167529 instance=ExtResource("1_ak1o5")]
+position = Vector2(-1172, -560)
+color = Color(1, 0.5019608, 1, 0.41960785)
+polygon = PackedVector2Array(1117, 480, 1117, 504, 1069.1993, 504.00003, 1027, 504, 1009, 486, 1003, 486, 992, 498, 967, 498, 955, 511, 944, 511, 944, 517, 907, 517, 901, 511, 870, 511, 870, 498, 961, 498, 967, 492, 986, 492, 991, 485, 997, 485, 997, 479, 992, 475, 985, 475, 967, 456, 967, 437, 973, 431, 980, 431, 985, 426, 1058, 426, 1058, 445, 1002, 445, 997, 439, 986, 439, 986, 444, 975, 455, 980, 455, 990, 467, 1009, 467, 1014, 473, 1045, 473, 1051, 480, 1085.3044, 480.00003)
+
+[node name="Checkpoint9;11" parent="WaterworksEntrance" unique_id=1991404265 instance=ExtResource("5_0k4sc")]
+position = Vector2(1033, 495)
+texture = ExtResource("6_gmov3")
+location_name = "Checkpoint (9,11)"
+location_id = 10012
+
+[node name="ToGladeWestLake" parent="WaterworksEntrance" unique_id=1020294716 instance=ExtResource("2_bro33")]
+editor_description = "can also be crossed with a tight float slide jump off of the small slope"
+position = Vector2(1005, 436)
+connects_to = "GladeWestLake"
+rule = SubResource("Resource_2eugp")
+
+[node name="Label" type="Label" parent="WaterworksEntrance/ToGladeWestLake" unique_id=935101648]
+modulate = Color(1, 0, 0, 1)
+offset_left = -5.0
+offset_top = -12.0
+offset_right = 35.0
+offset_bottom = 11.0
+text = "!"
+
+[node name="ToGladeWestAboveLake" parent="WaterworksEntrance" unique_id=1627090965 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0, 0.5019608, 1)
+position = Vector2(1022, 429)
+rotation = -1.5707964
+connects_to = "GladeWestAboveLake"
+rule = SubResource("Resource_6k4i1")
+
+[node name="ToGladeWestSwampTunnel" parent="WaterworksEntrance" unique_id=442892557 instance=ExtResource("2_bro33")]
+modulate = Color(1, 1, 0.5019608, 1)
+position = Vector2(877.99994, 503.99997)
+rotation = 3.9269907
+connects_to = "GladeWestSwampTunnel"
+rule = SubResource("Resource_rywte")
+
+[node name="ToGladeWestBeforeWaterworks" parent="WaterworksEntrance" unique_id=329276742 instance=ExtResource("2_bro33")]
+editor_description = "this connection is completely redundant because if you can do this, you can also just come in from the top"
+modulate = Color(0.2509804, 1, 0.5019608, 1)
+position = Vector2(899, 498)
+rotation = -1.5707964
+connects_to = "GladeWestBeforeWaterworks"
+rule = SubResource("Resource_qkfo2")

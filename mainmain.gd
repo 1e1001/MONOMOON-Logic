@@ -133,20 +133,24 @@ func compress_rule(rule: RuleBase, parent: Node) -> Array[String]:
 	return r
 
 func verify() -> bool:
+	var _verified := true
+	
 	var subregions = []
 	for node: Region in get_tree().get_nodes_in_group(&"Regions"):
 		if node.name in subregions:
 			push_error("Duplicate subregion name '%s'" % node.name)
-			return false
-		subregions.append(node.name)
+			_verified = false
+		else:
+			subregions.append(node.name)
 	
 	var events = []
 	for node: Event in get_tree().get_nodes_in_group(&"Events"):
 		var n = node.event_name if node.event_name else node.name
 		if n in events:
 			push_error("Duplicate event name '%s'" % n)
-			return false
-		events.append(n)
+			_verified = false
+		else:
+			events.append(n)
 	
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
@@ -157,23 +161,23 @@ func verify() -> bool:
 						if i in list_of_items: continue
 						if i in events: continue
 						push_error("Unknown item or event '%s' (%s)" % [i, child.get_path()])
-						return false
+						_verified = false
 			if child is Connection:
 				if child.skip_verify:
 					push_warning("Skipping verification for %s" % child.get_path())
 					continue
-				if child.connects_to == null:
+				if child.connects_to == null or child.connects_to == '':
 					push_error("Connection is null at %s" % child.get_path())
-					return false
-				if child.connects_to.name not in subregions:
-					push_error("Unknown region '%s' (%s)" % [child.connects_to.name, child.get_path()])
-					return false
+					_verified = false
+				elif child.connects_to not in subregions:
+					push_error("Unknown region '%s' (%s)" % [child.connects_to, child.get_path()])
+					_verified = false
 	
-	return true
+	return _verified
 
 func _ready() -> void:
 	if not verify():
-		get_tree().quit(1)
+		get_tree().root.mode = Window.MODE_MINIMIZED
 		return
 	
 	var data: Dictionary = {}
