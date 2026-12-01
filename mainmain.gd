@@ -102,23 +102,34 @@ var used_rule_ids: Dictionary[int, Node] = {}
 
 func compress_rule(rule: RuleBase, parent: Node) -> Array[String]:
 	if rule.get_instance_id() in used_rule_ids and rule is not RuleTrue:
-		push_error("Duplicate resource ID found for '%s' (%s and %s)" % [rule, parent.get_path(), used_rule_ids[rule.get_instance_id()].get_path()])
+		push_error("%s: Duplicate resource ID found (shared with %s)" % [parent.get_path(), used_rule_ids[rule.get_instance_id()].get_path()])
 	else:
 		used_rule_ids[rule.get_instance_id()] = parent
 	
-	if rule is RuleTrue or rule is RuleFalse: return []
+	if rule is RuleTrue: return []
+	if rule is RuleFalse:
+		push_error("%s: RuleFalse" % parent.get_path())
+		return []
 	
 	var r: Array[String] = []
 	
 	if rule is RuleHas:
-		r.append(rule.item)
+		if rule.item.is_empty():
+			push_error("%s: Item rule is blank" % parent.get_path())
+		else:
+			r.append(rule.item)
 	elif rule is RuleHasAll or rule is RuleHasAny:
+		if rule.item_names.size() < 2:
+			push_error("%s: HasAny/HasAll needs at minimum 2 items" % parent.get_path())
 		r.append_array(rule.item_names)
 	elif rule is RuleOr or rule is RuleAnd:
+		if rule.children.size() < 2:
+			push_error("%s: Rule requires at minimum 2 children" % parent.get_path())
+		
 		for child in rule.children:
 			r.append_array(compress_rule(child, parent))
 	else:
-		push_error("Unknown rule '%s'" % rule.resource_name)
+		push_error("%s: Unknown rule '%s'" % [parent.get_path(), rule.get_script().get_global_name()])
 	return r
 
 func verify() -> bool:
