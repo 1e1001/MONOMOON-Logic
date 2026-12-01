@@ -41,8 +41,9 @@ item_names = Array[String](["Pulleys", "ButtonPulleyAboveStart"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_3f5hq"]
-script = ExtResource("19_mdm1d")
-metadata/_custom_type_script = "uid://brojiosbcfdih"
+script = ExtResource("13_iaru6")
+item_names = Array[String](["Pulleys", "ButtonPulleyAboveStart"])
+metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_qhxrd"]
 script = ExtResource("9_o4lsl")
@@ -608,9 +609,9 @@ item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
 metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [sub_resource type="Resource" id="Resource_4slts"]
-script = ExtResource("13_iaru6")
-item_names = Array[String](["Earth Emblem", "Sea Emblem", "Sky Emblem", "Crown Emblem"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
+script = ExtResource("9_o4lsl")
+item = "AcquireAllEmblems"
+metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="Resource" id="Resource_2eugp"]
 script = ExtResource("9_o4lsl")
@@ -784,7 +785,7 @@ color = Color(0, 1, 1, 0.41960785)
 polygon = PackedVector2Array(-252, -41, -234, -41, -234, -78, -206, -78, -194, -66, -188, -66, -176, -54, -170, -54, -158, -42, -145, -42, -129, -59, -96, -41, -86, -30, 24, -30, 24, -15, -13, -15, -20, -22, -50, -22, -56, -15, -133, -15, -140, -21, -157, -21, -164, -28, -170, -28, -175, -33, -252, -33)
 uv = PackedVector2Array(-239, -78, -166, -65, -176, -12, -232, -31)
 
-[node name="ToSTART" parent="Subregions/Glade/GladeEast" index="0" unique_id=727904038 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToGladeCastleEntrance" parent="Subregions/Glade/GladeEast" index="0" unique_id=727904038 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 editor_description = "Float also works"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(-250, -21)
@@ -1817,7 +1818,7 @@ connection_name = "CastleInterior -> CastleEast"
 connects_to = NodePath("../../CastleEast")
 rule = SubResource("Resource_hhja0")
 
-[node name="ToSTART" parent="Subregions/Castle/CastleInterior" index="5" unique_id=476773178 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
+[node name="ToCastleEntrance" parent="Subregions/Castle/CastleInterior" index="5" unique_id=476773178 node_paths=PackedStringArray("connects_to") instance=ExtResource("7_v3fto")]
 modulate = Color(1, 0, 0, 1)
 position = Vector2(-105, -45)
 connection_name = "CastleInterior -> GladeCastleEntrance"
