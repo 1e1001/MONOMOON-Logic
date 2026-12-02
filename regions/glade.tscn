@@ -61,11 +61,6 @@ location_id = 3301
 position = Vector2(-35, -25)
 event_name = "GladeMapButton"
 
-[node name="ToGladeCastleEntrance" parent="START" unique_id=1020294716 instance=ExtResource("6_iuwuh")]
-modulate = Color(1, 0, 0, 1)
-position = Vector2(-1, 0)
-connects_to = "GladeCastleEntrance"
-
 [node name="ToGladeAboveStartButton" parent="START" unique_id=1619153403 instance=ExtResource("6_iuwuh")]
 position = Vector2(-82, -83)
 rotation = -1.5707964
@@ -116,11 +111,12 @@ modulate = Color(1, 1, 0, 1)
 position = Vector2(1861, 372)
 connects_to = "CastleInterior"
 
-[node name="ToGladeCastleEntrance" parent="GladeCastleEntrance" unique_id=1016445019 instance=ExtResource("6_iuwuh")]
+[node name="ToSTART" parent="GladeCastleEntrance" unique_id=1016445019 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1429, 384)
 rotation = 3.1415927
-connects_to = "GladeCastleEntrance"
+connects_to = "START"
+bidirectional = true
 
 [node name="ToGladeWestWarehouse" parent="GladeCastleEntrance" unique_id=578466496 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 0, 1, 1)

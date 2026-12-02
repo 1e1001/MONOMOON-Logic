@@ -3,6 +3,8 @@ class_name Connection
 extends LogicalBase
 
 @export var connects_to: String
+## Toggle this for connections that share the same rule to and from.
+@export var bidirectional := false
 ## Use this for connections that currently do not exist, such as the Castle Paintings.
 @export var skip_verify := false
 
