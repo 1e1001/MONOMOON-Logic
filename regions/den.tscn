@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b4uuti2a767j1"]
+
+[ext_resource type="Texture2D" uid="uid://cr5mv4elcakg6" path="res://monomoon-map-full.png" id="1_4db7d"]
+[ext_resource type="Script" uid="uid://byfgifvau4wpi" path="res://subregion.gd" id="2_dyrpq"]
+
+[node name="Den" type="Node2D" unique_id=1145271095]
+
+[node name="Map" type="TextureRect" parent="." unique_id=1041105994]
+visible = false
+texture_filter = 1
+offset_left = -51.0
+offset_top = -75.0
+offset_right = 3414.0
+offset_bottom = 1260.0
+texture = ExtResource("1_4db7d")
+
+[node name="DenEntrance" type="Polygon2D" parent="." unique_id=1809327194]
+color = Color(0.43, 0.28093335, 0.15050001, 0.7019608)
+polygon = PackedVector2Array(2346, 359, 2346, 382, 2374, 382, 2394, 362, 2425, 362, 2432, 368, 2450, 368, 2456, 374, 2483, 374, 2490, 367, 2531, 367, 2560, 367, 2560, 334, 2539, 334, 2530, 344, 2530, 347, 2529, 347, 2529, 347, 2504, 347, 2459, 347, 2449, 352, 2440, 352, 2434, 346, 2422, 346, 2408, 333, 2394, 347, 2371, 347, 2366, 352, 2353, 352)
+script = ExtResource("2_dyrpq")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
