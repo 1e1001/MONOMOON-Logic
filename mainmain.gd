@@ -63,10 +63,26 @@ func verify() -> bool:
 				elif child.connects_to not in subregions:
 					push_error("Unknown region '%s' (%s)" % [child.connects_to, child.get_path()])
 					_verified = false
+				elif child.bidirectional:
+					# GladeEast
+					var parent = get_tree().root.find_child(child.connects_to, true, false)
+					if parent.has_node("To" + child.get_parent().name):
+						push_error("Attempted to create bidirectional connection to regions that already have bidirectional connections (%s -> %s)" % [child.get_parent().name, child.connects_to])
+						_verified = false
+						continue
+					var sibling = child.duplicate()
+					sibling.name = "To" + child.get_parent().name
+					sibling.bidirectional = false
+					sibling.connects_to = child.get_parent().name
+					parent.add_child(sibling)
+					prints("Created bidirectional connection %s -> %s" % [parent.name, sibling.connects_to])
 	
 	return _verified
 
 func _ready() -> void:
+	await get_tree().process_frame
+	await get_tree().process_frame
+	
 	if not verify():
 		get_tree().root.mode = Window.MODE_MINIMIZED
 		return
