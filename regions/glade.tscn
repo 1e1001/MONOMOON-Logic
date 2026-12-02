@@ -373,7 +373,7 @@ position = Vector2(1497, 179)
 rotation = -1.5707964
 connects_to = "GladeWestAboveBirdBench"
 
-[node name="Connection" parent="GladeWestBirdBench" unique_id=1518983970 instance=ExtResource("6_iuwuh")]
+[node name="ToGladeWestBreakableWallByDragon" parent="GladeWestBirdBench" unique_id=1518983970 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5372549, 0, 0.44705883, 1)
 position = Vector2(1292, 224)
 scale = Vector2(-1, -1)

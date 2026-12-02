@@ -35,6 +35,7 @@ enum Item {
 	PageChestDiamondsWall,
 	PageEnding,
 	PageRelics,
+	PageEarthDragonPuzzleHint,
 	OrbBlue = 3000,
 	OrbGreen = 3100,
 	OrbRed = 3200,
@@ -74,7 +75,7 @@ enum Item {
 	RepelStones,
 	SpringPlatforms,
 	MoonlightPlatforms,
-	MovablePlatforms,
+	RailPlatforms,
 	PipeLevers,
 	SwingingHammers,
 	Mech,
@@ -98,5 +99,5 @@ enum Item {
 	AbilityProgressiveRoll,
 	AbilitySelfInfusion,
 	AbilityFrameLocking,
-	AbilityMoonSeparation
+	AbilitySoulBond
 }

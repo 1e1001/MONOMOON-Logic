@@ -14,5 +14,5 @@ func to_json() -> Dictionary:
 	return {
 		"name": connection_name,
 		"connects": connects_to if connects_to else "UNDEFINED",
-		"access_rule": rule
+		"access_rule": Main.parser.parse(rule)
 	}
