@@ -63,7 +63,9 @@ func verify() -> bool:
 				elif child.connects_to not in subregions:
 					push_error("Unknown region '%s' (%s)" % [child.connects_to, child.get_path()])
 					_verified = false
-				elif child.bidirectional:
+				elif child.name != "To" + child.connects_to:
+					child.name = "To" + child.connects_to
+				if child.bidirectional:
 					# GladeEast
 					var parent = get_tree().root.find_child(child.connects_to, true, false)
 					if parent.has_node("To" + child.get_parent().name):
