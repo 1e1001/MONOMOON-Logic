@@ -11,7 +11,10 @@
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
 
-[node name="Map" parent="." index="1" unique_id=930682606]
+[node name="InGame" parent="." index="0" unique_id=1101992068]
+visible = false
+
+[node name="Grid" parent="." index="2" unique_id=1398263289]
 visible = false
 
 [node name="Subregions" type="Node2D" parent="." index="3" unique_id=901554257]
@@ -33,3 +36,5 @@ metadata/_edit_lock_ = true
 
 [node name="Cliffs" parent="Subregions" index="4" unique_id=1100834256 instance=ExtResource("7_wgwrf")]
 metadata/_edit_lock_ = true
+
+[node name="Den" parent="Subregions" index="5" unique_id=1145271095 instance=ExtResource("8_q0n7l")]
