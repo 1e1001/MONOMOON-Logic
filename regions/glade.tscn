@@ -7,425 +7,27 @@
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="4_jbh7q"]
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="5_wxaf2"]
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="6_iuwuh"]
-[ext_resource type="Script" uid="uid://dbvqn76tp8ja5" path="res://rules/option.gd" id="7_my5ig"]
-[ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="8_fjua3"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="9_7prgb"]
-[ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="10_x2ywm"]
-[ext_resource type="Script" uid="uid://dh8hag7hy0535" path="res://rules/rule_base.gd" id="11_i4swc"]
-[ext_resource type="Script" uid="uid://dsh5g2ydiho11" path="res://rules/rule_or.gd" id="12_3qqby"]
 [ext_resource type="Texture2D" uid="uid://22lhgnaquhfe" path="res://monomoon-mapmarker.png" id="13_40df2"]
-[ext_resource type="Script" uid="uid://hp2ypgvjwb3q" path="res://rules/rule_hasany.gd" id="14_hholp"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="15_1fnyu"]
 [ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="16_64rho"]
-[ext_resource type="Script" uid="uid://brojiosbcfdih" path="res://rules/rule_and.gd" id="17_eeup7"]
-[ext_resource type="Resource" uid="uid://2xevb5of67lb" path="res://rules/dizzy_breakable_wall_rule.tres" id="18_jbh7q"]
-[ext_resource type="Resource" uid="uid://chi62ewway3su" path="res://rules/breakable_wall_rule.tres" id="18_toh2j"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ef8bs"]
 atlas = ExtResource("9_7prgb")
 region = Rect2(20, 0, 15, 0)
 
-[sub_resource type="Resource" id="Resource_6ca01"]
-script = ExtResource("8_fjua3")
-item = "Ability: Roll Bonk"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_tc83x"]
-script = ExtResource("8_fjua3")
-item = "GladeMapButton"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_aeavg"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "ButtonPulleyAboveStart"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_3f5hq"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "ButtonPulleyAboveStart"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_qhxrd"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_cyfp4"]
-script = ExtResource("12_3qqby")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_3f5hq"), SubResource("Resource_qhxrd")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_xptxi"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_etcax"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "CastleDrawbridge"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_b2nf2"]
-script = ExtResource("8_fjua3")
-item = "CastleOpenDoor"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_hrniu"]
-script = ExtResource("8_fjua3")
-item = "Ability: Roll Bonk"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_qf1td"]
-script = ExtResource("8_fjua3")
-item = "GladeWarehouseButton"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_jw7f1"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "CastleDrawbridge"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_dhjsk"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Bouncy Flowers", "Pulleys"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_7cspd"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "ButtonPulleyAboveDen"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_3y3ot"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_d8f0l"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_xxl2e"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "Ability: Frame Locking"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_3qyhx"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Ability: Self Infusion", "Moonlight Platforms"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_qs5c0"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_5v5oc"]
-script = ExtResource("8_fjua3")
-item = "Bouncy Flowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_gnug1"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "Pulleys"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_m8hdn"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "Bouncy Flowers"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_uy418"]
-script = ExtResource("8_fjua3")
-item = "Bouncy Flowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_fo7j7"]
-script = ExtResource("8_fjua3")
-item = "Bouncy Flowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_l8s02"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_yw2e3"]
-script = ExtResource("8_fjua3")
-item = "Bouncy Flowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_aosof"]
-script = ExtResource("8_fjua3")
-item = "Ability: Frame Locking"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_wafyo"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_epkxe"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "GladeHorizontalPulleyButton"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_00o4b"]
-script = ExtResource("12_3qqby")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_wafyo"), SubResource("Resource_epkxe")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_oym3q"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Wind Blowers", "Ability: Roll"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_d472g"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_4oa2o"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_0jc6j"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_jovf2"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "Wind Blowers", "GladeWestBenchButton"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_dsacd"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "Ability: Soul Bond"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_clwnn"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Wind Blowers", "Ability: Self Infusion"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_gfsue"]
-script = ExtResource("17_eeup7")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_dsacd"), SubResource("Resource_clwnn")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_oym3q"]
 atlas = ExtResource("9_7prgb")
 region = Rect2(0, 0, 15, 0)
-
-[sub_resource type="Resource" id="Resource_fhhfc"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_ta4lk"]
-script = ExtResource("8_fjua3")
-item = "Wind Blowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_pacii"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Roll", "Ability: Roll Bonk", "Ability: Roll Wall Smash"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_rlkj8"]
-script = ExtResource("17_eeup7")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_ta4lk"), SubResource("Resource_pacii")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
-
-[sub_resource type="Resource" id="Resource_mwtsn"]
-script = ExtResource("12_3qqby")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_fhhfc"), SubResource("Resource_rlkj8")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_yrpvg"]
-script = ExtResource("8_fjua3")
-item = "Box Crabs"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_8lxqi"]
-script = ExtResource("8_fjua3")
-item = "GladeBelowStartButton"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_a2qpr"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Box Crabs", "Rail Platforms"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_1clhn"]
-script = ExtResource("12_3qqby")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_8lxqi"), SubResource("Resource_a2qpr")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_f7gos"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Box Crabs", "Ability: Self Infusion"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_lyfs4"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Pulleys", "Ability: Self Infusion"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_ndomm"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Pulleys", "Ability: Self Infusion"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_k5fb1"]
-script = ExtResource("8_fjua3")
-item = "Box Crabs"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_ttsnp"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Pulleys", "Ability: Soul Bond", "GladeWarehouseButton", "Box Crabs"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_ms4si"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Ability: Roll Bonk", "Box Crabs"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_k5dmd"]
-script = ExtResource("12_3qqby")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_ttsnp"), SubResource("Resource_ms4si")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_m310b"]
-script = ExtResource("8_fjua3")
-item = "GladeWarehouseButton"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_g4mkl"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["GladeWestBenchButton", "Pulleys"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_sqd43"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_4tpkb"]
-script = ExtResource("8_fjua3")
-item = "Box Crabs"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_o2xcl"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_rmmiu"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Roll", "Ability: Roll Bonk", "Ability: Roll Wall Smash"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_g6ttw"]
-script = ExtResource("12_3qqby")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_4tpkb"), SubResource("Resource_o2xcl"), SubResource("Resource_rmmiu")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_tdocv"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_7tnoh"]
-script = ExtResource("8_fjua3")
-item = "Bouncy Flowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_oy6ek"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_4240b"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "CliffsSkyDragonBlockMoved"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_44gxs"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mdm1d"]
 atlas = ExtResource("9_7prgb")
 region = Rect2(20, 0, 15, 0)
 
-[sub_resource type="Resource" id="Resource_dwo76"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "Ability: Frame Locking"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_ghyso"]
-script = ExtResource("8_fjua3")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_g5hk2"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "Ability: Frame Locking"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_hoqkw"]
-script = ExtResource("17_eeup7")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_ghyso"), SubResource("Resource_g5hk2")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
-
-[sub_resource type="Resource" id="Resource_beasc"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Frame Locking", "Ability: Self Infusion"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_vqp3x"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Ability: Frame Locking", "Ability: Roll Bonk"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_qcuom"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_0j0o5"]
-script = ExtResource("14_hholp")
-item_names = Array[String](["Ability: Self Infusion", "Ability: Frame Locking", "Ability: Roll"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_ricbh"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_yrvwn"]
-script = ExtResource("10_x2ywm")
-item_names = Array[String](["Ability: Frame Locking", "Ability: Roll Bonk"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_djsc6"]
-script = ExtResource("12_3qqby")
-children = Array[ExtResource("11_i4swc")]([SubResource("Resource_ricbh"), SubResource("Resource_yrvwn")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_hsej3"]
-script = ExtResource("8_fjua3")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
 [node name="Glade" type="Node2D" unique_id=238699749]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1806280294]
+visible = false
 offset_left = -1460.0
 offset_top = -614.00006
 offset_right = 4540.0
@@ -454,7 +56,6 @@ position = Vector2(110, -117)
 texture = SubResource("AtlasTexture_ef8bs")
 location_name = "Glade Yellow Orb (13,15)"
 location_id = 3301
-rule = SubResource("Resource_6ca01")
 
 [node name="GladeMapButton" parent="START" unique_id=660489408 instance=ExtResource("5_wxaf2")]
 position = Vector2(-35, -25)
@@ -464,27 +65,23 @@ event_name = "GladeMapButton"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(-1, 0)
 connects_to = "GladeCastleEntrance"
-rule = SubResource("Resource_tc83x")
 
 [node name="ToGladeAboveStartButton" parent="START" unique_id=1619153403 instance=ExtResource("6_iuwuh")]
 position = Vector2(-82, -83)
 rotation = -1.5707964
 connects_to = "GladeAboveStartButton"
-rule = SubResource("Resource_aeavg")
 
 [node name="ToGladeWestOfStart" parent="START" unique_id=433285504 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(-98, -75)
 rotation = 3.1415927
 connects_to = "GladeWestOfStart"
-rule = SubResource("Resource_cyfp4")
 
 [node name="ToGladeWestElevatorBench" parent="START" unique_id=200056370 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 0, 1)
 position = Vector2(-212, -7)
 rotation = 3.1415927
 connects_to = "GladeWestElevatorBench"
-rule = SubResource("Resource_xptxi")
 
 [node name="GladeCastleEntrance" parent="." unique_id=534712420 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -513,27 +110,23 @@ event_name = "CastleOpenDoor"
 modulate = Color(0, 1, 1, 1)
 position = Vector2(2078, 368)
 connects_to = "GladeEast"
-rule = SubResource("Resource_etcax")
 
 [node name="ToCastleInterior" parent="GladeCastleEntrance" unique_id=1096014504 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(1861, 372)
 connects_to = "CastleInterior"
-rule = SubResource("Resource_b2nf2")
 
 [node name="ToGladeCastleEntrance" parent="GladeCastleEntrance" unique_id=1016445019 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1429, 384)
 rotation = 3.1415927
 connects_to = "GladeCastleEntrance"
-rule = SubResource("Resource_hrniu")
 
 [node name="ToGladeWestWarehouse" parent="GladeCastleEntrance" unique_id=578466496 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 0, 1, 1)
 position = Vector2(1602, 454)
 rotation = 3.1415927
 connects_to = "GladeWestWarehouse"
-rule = SubResource("Resource_qf1td")
 
 [node name="GladeCastleEast" parent="." unique_id=956432308 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1057, -209)
@@ -566,21 +159,18 @@ modulate = Color(1, 0, 0, 1)
 position = Vector2(-250, -21)
 scale = Vector2(-1, -1)
 connects_to = "GladeCastleEntrance"
-rule = SubResource("Resource_jw7f1")
 
 [node name="ToGladeEastBeforeDenEntrance" parent="GladeEast" unique_id=142995033 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-72, -32)
 rotation = 4.712389
 connects_to = "GladeEastBeforeDenEntrance"
-rule = SubResource("Resource_dhjsk")
 
 [node name="ToGladeEastAboveDen" parent="GladeEast" unique_id=1252039726 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(11, -42)
 rotation = 4.712389
 connects_to = "GladeEastAboveDen"
-rule = SubResource("Resource_7cspd")
 
 [node name="GladeEastBeforeDenEntrance" parent="." unique_id=1436370469 instance=ExtResource("1_4b1yi")]
 position = Vector2(1228, -2)
@@ -598,20 +188,17 @@ connects_to = "GladeEast"
 modulate = Color(0, 0, 1, 1)
 position = Vector2(-173, -40)
 connects_to = "GladeEastBottomLeftSkyRuins"
-rule = SubResource("Resource_3y3ot")
 
 [node name="ToGladeEastAboveDen" parent="GladeEastBeforeDenEntrance" unique_id=382390176 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(-173, -6)
 connects_to = "GladeEastAboveDen"
-rule = SubResource("Resource_d8f0l")
 
 [node name="ToSkyRuinsEntrance" parent="GladeEastBeforeDenEntrance" unique_id=375274804 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-275, -11)
 scale = Vector2(-1, -1)
 connects_to = "SkyRuinsEntrance"
-rule = SubResource("Resource_xxl2e")
 
 [node name="GladeEastCastleQuill" parent="." unique_id=1382154829 instance=ExtResource("1_4b1yi")]
 position = Vector2(1027, 1)
@@ -630,7 +217,6 @@ position = Vector2(-427, -50)
 texture = ExtResource("16_64rho")
 location_name = "Glade Golden Quill (16,14)"
 location_id = 4000
-rule = SubResource("Resource_3qyhx")
 
 [node name="ToSkyRuinsEntrance" parent="GladeEastCastleQuill" unique_id=2021325203 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(1, 0, 0, 1)
@@ -659,7 +245,6 @@ modulate = Color(0, 1, 1, 1)
 position = Vector2(-187, -61)
 rotation = 4.712389
 connects_to = "GladeLeftSkyRuins"
-rule = SubResource("Resource_qs5c0")
 
 [node name="GladeEastAboveDen" parent="." unique_id=936918603 instance=ExtResource("1_4b1yi")]
 position = Vector2(1240, 13)
@@ -693,7 +278,6 @@ connects_to = "GladeEast"
 modulate = Color(1, 1, 0, 1)
 position = Vector2(85, -63)
 connects_to = "GladeEastBouncyFlowers"
-rule = SubResource("Resource_5v5oc")
 
 [node name="GladeLeftSkyRuins" parent="." unique_id=85360349 instance=ExtResource("1_4b1yi")]
 position = Vector2(1338, -80)
@@ -719,7 +303,6 @@ self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-257, -31)
 scale = Vector2(-1, -1)
 connects_to = "SkyRuinsEntrance"
-rule = SubResource("Resource_gnug1")
 
 [node name="Label" type="Label" parent="GladeLeftSkyRuins/ToSkyRuinsEntrance" unique_id=1598545336]
 offset_left = 5.0
@@ -761,7 +344,6 @@ modulate = Color(0.14901961, 1, 1, 1)
 position = Vector2(1588, 227)
 rotation = -1.5707964
 connects_to = "GladeWestBirdBench"
-rule = SubResource("Resource_m8hdn")
 
 [node name="GladeWestBirdBench" parent="." unique_id=187671127 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -790,14 +372,12 @@ modulate = Color(0.77254903, 0.25490198, 0.4509804, 1)
 position = Vector2(1497, 179)
 rotation = -1.5707964
 connects_to = "GladeWestAboveBirdBench"
-rule = SubResource("Resource_uy418")
 
 [node name="Connection" parent="GladeWestBirdBench" unique_id=1518983970 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5372549, 0, 0.44705883, 1)
 position = Vector2(1292, 224)
 scale = Vector2(-1, -1)
 connects_to = "GladeWestBreakableWallByDragon"
-rule = ExtResource("18_jbh7q")
 
 [node name="GladeAboveStartButton" parent="." unique_id=1303753435 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -813,14 +393,12 @@ modulate = Color(0.14901961, 1, 1, 1)
 position = Vector2(1411, 238)
 rotation = -1.5707964
 connects_to = "GladeWestBirdBench"
-rule = SubResource("Resource_fo7j7")
 
 [node name="ToSTART" parent="GladeAboveStartButton" unique_id=1495350931 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1337, 275)
 rotation = 1.5707964
 connects_to = "START"
-rule = SubResource("Resource_l8s02")
 
 [node name="GladeWestOfStart" parent="." unique_id=1253395495 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -837,7 +415,6 @@ modulate = Color(1, 0, 0, 1)
 position = Vector2(1288, 286)
 rotation = -1.5707964
 connects_to = "GladeWestBelowBenchAlcove"
-rule = SubResource("Resource_yw2e3")
 
 [node name="GladeWestBelowBenchAlcove" parent="." unique_id=1267905326 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -861,7 +438,6 @@ modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(1238, 251)
 rotation = 3.1415927
 connects_to = "GladeWestBelowRailing"
-rule = SubResource("Resource_aosof")
 
 [node name="GladeWestAboveTopMiddleElevator" parent="." unique_id=1156022380 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -884,7 +460,6 @@ modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(1134, 295)
 rotation = 3.1415927
 connects_to = "GladeWestBelowRailing"
-rule = SubResource("Resource_00o4b")
 
 [node name="ToGladeWestAboveLake" parent="GladeWestAboveTopMiddleElevator" unique_id=169197402 instance=ExtResource("6_iuwuh")]
 editor_description = "requires rolling into a Wind Blower to change its direction. again, not sure how this will be handed with split roll so for now setting it to just Ability: Roll. LOOK AT THIS LATER"
@@ -892,7 +467,6 @@ modulate = Color(1, 0, 0.5019608, 1)
 position = Vector2(1120.0001, 331.00003)
 rotation = 2.3561945
 connects_to = "GladeWestAboveLake"
-rule = SubResource("Resource_oym3q")
 
 [node name="GladeWestBelowRailing" parent="." unique_id=874656622 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -926,7 +500,6 @@ modulate = Color(0, 1, 1, 1)
 position = Vector2(919, 271)
 rotation = 3.1415927
 connects_to = "GladeWestBlueOrb"
-rule = SubResource("Resource_d472g")
 
 [node name="ToGladeWestNearBlueOrb" parent="GladeWestBelowRailing" unique_id=1598934021 instance=ExtResource("6_iuwuh")]
 position = Vector2(928, 283)
@@ -938,7 +511,6 @@ modulate = Color(1, 0.5019608, 0.5019608, 1)
 position = Vector2(1008, 227)
 rotation = -1.5707964
 connects_to = "GladeWestBeforeCliffs"
-rule = SubResource("Resource_4oa2o")
 
 [node name="GladeWestAboveBirdBench" parent="." unique_id=1972666163 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -976,7 +548,6 @@ modulate = Color(0, 0, 1, 1)
 position = Vector2(-161, 14)
 rotation = -1.5707964
 connects_to = "GladeWestAboveTopMiddleElevator"
-rule = SubResource("Resource_0jc6j")
 
 [node name="ToGladeWestLake" parent="GladeWestElevatorBench" unique_id=714489239 instance=ExtResource("6_iuwuh")]
 position = Vector2(-135, 78)
@@ -988,7 +559,6 @@ modulate = Color(1, 0, 0.5019608, 1)
 position = Vector2(-319, 29)
 rotation = 3.1415927
 connects_to = "GladeWestAboveLake"
-rule = SubResource("Resource_jovf2")
 
 [node name="GladeWestNearBlueOrb" parent="." unique_id=1991868290 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)
@@ -1006,7 +576,6 @@ editor_description = "Ability: Soul Bond can be skipped with moderately tight ti
 self_modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(-317, -39)
 connects_to = "GladeWestBelowRailing"
-rule = SubResource("Resource_gfsue")
 
 [node name="Label" type="Label" parent="GladeWestNearBlueOrb/ToGladeWestBelowRailing" unique_id=1874145367]
 offset_left = -3.0
@@ -1032,7 +601,6 @@ position = Vector2(-631, -37)
 texture = SubResource("AtlasTexture_oym3q")
 location_name = "Glade Blue Orb (6,14) "
 location_id = 3005
-rule = SubResource("Resource_mwtsn")
 
 [node name="ToGladeWestNearBlueOrb" parent="GladeWestBlueOrb" unique_id=1692470830 instance=ExtResource("6_iuwuh")]
 position = Vector2(-368, -60)
@@ -1049,14 +617,12 @@ modulate = Color(1, 0.5019608, 0, 1)
 position = Vector2(-128, 92)
 rotation = -1.5707964
 connects_to = "GladeWestElevatorBench"
-rule = SubResource("Resource_yrpvg")
 
 [node name="ToGladeWestBelowStartLeft" parent="GladeWestLake" unique_id=785718392 instance=ExtResource("6_iuwuh")]
 editor_description = "can be done without box crabs with a well timed coyote jump"
 self_modulate = Color(1, 0.5019608, 0.5019608, 1)
 position = Vector2(-72, 80)
 connects_to = "GladeWestBelowStartLeft"
-rule = SubResource("Resource_1clhn")
 
 [node name="Label" type="Label" parent="GladeWestLake/ToGladeWestBelowStartLeft" unique_id=1713896855]
 offset_left = -4.0
@@ -1070,7 +636,6 @@ modulate = Color(1, 0.5019608, 1, 1)
 position = Vector2(-205, 91)
 rotation = 3.1415927
 connects_to = "WaterworksEntrance"
-rule = SubResource("Resource_f7gos")
 
 [node name="GladeWestBelowStartLeft" parent="." unique_id=1173547258 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.5019608, 0.5019608, 0.41960785)
@@ -1111,7 +676,6 @@ connects_to = "GladeWestBelowStartLeft"
 modulate = Color(0, 1, 1, 1)
 position = Vector2(70, 75)
 connects_to = "GladeWestBelowStartRight"
-rule = SubResource("Resource_lyfs4")
 
 [node name="GladeWestBelowStartRight" parent="." unique_id=1824658537 instance=ExtResource("1_4b1yi")]
 color = Color(0, 1, 1, 0.41960785)
@@ -1122,14 +686,12 @@ modulate = Color(1, 1, 0, 1)
 position = Vector2(71, 90)
 rotation = 3.1415927
 connects_to = "GladeWestBelowStartMiddle"
-rule = SubResource("Resource_ndomm")
 
 [node name="ToGladeWestWarehouse" parent="GladeWestBelowStartRight" unique_id=1985846733 instance=ExtResource("6_iuwuh")]
 editor_description = "can be done without box crabs with a coyote jump"
 modulate = Color(0.5019608, 0, 1, 1)
 position = Vector2(88, 83)
 connects_to = "GladeWestWarehouse"
-rule = SubResource("Resource_k5fb1")
 
 [node name="GladeWestWarehouse" parent="." unique_id=1167655691 instance=ExtResource("1_4b1yi")]
 color = Color(0.5019608, 0, 1, 0.41960785)
@@ -1141,7 +703,6 @@ position = Vector2(168, 70)
 texture = ExtResource("15_1fnyu")
 location_name = "Glade Quill (12,12)"
 location_id = 2002
-rule = SubResource("Resource_k5dmd")
 
 [node name="GladeWarehouseButton" parent="GladeWestWarehouse" unique_id=1312583356 instance=ExtResource("5_wxaf2")]
 position = Vector2(323, 99)
@@ -1151,7 +712,6 @@ event_name = "GladeWarehouseButton"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(341, 94)
 connects_to = "GladeCastleEntrance"
-rule = SubResource("Resource_m310b")
 
 [node name="ToGladeWestBelowStartRight" parent="GladeWestWarehouse" unique_id=2120170044 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
@@ -1171,7 +731,6 @@ event_name = "GladeWestBenchButton"
 position = Vector2(-361, 0)
 rotation = -1.5707964
 connects_to = "GladeWestNearBlueOrb"
-rule = SubResource("Resource_g4mkl")
 
 [node name="ToGladeWestElevatorBench" parent="GladeWestAboveLake" unique_id=1760202080 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 0, 1)
@@ -1190,13 +749,11 @@ modulate = Color(0.2509804, 1, 0.5019608, 1)
 position = Vector2(-351, 77)
 rotation = 1.5707964
 connects_to = "GladeWestBeforeWaterworks"
-rule = SubResource("Resource_sqd43")
 
 [node name="ToGladeWestLake" parent="GladeWestAboveLake" unique_id=2113223547 instance=ExtResource("6_iuwuh")]
 position = Vector2(-198, 73)
 rotation = 1.5707964
 connects_to = "GladeWestLake"
-rule = SubResource("Resource_g6ttw")
 
 [node name="GladeWestSwampTunnel" parent="." unique_id=2044868770 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 0.5019608, 0.41960785)
@@ -1213,7 +770,6 @@ editor_description = "also doable with a tight slide jump + pulleys"
 modulate = Color(0.2509804, 1, 0.5019608, 1)
 position = Vector2(-388, 130)
 connects_to = "GladeWestBeforeWaterworks"
-rule = SubResource("Resource_tdocv")
 
 [node name="GladeWestBeforeWaterworks" parent="." unique_id=706251094 instance=ExtResource("1_4b1yi")]
 editor_description = "if box crabs are made to disappear entirely without the item, instead of unmoveable, this will have to be split into two regions."
@@ -1259,7 +815,6 @@ connects_to = "GladeWestBelowRailing"
 position = Vector2(-238, -173)
 rotation = -1.5707964
 connects_to = "GladeWestCliffsOutlook"
-rule = SubResource("Resource_7tnoh")
 
 [node name="GladeWestCliffsOutlook" parent="." unique_id=365538028 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)
@@ -1275,7 +830,6 @@ connects_to = "GladeWestBeforeCliffs"
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-251, -248)
 connects_to = "GladeWestTopElevator"
-rule = SubResource("Resource_oy6ek")
 
 [node name="GladeWestTopElevator" parent="." unique_id=1342107164 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0, 1, 0.41960785)
@@ -1302,13 +856,11 @@ connects_to = "GladeWestBelowRailing"
 modulate = Color(1, 0.2509804, 0.2509804, 1)
 position = Vector2(-194, -247)
 connects_to = "GladeWestSkyDragon"
-rule = SubResource("Resource_4240b")
 
 [node name="ToGladeWestBreakableWallByDragon" parent="GladeWestTopElevator" unique_id=1500593504 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5372549, 0, 0.44705883, 1)
 position = Vector2(-61, -173)
 connects_to = "GladeWestBreakableWallByDragon"
-rule = ExtResource("18_toh2j")
 
 [node name="GladeWestSkyDragon" parent="." unique_id=1463746411 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.2509804, 0.2509804, 0.41960785)
@@ -1328,7 +880,6 @@ connects_to = "GladeWestTopElevator"
 [node name="ToGladeWestBeforeBrazier" parent="GladeWestSkyDragon" unique_id=117906404 instance=ExtResource("6_iuwuh")]
 position = Vector2(-58, -235)
 connects_to = "GladeWestBeforeBrazier"
-rule = SubResource("Resource_44gxs")
 
 [node name="GladeWestBeforeBrazier" parent="." unique_id=2032772188 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)
@@ -1357,7 +908,6 @@ modulate = Color(1, 0, 1, 1)
 position = Vector2(-60, -202)
 rotation = 3.1415927
 connects_to = "GladeWestTopElevator"
-rule = SubResource("Resource_dwo76")
 
 [node name="ToGladeWestBelowRailing" parent="GladeWestBeforeBrazier" unique_id=1513839013 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 1, 0.5019608, 1)
@@ -1370,14 +920,12 @@ modulate = Color(1, 0, 0, 1)
 position = Vector2(122, -254)
 rotation = -1.5707964
 connects_to = "GladeWestBrazier"
-rule = SubResource("Resource_hoqkw")
 
 [node name="ToGladeWestBreakableWallByDragon" parent="GladeWestBeforeBrazier" unique_id=692854305 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5372549, 0, 0.44705883, 1)
 position = Vector2(23.000008, -142.00002)
 rotation = 2.3561945
 connects_to = "GladeWestBreakableWallByDragon"
-rule = ExtResource("18_jbh7q")
 
 [node name="GladeWestBrazier" parent="." unique_id=1926090929 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0, 0, 0.41960785)
@@ -1393,7 +941,6 @@ modulate = Color(1, 1, 0, 1)
 position = Vector2(95, -273)
 rotation = 3.1415927
 connects_to = "GladeWestPostBrazier"
-rule = SubResource("Resource_beasc")
 
 [node name="GladeWestPostBrazier" parent="." unique_id=944521765 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 0, 0.41960785)
@@ -1404,7 +951,6 @@ modulate = Color(0, 0.015686275, 1, 1)
 position = Vector2(23, -309)
 rotation = 3.1415927
 connects_to = "GladeWestBeforeFruit"
-rule = SubResource("Resource_vqp3x")
 
 [node name="ToGladeWestBeforeBrazier" parent="GladeWestPostBrazier" unique_id=1399081464 instance=ExtResource("6_iuwuh")]
 position = Vector2(24, -256)
@@ -1416,7 +962,6 @@ modulate = Color(1, 0.2509804, 0.2509804, 1)
 position = Vector2(-58, -260)
 rotation = 2.3561945
 connects_to = "GladeWestSkyDragon"
-rule = SubResource("Resource_qcuom")
 
 [node name="GladeWestBeforeFruit" parent="." unique_id=1994498789 instance=ExtResource("1_4b1yi")]
 color = Color(0, 0, 1, 0.41960785)
@@ -1427,7 +972,6 @@ modulate = Color(0, 1, 0, 1)
 position = Vector2(-132, -276)
 rotation = 2.3561945
 connects_to = "GladeWestBelowFruit"
-rule = SubResource("Resource_0j0o5")
 
 [node name="ToGladeWestPostBrazier" parent="GladeWestBeforeFruit" unique_id=373903216 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
@@ -1445,7 +989,6 @@ modulate = Color(0, 1, 1, 1)
 position = Vector2(-144, -311)
 rotation = 3.1415927
 connects_to = "GladeWestFruit"
-rule = SubResource("Resource_djsc6")
 
 [node name="GladeWestFruit" parent="." unique_id=1788518637 instance=ExtResource("1_4b1yi")]
 color = Color(0, 1, 1, 0.41960785)
@@ -1460,7 +1003,6 @@ location_id = 5002
 modulate = Color(0, 0, 1, 1)
 position = Vector2(-143, -328)
 connects_to = "GladeWestBeforeFruit"
-rule = SubResource("Resource_hsej3")
 
 [node name="ToGladeWestBelowFruit" parent="GladeWestFruit" unique_id=1189932749 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)

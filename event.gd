@@ -7,5 +7,5 @@ extends LogicalBase
 func to_json() -> Dictionary:
 	return {
 		"name": event_name if event_name else name,
-		"access_rule": rule.to_json()
+		"access_rule": rule
 	}

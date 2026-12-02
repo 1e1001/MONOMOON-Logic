@@ -54,6 +54,9 @@ enum Item {
 	EmblemSky,
 	EmblemCrown,
 	
+	DragonEggCrack = 8000,
+	Braziers = 8003,
+	
 	Pulleys = 10000,
 	DirectionalBlocks,
 	BouncyFlowers,
@@ -75,7 +78,6 @@ enum Item {
 	PipeLevers,
 	SwingingHammers,
 	Mech,
-	Braziers,
 	
 	WindBlowers = 11000,
 	BoxCrabs,
@@ -93,6 +95,7 @@ enum Item {
 	AbilityDizzy = 12000,
 	AbilitySleep,
 	AbilityRoll,
+	AbilityProgressiveRoll,
 	AbilitySelfInfusion,
 	AbilityFrameLocking,
 	AbilityMoonSeparation
