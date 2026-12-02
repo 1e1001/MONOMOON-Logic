@@ -13,7 +13,6 @@ var connection_name: String:
 func to_json() -> Dictionary:
 	return {
 		"name": connection_name,
-		# man
 		"connects": connects_to if connects_to else "UNDEFINED",
-		"rule": rule.to_json()
+		"access_rule": rule.to_json()
 	}

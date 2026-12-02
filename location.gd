@@ -9,6 +9,6 @@ func to_json() -> Dictionary:
 	return {
 		"name": location_name if location_name else name,
 		"id": location_id,
-		"rule": rule.to_json(),
+		"access_rule": rule.to_json(),
 		"pos": [global_position.x, global_position.y]
 	}

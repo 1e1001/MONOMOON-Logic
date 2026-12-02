@@ -155,6 +155,9 @@ func verify() -> bool:
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
 			if child is LogicalBase:
+				if child.todo:
+					push_error("TODO: %s" % child.get_path())
+				
 				var items = compress_rule(child.rule, child)
 				if not items.is_empty():
 					for i in items:

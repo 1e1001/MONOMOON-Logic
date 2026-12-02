@@ -18,6 +18,8 @@
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="15_1fnyu"]
 [ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="16_64rho"]
 [ext_resource type="Script" uid="uid://brojiosbcfdih" path="res://rules/rule_and.gd" id="17_eeup7"]
+[ext_resource type="Resource" uid="uid://2xevb5of67lb" path="res://rules/dizzy_breakable_wall_rule.tres" id="18_jbh7q"]
+[ext_resource type="Resource" uid="uid://chi62ewway3su" path="res://rules/breakable_wall_rule.tres" id="18_toh2j"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ef8bs"]
 atlas = ExtResource("9_7prgb")
@@ -424,7 +426,6 @@ metadata/_custom_type_script = "uid://civlkwx5u5hae"
 [node name="Glade" type="Node2D" unique_id=238699749]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1806280294]
-visible = false
 offset_left = -1460.0
 offset_top = -614.00006
 offset_right = 4540.0
@@ -790,6 +791,13 @@ position = Vector2(1497, 179)
 rotation = -1.5707964
 connects_to = "GladeWestAboveBirdBench"
 rule = SubResource("Resource_uy418")
+
+[node name="Connection" parent="GladeWestBirdBench" unique_id=1518983970 instance=ExtResource("6_iuwuh")]
+self_modulate = Color(0.5372549, 0, 0.44705883, 1)
+position = Vector2(1292, 224)
+scale = Vector2(-1, -1)
+connects_to = "GladeWestBreakableWallByDragon"
+rule = ExtResource("18_jbh7q")
 
 [node name="GladeAboveStartButton" parent="." unique_id=1303753435 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -1296,6 +1304,12 @@ position = Vector2(-194, -247)
 connects_to = "GladeWestSkyDragon"
 rule = SubResource("Resource_4240b")
 
+[node name="ToGladeWestBreakableWallByDragon" parent="GladeWestTopElevator" unique_id=1500593504 instance=ExtResource("6_iuwuh")]
+self_modulate = Color(0.5372549, 0, 0.44705883, 1)
+position = Vector2(-61, -173)
+connects_to = "GladeWestBreakableWallByDragon"
+rule = ExtResource("18_toh2j")
+
 [node name="GladeWestSkyDragon" parent="." unique_id=1463746411 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.2509804, 0.2509804, 0.41960785)
 polygon = PackedVector2Array(-197, -230, -197, -249, -61, -249, -61, -211, -133, -211, -126, -217, -126, -224, -132, -229, -137, -229, -137, -224, -163, -224, -173, -235, -193, -235)
@@ -1357,6 +1371,13 @@ position = Vector2(122, -254)
 rotation = -1.5707964
 connects_to = "GladeWestBrazier"
 rule = SubResource("Resource_hoqkw")
+
+[node name="ToGladeWestBreakableWallByDragon" parent="GladeWestBeforeBrazier" unique_id=692854305 instance=ExtResource("6_iuwuh")]
+self_modulate = Color(0.5372549, 0, 0.44705883, 1)
+position = Vector2(23.000008, -142.00002)
+rotation = 2.3561945
+connects_to = "GladeWestBreakableWallByDragon"
+rule = ExtResource("18_jbh7q")
 
 [node name="GladeWestBrazier" parent="." unique_id=1926090929 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0, 0, 0.41960785)
@@ -1461,3 +1482,23 @@ connects_to = "GladeWestSkyDragon"
 position = Vector2(-267, -256)
 rotation = 1.5707964
 connects_to = "GladeWestCliffsOutlook"
+
+[node name="GladeWestBreakableWallByDragon" parent="." unique_id=2078597765 instance=ExtResource("1_4b1yi")]
+color = Color(0.5372549, 0, 0.44705883, 0.41960785)
+polygon = PackedVector2Array(6, -140, 24, -140, 24, -117, 30, -117, 30, -109, 24, -109, 6, -109)
+
+[node name="ToGladeWestBirdBench" parent="GladeWestBreakableWallByDragon" unique_id=1932223093 instance=ExtResource("6_iuwuh")]
+self_modulate = Color(0.14901961, 1, 1, 1)
+position = Vector2(30, -103)
+connects_to = "GladeWestBirdBench"
+
+[node name="ToGladeWestBeforeBrazier" parent="GladeWestBreakableWallByDragon" unique_id=556035212 instance=ExtResource("6_iuwuh")]
+position = Vector2(34, -129)
+rotation = -0.7853982
+connects_to = "GladeWestBeforeBrazier"
+
+[node name="ToGladeWestBelowRailing" parent="GladeWestBreakableWallByDragon" unique_id=1675769885 instance=ExtResource("6_iuwuh")]
+self_modulate = Color(0.5019608, 1, 0.5019608, 1)
+position = Vector2(-23, -139)
+scale = Vector2(-1, -1)
+connects_to = "GladeWestBelowRailing"
