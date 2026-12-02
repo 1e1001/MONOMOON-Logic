@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://rg7voqdfvjb2"]
+
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_s5ft7"]
+[ext_resource type="Script" uid="uid://byfgifvau4wpi" path="res://subregion.gd" id="2_hdaxq"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="3_snj34"]
+[ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="4_p4xew"]
+[ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="5_p4xew"]
+[ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="6_75p5a"]
+
+[node name="Den" type="Node2D" unique_id=994604743]
+
+[node name="MAP" type="TextureRect" parent="." unique_id=74109518]
+texture_filter = 1
+offset_left = -199.00002
+offset_top = -270.0
+offset_right = 5801.0
+offset_bottom = 2158.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_s5ft7")
+expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="DenEntrance" type="Polygon2D" parent="." unique_id=1229389734]
+color = Color(1, 0.39100003, 0.13, 0.5882353)
+polygon = PackedVector2Array(2349, 354, 2349, 379, 2375, 379, 2395, 360, 2424, 360, 2431, 367, 2449, 367, 2456, 374, 2484, 374, 2490, 368, 2530, 368, 2530, 373, 2536, 379, 2536, 385, 2588, 386, 2588, 379, 2601, 379, 2601, 365, 2586, 365, 2586, 354, 2576, 344, 2563, 344, 2563, 335, 2540, 335, 2530, 344, 2530, 349, 2536, 349, 2532, 352, 2513, 352, 2507, 345, 2456, 345, 2449, 352, 2441, 352, 2434, 346, 2423, 346, 2410, 334, 2394, 347, 2371, 347, 2364, 353)
+script = ExtResource("2_hdaxq")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="Location" type="Sprite2D" parent="DenEntrance" unique_id=389321454]
+position = Vector2(2472.0002, 370.00003)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("3_snj34")
+script = ExtResource("4_p4xew")
+location_name = "Den Checkpoint (21, 13)"
+location_id = 10002
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToDenPorcupineIntro" type="Sprite2D" parent="DenEntrance" unique_id=296812891]
+modulate = Color(0.5666666, 0, 1, 1)
+z_index = 1
+position = Vector2(2588, 373)
+rotation = -0.7153539
+texture = ExtResource("5_p4xew")
+script = ExtResource("6_75p5a")
+connects_to = "DenPorcupineIntro"
+rule = "Pulleys & Porcupines"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="DenPorcupineIntro" type="Polygon2D" parent="." unique_id=1132880514]
+color = Color(0.5666666, 0, 1, 0.52156866)
+polygon = PackedVector2Array(2563, 335, 2563, 344, 2576, 344, 2586, 354, 2586, 365, 2601, 365, 2601, 361, 2610, 361, 2617, 368, 2659, 368, 2670, 379, 2670, 386, 2701, 386, 2707, 392, 2707, 365, 2714, 365, 2714, 354, 2707, 347, 2701, 347, 2695, 341, 2677, 341, 2671, 347, 2660, 347, 2654, 341, 2593, 341, 2588, 335)
+script = ExtResource("2_hdaxq")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToDenEntrance" type="Sprite2D" parent="DenPorcupineIntro" unique_id=1549623274]
+modulate = Color(1, 0.39100003, 0.13, 1)
+z_index = 1
+position = Vector2(2570, 340)
+rotation = -3.1370397
+texture = ExtResource("5_p4xew")
+script = ExtResource("6_75p5a")
+connects_to = "DenEntrance"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Location" type="Sprite2D" parent="DenPorcupineIntro" unique_id=1094738227]
+position = Vector2(2627, 362)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("3_snj34")
+script = ExtResource("4_p4xew")
+location_name = "Den Checkpoint (22, 13)"
+location_id = 10081
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToDenMoleIntro" type="Sprite2D" parent="DenPorcupineIntro" unique_id=109443731]
+modulate = Color(0, 0.5795103, 0.8890376, 1)
+z_index = 1
+position = Vector2(2708.0002, 378.99997)
+rotation = 0.00025510788
+texture = ExtResource("5_p4xew")
+script = ExtResource("6_75p5a")
+connects_to = "DenEntrance"
+rule = "Porcupines & (Pulleys | AbilitySelfInfusion)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="DenMoleIntro" type="Polygon2D" parent="." unique_id=1101704257]
+color = Color(0, 0.5785001, 0.89, 0.5176471)
+polygon = PackedVector2Array(2707, 392, 2707, 365, 2720, 365, 2726, 371, 2768, 371, 2774, 377, 2779, 377, 2779, 385, 2749, 385, 2743, 379, 2727, 379, 2727, 385, 2714, 385)
+script = ExtResource("2_hdaxq")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToDenPorcupineIntro" type="Sprite2D" parent="DenMoleIntro" unique_id=154726311]
+modulate = Color(0.54883343, 0, 0.89, 1)
+z_index = 1
+position = Vector2(2708.0002, 359.00003)
+rotation = -3.1370738
+texture = ExtResource("5_p4xew")
+script = ExtResource("6_75p5a")
+connects_to = "DenPorcupineIntro"
+rule = "Pulleys & Porcupines"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
