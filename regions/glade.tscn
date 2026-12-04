@@ -170,10 +170,10 @@ connects_to = "GladeEastAboveDen"
 
 [node name="ToDenEntrance" parent="GladeEast" unique_id=1384378994 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.39100003, 0.13, 1)
-position = Vector2(26, -29)
+position = Vector2(28, -36)
 rotation = -6.283336
 connects_to = "DenEntrance"
-rule = "Pulleys"
+rule = "Pulleys | AbilitySelfInfusion"
 
 [node name="GladeEastBeforeDenEntrance" parent="." unique_id=1436370469 instance=ExtResource("1_4b1yi")]
 position = Vector2(1228, -2)
