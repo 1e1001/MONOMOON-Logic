@@ -168,6 +168,13 @@ position = Vector2(11, -42)
 rotation = 4.712389
 connects_to = "GladeEastAboveDen"
 
+[node name="ToDenEntrance" parent="GladeEast" unique_id=1384378994 instance=ExtResource("6_iuwuh")]
+modulate = Color(1, 0.39100003, 0.13, 1)
+position = Vector2(28, -36)
+rotation = -6.283336
+connects_to = "DenEntrance"
+rule = "Pulleys | AbilitySelfInfusion"
+
 [node name="GladeEastBeforeDenEntrance" parent="." unique_id=1436370469 instance=ExtResource("1_4b1yi")]
 position = Vector2(1228, -2)
 color = Color(1, 0, 1, 0.41960785)
@@ -195,6 +202,13 @@ self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-275, -11)
 scale = Vector2(-1, -1)
 connects_to = "SkyRuinsEntrance"
+
+[node name="ToDenEntrance" parent="GladeEastBeforeDenEntrance" unique_id=1292249943 instance=ExtResource("6_iuwuh")]
+modulate = Color(1, 0.39100003, 0.13, 1)
+position = Vector2(-223, 25)
+rotation = -6.283336
+connects_to = "DenEntrance"
+rule = "AbilitySelfInfusion"
 
 [node name="GladeEastCastleQuill" parent="." unique_id=1382154829 instance=ExtResource("1_4b1yi")]
 position = Vector2(1027, 1)
@@ -242,6 +256,13 @@ position = Vector2(-187, -61)
 rotation = 4.712389
 connects_to = "GladeLeftSkyRuins"
 
+[node name="ToDenEntrance" parent="GladeEastBottomLeftSkyRuins" unique_id=1731132510 instance=ExtResource("6_iuwuh")]
+modulate = Color(1, 0.39100003, 0.13, 1)
+position = Vector2(-209, 6.9999943)
+rotation = -4.7190456
+connects_to = "DenEntrance"
+rule = "AbilitySelfInfusion"
+
 [node name="GladeEastAboveDen" parent="." unique_id=936918603 instance=ExtResource("1_4b1yi")]
 position = Vector2(1240, 13)
 color = Color(0, 1, 0, 0.41960785)
@@ -274,6 +295,13 @@ connects_to = "GladeEast"
 modulate = Color(1, 1, 0, 1)
 position = Vector2(85, -63)
 connects_to = "GladeEastBouncyFlowers"
+
+[node name="ToDenEntrance" parent="GladeEastAboveDen" unique_id=95555809 instance=ExtResource("6_iuwuh")]
+modulate = Color(1, 0.39100003, 0.13, 1)
+position = Vector2(-171, -3.0000029)
+rotation = -4.7190456
+connects_to = "DenEntrance"
+rule = "AbilitySelfInfusion"
 
 [node name="GladeLeftSkyRuins" parent="." unique_id=85360349 instance=ExtResource("1_4b1yi")]
 position = Vector2(1338, -80)
