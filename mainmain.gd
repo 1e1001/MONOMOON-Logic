@@ -40,6 +40,8 @@ func verify() -> bool:
 		else:
 			events.append(n)
 	
+	var connections = []
+	
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
 			if child is LogicalBase:
@@ -65,6 +67,11 @@ func verify() -> bool:
 					_verified = false
 				elif child.name != "To" + child.connects_to:
 					child.name = "To" + child.connects_to
+				if child.connection_name in connections:
+					push_error("Duplicate connection '%s'" % child.connection_name)
+					_verified = false
+				else:
+					connections.append(child.connection_name)
 				if child.bidirectional:
 					# GladeEast
 					var parent = get_tree().root.find_child(child.connects_to, true, false)

@@ -570,14 +570,14 @@ event_name = "DenEOBPulley"
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToDenCanvernsEntrance2" type="Sprite2D" parent="DenCentralRailsEast" unique_id=668429404]
+[node name="ToDenEastOfBench" type="Sprite2D" parent="DenCentralRailsEast" unique_id=668429404]
 editor_description = "Depends on implementation of Pulleys"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(2797, 478)
 rotation = -1.575661
 texture = ExtResource("5_p4xew")
 script = ExtResource("6_75p5a")
-connects_to = "DenCavernsEntrance"
+connects_to = "DenEastOfBench"
 rule = "DenEOBPulley & Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
