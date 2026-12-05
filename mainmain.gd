@@ -53,22 +53,22 @@ func verify() -> bool:
 					for i in items:
 						if i in Item: continue
 						if i in events: continue
-						push_error("Unknown item or event '%s' (%s)" % [i, child.get_path()])
+						push_error("%s: Unknown item or event '%s'" % [child.get_path(), i])
 						_verified = false
 			if child is Connection:
 				if child.skip_verify:
-					push_warning("Skipping verification for %s" % child.get_path())
+					push_warning("%s: Skipping verification" % child.get_path())
 					continue
 				if child.connects_to == null or child.connects_to == '':
-					push_error("Connection is null at %s" % child.get_path())
+					push_error("%s: Connection is null" % child.get_path())
 					_verified = false
 				elif child.connects_to not in subregions:
-					push_error("Unknown region '%s' (%s)" % [child.connects_to, child.get_path()])
+					push_error("%s: Unknown region '%s'" % [child.get_path(), child.connects_to])
 					_verified = false
 				elif child.name != "To" + child.connects_to:
 					child.name = "To" + child.connects_to
 				if child.connection_name in connections:
-					push_error("Duplicate connection '%s'" % child.connection_name)
+					push_error("%s: Duplicate connection '%s'" % [child.get_path(), child.connection_name])
 					_verified = false
 				else:
 					connections.append(child.connection_name)
@@ -85,6 +85,12 @@ func verify() -> bool:
 					sibling.connects_to = child.get_parent().name
 					parent.add_child(sibling)
 					prints("Created bidirectional connection %s -> %s" % [parent.name, sibling.connects_to])
+				if child.rule.strip_edges().is_empty():
+					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
+					child.rule = "False"
+				if child.rule.strip_edges() == "False":
+					push_error("%s: False rule" % child.get_path())
+					_verified = false
 	
 	return _verified
 
