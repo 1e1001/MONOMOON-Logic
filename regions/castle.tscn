@@ -6,191 +6,17 @@
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="3_r2r2c"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="4_covp4"]
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="5_hgpbq"]
-[ext_resource type="Script" uid="uid://dbvqn76tp8ja5" path="res://rules/option.gd" id="6_o7n2p"]
-[ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="7_n4l8c"]
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="8_hdk6o"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="9_t2p8e"]
-[ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="10_lha3b"]
-[ext_resource type="Script" uid="uid://dh8hag7hy0535" path="res://rules/rule_base.gd" id="11_mbgyu"]
-[ext_resource type="Script" uid="uid://dsh5g2ydiho11" path="res://rules/rule_or.gd" id="12_6fny2"]
-[ext_resource type="Script" uid="uid://hp2ypgvjwb3q" path="res://rules/rule_hasany.gd" id="13_d0jte"]
-[ext_resource type="Script" uid="uid://brojiosbcfdih" path="res://rules/rule_and.gd" id="14_3uycy"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="15_ti1yw"]
-
-[sub_resource type="Resource" id="Resource_ssnfm"]
-script = ExtResource("7_n4l8c")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_iaru6"]
-script = ExtResource("7_n4l8c")
-item = "CastlePowerSwitch"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_hhja0"]
-script = ExtResource("7_n4l8c")
-item = "CastleEastDoor"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_tgeke"]
-script = ExtResource("7_n4l8c")
-item = "CastleOpenDoor"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_k6xoq"]
-script = ExtResource("7_n4l8c")
-item = "CastlePowerSwitch"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_mb71y"]
-script = ExtResource("10_lha3b")
-item_names = Array[String](["Pulleys", "Repel Stones"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_340bl"]
-script = ExtResource("10_lha3b")
-item_names = Array[String](["Pulleys", "Repel Stones", "Ability: Dizzy", "Ability: Roll Wall Smash", "Ability: Soul Bond"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_p1eyy"]
-script = ExtResource("7_n4l8c")
-item = "CastlePowerSwitch"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_eiqr5"]
-script = ExtResource("7_n4l8c")
-item = "CastlePowerSwitch"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_ef8bs"]
-script = ExtResource("7_n4l8c")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_mdm1d"]
-script = ExtResource("7_n4l8c")
-item = "CastleEastDoor"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_n2kko"]
-script = ExtResource("7_n4l8c")
-item = "CastlePowerSwitch"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_fjoxh"]
-script = ExtResource("10_lha3b")
-item_names = Array[String](["Pulleys", "FlowersPulleyOpen"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_bryhg"]
-script = ExtResource("7_n4l8c")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_gl1ta"]
-script = ExtResource("12_6fny2")
-children = Array[ExtResource("11_mbgyu")]([SubResource("Resource_fjoxh"), SubResource("Resource_bryhg")])
-metadata/_custom_type_script = "uid://dsh5g2ydiho11"
-
-[sub_resource type="Resource" id="Resource_021r8"]
-script = ExtResource("10_lha3b")
-item_names = Array[String](["Lyre", "Directional Blocks"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_vbsug"]
-script = ExtResource("7_n4l8c")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_hdneo"]
-script = ExtResource("10_lha3b")
-item_names = Array[String](["OpenDirectionalBlocks", "Pulleys", "Bouncy Flowers"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_8cm2f"]
-script = ExtResource("7_n4l8c")
-item = "Bouncy Flowers"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_5rkah"]
-script = ExtResource("10_lha3b")
-item_names = Array[String](["Rail Platforms", "Box Crabs", "Bouncy Flowers"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_spdr1"]
-script = ExtResource("10_lha3b")
-item_names = Array[String](["Rail Platforms", "Progressive Acorns+Squirrels", "Bubble Pumps"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
-
-[sub_resource type="Resource" id="Resource_xs3j2"]
-script = ExtResource("7_n4l8c")
-item = "OpenDirectionalBlocks"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_gcg27"]
-script = ExtResource("7_n4l8c")
-item = "OpenDirectionalBlocks"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_ske78"]
-script = ExtResource("7_n4l8c")
-item = "Moonlight Platforms"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_nuvcx"]
-script = ExtResource("13_d0jte")
-item_names = Array[String](["Ability: Roll", "Ability: Roll Bonk"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
-[sub_resource type="Resource" id="Resource_jibdm"]
-script = ExtResource("14_3uycy")
-children = Array[ExtResource("11_mbgyu")]([SubResource("Resource_ske78"), SubResource("Resource_nuvcx")])
-metadata/_custom_type_script = "uid://brojiosbcfdih"
-
-[sub_resource type="Resource" id="Resource_xsutu"]
-script = ExtResource("7_n4l8c")
-item = "Ability: Frame Locking"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_1ytfk"]
-script = ExtResource("7_n4l8c")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_5u6qc"]
-script = ExtResource("7_n4l8c")
-item = "Moonlight Platforms"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5v5oc"]
 atlas = ExtResource("15_ti1yw")
 region = Rect2(20, 0, 15, 0)
 
-[sub_resource type="Resource" id="Resource_33a8q"]
-script = ExtResource("7_n4l8c")
-item = "Ability: Self Infusion"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_gdgqb"]
-script = ExtResource("7_n4l8c")
-item = "Moonlight Platforms"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_yqmwg"]
-script = ExtResource("7_n4l8c")
-item = "Moon Fragments"
-count = 4
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_33wkg"]
-script = ExtResource("13_d0jte")
-item_names = Array[String](["Ability: Roll", "Ability: Self Infusion"])
-metadata/_custom_type_script = "uid://hp2ypgvjwb3q"
-
 [node name="Castle" type="Node2D" unique_id=478018605]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1427746565]
-visible = false
 offset_left = -2059.0002
 offset_top = -512.0
 offset_right = 3940.9998
@@ -210,34 +36,36 @@ position = Vector2(-322, -37)
 texture = ExtResource("3_r2r2c")
 location_name = "Castle Quill West"
 location_id = 2005
+rule = "True"
 
 [node name="Checkpoint16;13" parent="CastleInterior" unique_id=326322864 instance=ExtResource("2_qfb7g")]
 position = Vector2(-203.00006, -46)
 texture = ExtResource("4_covp4")
 location_name = "Checkpoint (16,13)"
 location_id = 10000
+rule = "True"
 
 [node name="CastlePowerSwitch" parent="CastleInterior" unique_id=660489408 instance=ExtResource("5_hgpbq")]
 position = Vector2(-377, -58)
-rule = SubResource("Resource_ssnfm")
+rule = "Pulleys"
 
 [node name="ToCastlePaintings" parent="CastleInterior" unique_id=1020294716 instance=ExtResource("8_hdk6o")]
 position = Vector2(-254, -89)
 rotation = -1.5707964
 connects_to = "CastlePaintings"
-rule = SubResource("Resource_iaru6")
+rule = "CastlePowerSwitch"
 
 [node name="ToCastleEast" parent="CastleInterior" unique_id=270681766 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(10, -61)
 connects_to = "CastleEast"
-rule = SubResource("Resource_hhja0")
+rule = "CastleEastDoor"
 
 [node name="ToGladeCastleEntrance" parent="CastleInterior" unique_id=336589909 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 0, 1)
 position = Vector2(-105, -45)
 connects_to = "GladeCastleEntrance"
-rule = SubResource("Resource_tgeke")
+rule = "CastleOpenDoor"
 
 [node name="CastlePaintings" parent="." unique_id=1390209503 instance=ExtResource("1_fi8go")]
 position = Vector2(-101, -300)
@@ -250,6 +78,7 @@ modulate = Color(1, 1, 0, 1)
 position = Vector2(-72, -15)
 rotation = 1.5707964
 connects_to = "CastleInterior"
+rule = "True"
 
 [node name="PaintingCliffs" parent="CastlePaintings" unique_id=1470170110 instance=ExtResource("8_hdk6o")]
 position = Vector2(-29, -39)
@@ -296,25 +125,34 @@ modulate = Color(1, 0, 1, 1)
 position = Vector2(253, -24)
 rotation = 1.5707964
 connects_to = "CastleEast"
-rule = SubResource("Resource_k6xoq")
+rule = "CastlePowerSwitch"
 
 [node name="ToCastleAboveThrone" parent="CastlePaintings" unique_id=1318497352 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(114, -64)
 rotation = -1.5707964
 connects_to = "CastleAboveThrone"
-rule = SubResource("Resource_mb71y")
+rule = "Pulleys & RepelStones & AbilitySoulBond"
 
 [node name="ToCastleFireRoom" parent="CastlePaintings" unique_id=1017722928 instance=ExtResource("8_hdk6o")]
-modulate = Color(1, 0, 0, 1)
-position = Vector2(281, -62)
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(281, -35)
 connects_to = "CastleFireRoom"
-rule = SubResource("Resource_340bl")
+bidirectional = true
+rule = "Pulleys & RepelStones & AbilityDizzy & AbilitySoulBond & AbilityProgressiveRoll*3"
+
+[node name="Label" type="Label" parent="CastlePaintings/ToCastleFireRoom" unique_id=559457704]
+offset_left = -7.0
+offset_top = -12.0
+offset_right = 33.0
+offset_bottom = 11.0
+text = "Bi"
 
 [node name="ToGladeWestCastle" parent="CastlePaintings" unique_id=916015140 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-120, -43)
 connects_to = "GladeWestCastle"
+rule = "True"
 
 [node name="CastleEast" parent="." unique_id=168597936 instance=ExtResource("1_fi8go")]
 position = Vector2(327, -268)
@@ -327,29 +165,30 @@ position = Vector2(-199, 0)
 texture = ExtResource("3_r2r2c")
 location_name = "Castle Quill East"
 location_id = 2004
-rule = SubResource("Resource_p1eyy")
+rule = "CastleEastDoor"
 
 [node name="CastleEastDoor" parent="CastleEast" unique_id=1554834237 instance=ExtResource("5_hgpbq")]
 position = Vector2(-190, -33)
-rule = SubResource("Resource_eiqr5")
+event_name = "CastleEastDoor"
+rule = "CastlePowerSwitch"
 
 [node name="ToGladeCastleEast" parent="CastleEast" unique_id=2080348177 instance=ExtResource("8_hdk6o")]
 position = Vector2(-127, -35)
 connects_to = "GladeCastleEast"
-rule = SubResource("Resource_ef8bs")
+rule = "Pulleys"
 
 [node name="ToCastleInterior" parent="CastleEast" unique_id=1521367288 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(-211, 7)
 scale = Vector2(-1, -1)
 connects_to = "CastleInterior"
-rule = SubResource("Resource_mdm1d")
+rule = "CastleEastDoor"
 
 [node name="ToCastlePaintings" parent="CastleEast" unique_id=488034875 instance=ExtResource("8_hdk6o")]
 position = Vector2(-157, -56)
 rotation = 4.712389
 connects_to = "CastlePaintings"
-rule = SubResource("Resource_n2kko")
+rule = "CastlePowerSwitch"
 
 [node name="CastleAboveThrone" parent="." unique_id=1869747998 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -360,21 +199,18 @@ polygon = PackedVector2Array(1807, -121, 1828, -143, 1828, -149, 1811, -166, 180
 position = Vector2(1833, -124)
 rotation = 1.5620697
 connects_to = "CastlePaintings"
+rule = "True"
 
 [node name="ToCastleSpireBase" parent="CastleAboveThrone" unique_id=1764464180 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1861, -246)
 connects_to = "CastleSpireBase"
+rule = "True"
 
 [node name="CastleFireRoom" parent="." unique_id=1685061149 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
 color = Color(1, 0.0627451, 0.078431375, 0.41960785)
 polygon = PackedVector2Array(2044, -81, 2044, -112, 2052, -120, 2093, -120, 2101, -112, 2101, -81)
-
-[node name="ToCastlePaintings" parent="CastleFireRoom" unique_id=889561813 instance=ExtResource("8_hdk6o")]
-position = Vector2(2040, -110)
-rotation = 3.1415927
-connects_to = "CastlePaintings"
 
 [node name="CastleSpireBase" parent="." unique_id=2009070149 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -386,30 +222,34 @@ position = Vector2(1728.9999, 216.99998)
 texture = ExtResource("4_covp4")
 location_name = "Checkpoint (15,15)"
 location_id = 10056
+rule = "True"
 
 [node name="Checkpoint17;15" parent="CastleSpireBase" unique_id=1805323615 instance=ExtResource("2_qfb7g")]
 position = Vector2(1993, 217.00002)
 texture = ExtResource("4_covp4")
 location_name = "Checkpoint (17,15)"
 location_id = 10069
+rule = "True"
 
 [node name="ToCastleAboveThrone" parent="CastleSpireBase" unique_id=619708935 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(1859, 177)
 connects_to = "CastleAboveThrone"
+rule = "True"
 
 [node name="ToCastleSpireLyrePuzzle" parent="CastleSpireBase" unique_id=481561463 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(2026, 215)
 rotation = 1.5707964
 connects_to = "CastleSpireLyrePuzzle"
+rule = "True"
 
 [node name="ToCastleSpireFlowers" parent="CastleSpireBase" unique_id=244751820 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(1740, 183)
 scale = Vector2(-1, -1)
 connects_to = "CastleSpireFlowers"
-rule = SubResource("Resource_gl1ta")
+rule = "AbilitySelfInfusion | (Pulleys & FlowersPulleyOpen)"
 
 [node name="CastleSpireLyrePuzzle" parent="." unique_id=1805520715 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -419,21 +259,21 @@ polygon = PackedVector2Array(1645, 222, 1645, 241, 1693, 241, 1698, 246, 1698, 2
 [node name="OpenDirectionalBlocks" parent="CastleSpireLyrePuzzle" unique_id=591391784 instance=ExtResource("5_hgpbq")]
 position = Vector2(1861, 224)
 event_name = "OpenDirectionalBlocks"
-rule = SubResource("Resource_021r8")
+rule = "Lyre & DirectionalBlocks"
 
 [node name="ToCastleSpireBase" parent="CastleSpireLyrePuzzle" unique_id=1785781806 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(2009, 216)
 rotation = -1.5707964
 connects_to = "CastleSpireBase"
-rule = SubResource("Resource_vbsug")
+rule = "Pulleys"
 
 [node name="ToCastleSpireFlowers" parent="CastleSpireLyrePuzzle" unique_id=2034915021 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(1657, 218)
 rotation = -1.5707964
 connects_to = "CastleSpireFlowers"
-rule = SubResource("Resource_hdneo")
+rule = "OpenDirectionalBlocks & BouncyFlowers"
 
 [node name="CastleSpireFlowers" parent="." unique_id=44195639 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -443,24 +283,27 @@ polygon = PackedVector2Array(1638, 222, 1638, 217, 1626, 217, 1626, 211, 1614, 2
 [node name="FlowersPulleyOpen" parent="CastleSpireFlowers" unique_id=1196116624 instance=ExtResource("5_hgpbq")]
 position = Vector2(1717, 177)
 event_name = "FlowersPulleyOpen"
+rule = "True"
 
 [node name="ToCastleSpireBase" parent="CastleSpireFlowers" unique_id=865405457 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1738, 162)
 connects_to = "CastleSpireBase"
+rule = "True"
 
 [node name="ToCastleSpireLyrePuzzle" parent="CastleSpireFlowers" unique_id=1959283997 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1641, 218)
 rotation = 1.5707964
 connects_to = "CastleSpireLyrePuzzle"
+rule = "True"
 
 [node name="ToGreenhouseBottom" parent="CastleSpireFlowers" unique_id=2034056836 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1583, 148)
 rotation = -1.5707964
 connects_to = "GreenhouseBottom"
-rule = SubResource("Resource_8cm2f")
+rule = "BouncyFlowers"
 
 [node name="GreenhouseBottom" parent="." unique_id=1318799451 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -472,19 +315,28 @@ position = Vector2(1592.0001, 115.00001)
 texture = ExtResource("4_covp4")
 location_name = "Checkpoint (14,17)"
 location_id = 10070
+rule = "True"
 
 [node name="ToCastleSpireFlowers" parent="GreenhouseBottom" unique_id=1878644532 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(1607, 149)
 rotation = 1.5707964
 connects_to = "CastleSpireFlowers"
+rule = "True"
 
 [node name="ToGreenhouseTop" parent="GreenhouseBottom" unique_id=75339476 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 0.6156863, 1, 1)
 position = Vector2(1505, 89)
 rotation = -1.5707964
 connects_to = "GreenhouseTop"
-rule = SubResource("Resource_5rkah")
+rule = "RailPlatforms & BoxCrabs & BouncyFlowers"
+
+[node name="ToCastleSpirePostGreenhouse" parent="GreenhouseBottom" unique_id=118983188 instance=ExtResource("8_hdk6o")]
+modulate = Color(0.30588236, 0.47843137, 1, 1)
+position = Vector2(1623, 105)
+rotation = -1.5707964
+connects_to = "CastleSpirePostGreenhouse"
+rule = "ButtonCastleSpirePostGreenhouse & Pulleys"
 
 [node name="GreenhouseTop" parent="." unique_id=586168184 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -496,18 +348,20 @@ position = Vector2(1456, 51)
 texture = ExtResource("4_covp4")
 location_name = "Checkpoint (13,18)"
 location_id = 10071
+rule = "True"
 
 [node name="ToGreenhouseBottom" parent="GreenhouseTop" unique_id=1805938574 instance=ExtResource("8_hdk6o")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1485, 88)
 rotation = 1.5707964
 connects_to = "GreenhouseBottom"
+rule = "True"
 
 [node name="ToCastleSpirePostGreenhouse" parent="GreenhouseTop" unique_id=1385145030 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.30588236, 0.47843137, 1, 1)
 position = Vector2(1560, 76)
 connects_to = "CastleSpirePostGreenhouse"
-rule = SubResource("Resource_spdr1")
+rule = "RailPlatforms & Progressive Acorns+Squirrels*1 & BubblePumps"
 
 [node name="CastleSpirePostGreenhouse" parent="." unique_id=1370035480 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -519,12 +373,18 @@ modulate = Color(0, 1, 0, 1)
 position = Vector2(1613, 91)
 rotation = 1.5707964
 connects_to = "GreenhouseBottom"
+rule = "True"
 
 [node name="ToCastleSpireSternumLeft" parent="CastleSpirePostGreenhouse" unique_id=293268834 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 0.18431373, 1)
 position = Vector2(1669, 76)
 connects_to = "CastleSpireSternumLeft"
-rule = SubResource("Resource_xs3j2")
+rule = "OpenDirectionalBlocks"
+
+[node name="ButtonCastleSpirePostGreenhouse" parent="CastleSpirePostGreenhouse" unique_id=150637621 instance=ExtResource("5_hgpbq")]
+position = Vector2(1627.8899, 78.11885)
+event_name = "ButtonCastleSpirePostGreenhouse"
+rule = "True"
 
 [node name="CastleSpireSternumLeft" parent="." unique_id=586429144 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -536,27 +396,36 @@ modulate = Color(0.30588236, 0.47843137, 1, 1)
 position = Vector2(1671, 92)
 rotation = 3.1415927
 connects_to = "CastleSpirePostGreenhouse"
-rule = SubResource("Resource_gcg27")
+rule = "OpenDirectionalBlocks"
 
 [node name="ToCastleSpireBase" parent="CastleSpireSternumLeft" unique_id=1286348775 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1819, 139)
 rotation = 1.5707964
 connects_to = "CastleSpireBase"
+rule = "True"
 
 [node name="ToCastleSpirePeakLeft" parent="CastleSpireSternumLeft" unique_id=1011314873 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 1, 0.15686275, 1)
 position = Vector2(1758, 78)
 rotation = 3.1415927
 connects_to = "CastleSpirePeakLeft"
-rule = SubResource("Resource_jibdm")
+rule = "MoonlightPlatforms & AbilityProgressiveRoll*2"
 
 [node name="ToCastleSpireSternumRight" parent="CastleSpireSternumLeft" unique_id=811122771 instance=ExtResource("8_hdk6o")]
 editor_description = "is double sided with same requirements"
-modulate = Color(0.972549, 0.48235294, 0.2627451, 1)
+self_modulate = Color(0.972549, 0.48235294, 0.2627451, 1)
 position = Vector2(1848, 135)
 connects_to = "CastleSpireSternumRight"
-rule = SubResource("Resource_xsutu")
+bidirectional = true
+rule = "AbilityFrameLocking"
+
+[node name="Label" type="Label" parent="CastleSpireSternumLeft/ToCastleSpireSternumRight" unique_id=1410482286]
+offset_left = -9.0
+offset_top = -13.0
+offset_right = 31.0
+offset_bottom = 10.0
+text = "Bi"
 
 [node name="CastleSpirePeakLeft" parent="." unique_id=1355790428 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -568,24 +437,26 @@ position = Vector2(1718, 47)
 texture = ExtResource("4_covp4")
 location_name = "Checkpoint (15,18)"
 location_id = 10086
+rule = "True"
 
 [node name="ToCastleSpireSternumLeft" parent="CastleSpirePeakLeft" unique_id=1001527000 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 0.18431373, 1)
 position = Vector2(1781, 77)
 rotation = 1.5707964
 connects_to = "CastleSpireSternumLeft"
+rule = "True"
 
 [node name="ToCastleSpireOrb" parent="CastleSpirePeakLeft" unique_id=502699658 instance=ExtResource("8_hdk6o")]
 position = Vector2(1739, 61)
 rotation = 0.7853982
 connects_to = "CastleSpireOrb"
-rule = SubResource("Resource_1ytfk")
+rule = "AbilitySelfInfusion"
 
 [node name="ToCastleSpirePeak" parent="CastleSpirePeakLeft" unique_id=317422134 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.16862746, 0.101960786, 1, 1)
 position = Vector2(1775, 39)
 connects_to = "CastleSpirePeak"
-rule = SubResource("Resource_5u6qc")
+rule = "MoonlightPlatforms"
 
 [node name="CastleSpireOrb" parent="." unique_id=30827018 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -597,18 +468,20 @@ position = Vector2(1860, 110)
 texture = SubResource("AtlasTexture_5v5oc")
 location_name = "Glade Yellow Orb (16,17)"
 location_id = 3305
+rule = "True"
 
 [node name="ToCastleSpireSternumRight" parent="CastleSpireOrb" unique_id=1034715812 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.9529412, 0.48235294, 0.2627451, 1)
 position = Vector2(1873, 91)
 connects_to = "CastleSpireSternumRight"
-rule = SubResource("Resource_33a8q")
+rule = "AbilitySelfInfusion"
 
 [node name="ToCastleSpireBase" parent="CastleSpireOrb" unique_id=299397090 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1860, 123)
 rotation = 1.5707964
 connects_to = "CastleSpireBase"
+rule = "True"
 
 [node name="CastleSpirePeak" parent="." unique_id=707474491 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -620,11 +493,13 @@ modulate = Color(1, 1, 0.15686275, 1)
 position = Vector2(1775, 22)
 rotation = 3.1415927
 connects_to = "CastleSpirePeakLeft"
+rule = "True"
 
 [node name="ToCastleSpireMoon" parent="CastleSpirePeak" unique_id=1598344255 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.5019608, 1, 0, 1)
 position = Vector2(1948, 40)
 connects_to = "CastleSpireMoon"
+rule = "True"
 
 [node name="CastleSpireSternumRight" parent="." unique_id=1322877428 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -636,13 +511,14 @@ modulate = Color(0.5019608, 1, 0, 1)
 position = Vector2(2005, 86)
 rotation = 3.1415927
 connects_to = "CastleSpireMoon"
-rule = SubResource("Resource_gdgqb")
+rule = "MoonlightPlatforms"
 
 [node name="ToCastleSpireBase" parent="CastleSpireSternumRight" unique_id=1536177121 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1903, 140)
 rotation = 1.5707964
 connects_to = "CastleSpireBase"
+rule = "True"
 
 [node name="CastleSpireMoon" parent="." unique_id=675821787 instance=ExtResource("1_fi8go")]
 color = Color(0.5019608, 1, 0, 0.41960785)
@@ -652,16 +528,17 @@ polygon = PackedVector2Array(78, -175, 78, -151, 134, -151, 134, -158, 163, -187
 position = Vector2(108, -223)
 location_name = "Fix Moon Reward"
 location_id = 7003
-rule = SubResource("Resource_yqmwg")
+rule = "MoonFragment*4"
 
 [node name="ToCastleSpireOrb" parent="CastleSpireMoon" unique_id=496207624 instance=ExtResource("8_hdk6o")]
 position = Vector2(137.00012, -176.99988)
 rotation = 2.3561945
 scale = Vector2(0.99999994, 0.99999994)
 connects_to = "CastleSpireOrb"
-rule = SubResource("Resource_33wkg")
+rule = "AbilitySelfInfusion | AbilityProgressiveRoll*1"
 
 [node name="ToCastleSpireSternumRight" parent="CastleSpireMoon" unique_id=112937877 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.972549, 0.48235294, 0.2627451, 1)
 position = Vector2(123, -156)
 connects_to = "CastleSpireSternumRight"
+rule = "True"
