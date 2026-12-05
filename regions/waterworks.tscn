@@ -3,31 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="1_ak1o5"]
 [ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_bro33"]
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="2_bro33"]
-[ext_resource type="Script" uid="uid://dbvqn76tp8ja5" path="res://rules/option.gd" id="3_rkrr4"]
-[ext_resource type="Script" uid="uid://civlkwx5u5hae" path="res://rules/rule_has.gd" id="4_he1gb"]
 [ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="5_0k4sc"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="6_gmov3"]
-[ext_resource type="Script" uid="uid://bgbisxxk26vhx" path="res://rules/rule_hasall.gd" id="7_jnlrf"]
-
-[sub_resource type="Resource" id="Resource_2eugp"]
-script = ExtResource("4_he1gb")
-item = "Box Crabs"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_6k4i1"]
-script = ExtResource("4_he1gb")
-item = "Pulleys"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_rywte"]
-script = ExtResource("4_he1gb")
-item = "Box Crabs"
-metadata/_custom_type_script = "uid://civlkwx5u5hae"
-
-[sub_resource type="Resource" id="Resource_qkfo2"]
-script = ExtResource("7_jnlrf")
-item_names = Array[String](["Pulleys", "Box Crabs"])
-metadata/_custom_type_script = "uid://bgbisxxk26vhx"
 
 [node name="Waterworks" type="Node2D" unique_id=1710472746]
 
@@ -51,12 +28,13 @@ position = Vector2(1033, 495)
 texture = ExtResource("6_gmov3")
 location_name = "Checkpoint (9,11)"
 location_id = 10012
+rule = "True"
 
 [node name="ToGladeWestLake" parent="WaterworksEntrance" unique_id=1020294716 instance=ExtResource("2_bro33")]
 editor_description = "can also be crossed with a tight float slide jump off of the small slope"
 position = Vector2(1005, 436)
 connects_to = "GladeWestLake"
-rule = SubResource("Resource_2eugp")
+rule = "BoxCrabs"
 
 [node name="Label" type="Label" parent="WaterworksEntrance/ToGladeWestLake" unique_id=935101648]
 modulate = Color(1, 0, 0, 1)
@@ -71,14 +49,14 @@ modulate = Color(1, 0, 0.5019608, 1)
 position = Vector2(1022, 429)
 rotation = -1.5707964
 connects_to = "GladeWestAboveLake"
-rule = SubResource("Resource_6k4i1")
+rule = "Pulleys"
 
 [node name="ToGladeWestSwampTunnel" parent="WaterworksEntrance" unique_id=442892557 instance=ExtResource("2_bro33")]
 modulate = Color(1, 1, 0.5019608, 1)
 position = Vector2(877.99994, 503.99997)
 rotation = 3.9269907
 connects_to = "GladeWestSwampTunnel"
-rule = SubResource("Resource_rywte")
+rule = "BoxCrabs"
 
 [node name="ToGladeWestBeforeWaterworks" parent="WaterworksEntrance" unique_id=329276742 instance=ExtResource("2_bro33")]
 editor_description = "this connection is completely redundant because if you can do this, you can also just come in from the top"
@@ -86,4 +64,4 @@ modulate = Color(0.2509804, 1, 0.5019608, 1)
 position = Vector2(899, 498)
 rotation = -1.5707964
 connects_to = "GladeWestBeforeWaterworks"
-rule = SubResource("Resource_qkfo2")
+rule = "Pulleys & BoxCrabs"

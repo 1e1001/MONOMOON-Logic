@@ -27,7 +27,6 @@ region = Rect2(20, 0, 15, 0)
 [node name="Glade" type="Node2D" unique_id=238699749]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1806280294]
-visible = false
 offset_left = -1460.0
 offset_top = -614.00006
 offset_right = 4540.0
@@ -49,6 +48,7 @@ position = Vector2(-39.00005, -70.999985)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (12,14)"
 location_id = 10051
+rule = "True"
 
 [node name="Glade Yellow Orb" parent="START" unique_id=11987971 instance=ExtResource("3_toh2j")]
 editor_description = "flower is trivially skippable."
@@ -56,27 +56,33 @@ position = Vector2(110, -117)
 texture = SubResource("AtlasTexture_ef8bs")
 location_name = "Glade Yellow Orb (13,15)"
 location_id = 3301
+rule = "AbilityProgressiveRoll*2"
 
 [node name="GladeMapButton" parent="START" unique_id=660489408 instance=ExtResource("5_wxaf2")]
 position = Vector2(-35, -25)
 event_name = "GladeMapButton"
+rule = "True"
 
 [node name="ToGladeAboveStartButton" parent="START" unique_id=1619153403 instance=ExtResource("6_iuwuh")]
 position = Vector2(-82, -83)
 rotation = -1.5707964
 connects_to = "GladeAboveStartButton"
+rule = "Pulleys & ButtonPulleyAboveStart"
 
 [node name="ToGladeWestOfStart" parent="START" unique_id=433285504 instance=ExtResource("6_iuwuh")]
+editor_description = "can also be done with a jump out of a dizzy roll, from the orb, but this is currently considered to be a trick. (maybe reevaluate later?)"
 modulate = Color(1, 1, 0, 1)
 position = Vector2(-98, -75)
 rotation = 3.1415927
 connects_to = "GladeWestOfStart"
+rule = "( Pulleys & ButtonPulleyAboveStart) | AbilitySelfInfusion"
 
 [node name="ToGladeWestElevatorBench" parent="START" unique_id=200056370 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 0, 1)
 position = Vector2(-212, -7)
 rotation = 3.1415927
 connects_to = "GladeWestElevatorBench"
+rule = "AbilitySelfInfusion"
 
 [node name="GladeCastleEntrance" parent="." unique_id=534712420 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -90,39 +96,54 @@ scale = Vector2(0.6666667, 0.6666667)
 texture = ExtResource("13_40df2")
 location_name = "Map"
 location_id = 1000
+rule = "True"
 
 [node name="Checkpoint17;13" parent="GladeCastleEntrance" unique_id=1896929089 instance=ExtResource("3_toh2j")]
 position = Vector2(2018, 365)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (17,13)"
 location_id = 10001
+rule = "True"
 
 [node name="CastleOpenDoor" parent="GladeCastleEntrance" unique_id=316983656 instance=ExtResource("5_wxaf2")]
 position = Vector2(1860, 342)
 event_name = "CastleOpenDoor"
+rule = "True"
 
 [node name="ToGladeEast" parent="GladeCastleEntrance" unique_id=109627215 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(2078, 368)
 connects_to = "GladeEast"
+rule = "CastleDrawbridge | AbilitySelfInfusion"
 
 [node name="ToCastleInterior" parent="GladeCastleEntrance" unique_id=1096014504 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(1861, 372)
 connects_to = "CastleInterior"
+rule = "CastleOpenDoor"
 
 [node name="ToSTART" parent="GladeCastleEntrance" unique_id=1016445019 instance=ExtResource("6_iuwuh")]
-modulate = Color(0, 1, 0, 1)
+self_modulate = Color(0, 1, 0, 1)
 position = Vector2(1429, 384)
 rotation = 3.1415927
 connects_to = "START"
 bidirectional = true
+rule = "GladeMapButton"
+
+[node name="Label" type="Label" parent="GladeCastleEntrance/ToSTART" unique_id=1813227806]
+offset_left = 8.000001
+offset_top = 12.999999
+offset_right = 48.0
+offset_bottom = 36.0
+rotation = 3.1415927
+text = "Bi"
 
 [node name="ToGladeWestWarehouse" parent="GladeCastleEntrance" unique_id=578466496 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 0, 1, 1)
 position = Vector2(1602, 454)
 rotation = 3.1415927
 connects_to = "GladeWestWarehouse"
+rule = "GladeWarehouseButton"
 
 [node name="GladeCastleEast" parent="." unique_id=956432308 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1057, -209)
@@ -132,16 +153,19 @@ polygon = PackedVector2Array(1836, 195, 1836, 231, 1887, 231, 1887, 195)
 [node name="Drawbridge" parent="GladeCastleEast" unique_id=18610113 instance=ExtResource("5_wxaf2")]
 position = Vector2(1877, 200)
 event_name = "CastleDrawbridge"
+rule = "True"
 
 [node name="ToGladeEast" parent="GladeCastleEast" unique_id=940227958 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(1890, 214)
 connects_to = "GladeEast"
+rule = "True"
 
 [node name="ToCastleEast" parent="GladeCastleEast" unique_id=1863420012 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1852, 213)
 connects_to = "CastleEast"
+rule = "True"
 
 [node name="GladeEast" parent="." unique_id=228575182 instance=ExtResource("1_4b1yi")]
 position = Vector2(1064, 63)
@@ -150,30 +174,32 @@ polygon = PackedVector2Array(-252, -41, -234, -41, -234, -78, -206, -78, -194, -
 uv = PackedVector2Array(-239, -78, -166, -65, -176, -12, -232, -31)
 
 [node name="ToGladeCastleEntrance" parent="GladeEast" unique_id=58560355 instance=ExtResource("6_iuwuh")]
-editor_description = "Float also works"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(-250, -21)
 scale = Vector2(-1, -1)
 connects_to = "GladeCastleEntrance"
+rule = "CastleDrawbridge | AbilitySelfInfusion"
 
 [node name="ToGladeEastBeforeDenEntrance" parent="GladeEast" unique_id=142995033 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-72, -32)
 rotation = 4.712389
 connects_to = "GladeEastBeforeDenEntrance"
+rule = "BouncyFlowers & Pulleys"
 
 [node name="ToGladeEastAboveDen" parent="GladeEast" unique_id=1252039726 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(11, -42)
 rotation = 4.712389
 connects_to = "GladeEastAboveDen"
+rule = "Pulleys & ButtonPulleyAboveDen"
 
 [node name="ToDenEntrance" parent="GladeEast" unique_id=1384378994 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.39100003, 0.13, 1)
 position = Vector2(28, -36)
 rotation = -6.283336
 connects_to = "DenEntrance"
-rule = "Pulleys | AbilitySelfInfusion"
+rule = "(Pulleys & ButtonPulleyAboveDen) | (BouncyFlowers & AbilitySelfInfusion)"
 
 [node name="GladeEastBeforeDenEntrance" parent="." unique_id=1436370469 instance=ExtResource("1_4b1yi")]
 position = Vector2(1228, -2)
@@ -186,22 +212,26 @@ modulate = Color(0, 1, 1, 1)
 position = Vector2(-253, 32)
 rotation = 1.5707964
 connects_to = "GladeEast"
+rule = "True"
 
 [node name="ToGladeEastBottomLeftSkyRuins" parent="GladeEastBeforeDenEntrance" unique_id=1545204500 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(-173, -40)
 connects_to = "GladeEastBottomLeftSkyRuins"
+rule = "Pulleys"
 
 [node name="ToGladeEastAboveDen" parent="GladeEastBeforeDenEntrance" unique_id=382390176 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(-173, -6)
 connects_to = "GladeEastAboveDen"
+rule = "Pulleys | AbilitySelfInfusion"
 
 [node name="ToSkyRuinsEntrance" parent="GladeEastBeforeDenEntrance" unique_id=375274804 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-275, -11)
 scale = Vector2(-1, -1)
 connects_to = "SkyRuinsEntrance"
+rule = "AbilitySelfInfusion | AbilityFrameLocking | (AbilityProgressiveRoll*1 & AbilityDizzy)"
 
 [node name="ToDenEntrance" parent="GladeEastBeforeDenEntrance" unique_id=1292249943 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.39100003, 0.13, 1)
@@ -221,22 +251,26 @@ position = Vector2(-157, -50)
 texture = ExtResource("15_1fnyu")
 location_name = "Glade Quill (18,14)"
 location_id = 2000
+rule = "True"
 
 [node name="GladeGoldenQuill" parent="GladeEastCastleQuill" unique_id=190978523 instance=ExtResource("3_toh2j")]
 position = Vector2(-427, -50)
 texture = ExtResource("16_64rho")
 location_name = "Glade Golden Quill (16,14)"
 location_id = 4000
+rule = "MoonlightPlatforms & AbilitySelfInfusion"
 
 [node name="ToSkyRuinsEntrance" parent="GladeEastCastleQuill" unique_id=2021325203 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-143, -49)
 connects_to = "SkyRuinsEntrance"
+rule = "True"
 
 [node name="ToGladeCastleEast" parent="GladeEastCastleQuill" unique_id=1654968479 instance=ExtResource("6_iuwuh")]
 position = Vector2(-225, -15)
 rotation = 1.5707964
 connects_to = "GladeCastleEast"
+rule = "True"
 
 [node name="GladeEastBottomLeftSkyRuins" parent="." unique_id=1057107650 instance=ExtResource("1_4b1yi")]
 position = Vector2(1285, -32)
@@ -249,12 +283,14 @@ modulate = Color(1, 0, 1, 1)
 position = Vector2(-229, 7)
 scale = Vector2(-1, -1)
 connects_to = "GladeEastBeforeDenEntrance"
+rule = "True"
 
 [node name="ToGladeLeftSkyRuins" parent="GladeEastBottomLeftSkyRuins" unique_id=475441196 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(-187, -61)
 rotation = 4.712389
 connects_to = "GladeLeftSkyRuins"
+rule = "Pulleys & AbilitySoulBond"
 
 [node name="ToDenEntrance" parent="GladeEastBottomLeftSkyRuins" unique_id=1731132510 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.39100003, 0.13, 1)
@@ -274,27 +310,32 @@ position = Vector2(-41, -37)
 texture = ExtResource("15_1fnyu")
 location_name = "Glade Quill (21,14)"
 location_id = 2001
+rule = "True"
 
 [node name="Checkpoint22;14" parent="GladeEastAboveDen" unique_id=123797690 instance=ExtResource("3_toh2j")]
 position = Vector2(47, -43)
 texture = ExtResource("4_jbh7q")
 location_name = "Glade Checkpoint (22,14)"
 location_id = 10055
+rule = "True"
 
 [node name="ButtonPulleyAboveDen" parent="GladeEastAboveDen" unique_id=1721478000 instance=ExtResource("5_wxaf2")]
 position = Vector2(-150, -16)
 event_name = "ButtonPulleyAboveDen"
+rule = "True"
 
 [node name="ToGladeEast" parent="GladeEastAboveDen" unique_id=971331422 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(-183, -4)
 rotation = 2.3561945
 connects_to = "GladeEast"
+rule = "True"
 
 [node name="ToGladeEastBouncyFlowers" parent="GladeEastAboveDen" unique_id=1015546270 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(85, -63)
 connects_to = "GladeEastBouncyFlowers"
+rule = "BouncyFlowers"
 
 [node name="ToDenEntrance" parent="GladeEastAboveDen" unique_id=95555809 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.39100003, 0.13, 1)
@@ -321,12 +362,14 @@ modulate = Color(0, 1, 0, 1)
 position = Vector2(-157, -4)
 rotation = 1.5707964
 connects_to = "GladeEastAboveDen"
+rule = "True"
 
 [node name="ToGladeEastBottomLeftSkyRuins" parent="GladeLeftSkyRuins" unique_id=648944423 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(-257, -14)
 rotation = 1.5707964
 connects_to = "GladeEastBottomLeftSkyRuins"
+rule = "True"
 
 [node name="ToSkyRuinsEntrance" parent="GladeLeftSkyRuins" unique_id=92349992 instance=ExtResource("6_iuwuh")]
 editor_description = "Free with a slide jump"
@@ -334,6 +377,7 @@ self_modulate = Color(1, 0, 0, 1)
 position = Vector2(-257, -31)
 scale = Vector2(-1, -1)
 connects_to = "SkyRuinsEntrance"
+rule = "Pulleys | AbilitySelfInfusion"
 
 [node name="Label" type="Label" parent="GladeLeftSkyRuins/ToSkyRuinsEntrance" unique_id=1598545336]
 offset_left = 5.0
@@ -360,6 +404,7 @@ modulate = Color(0, 1, 0, 1)
 position = Vector2(-12, 18)
 scale = Vector2(-1, -1)
 connects_to = "GladeEastAboveDen"
+rule = "True"
 
 [node name="Connection" parent="GladeEastBouncyFlowers" unique_id=1146113389 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
@@ -378,16 +423,19 @@ modulate = Color(1, 0, 0, 1)
 position = Vector2(1675, 320)
 rotation = 1.5707964
 connects_to = "GladeCastleEntrance"
+rule = "True"
 
 [node name="ToCastlePaintings" parent="GladeWestCastle" unique_id=1990826466 instance=ExtResource("6_iuwuh")]
 position = Vector2(1654, 308)
 connects_to = "CastlePaintings"
+rule = "True"
 
 [node name="ToGladeWestBirdBench" parent="GladeWestCastle" unique_id=404603494 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.14901961, 1, 1, 1)
 position = Vector2(1588, 227)
 rotation = -1.5707964
 connects_to = "GladeWestBirdBench"
+rule = "Pulleys & BounceFlowers"
 
 [node name="GladeWestBirdBench" parent="." unique_id=187671127 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -399,29 +447,34 @@ position = Vector2(1534, 185)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (13,16)"
 location_id = 10052
+rule = "True"
 
 [node name="ToGladeWestCastle" parent="GladeWestBirdBench" unique_id=1115101811 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1604, 228)
 rotation = 1.5707964
 connects_to = "GladeWestCastle"
+rule = "True"
 
 [node name="ToGladeAboveStartButton" parent="GladeWestBirdBench" unique_id=1389216368 instance=ExtResource("6_iuwuh")]
 position = Vector2(1395, 237)
 rotation = 1.5707964
 connects_to = "GladeAboveStartButton"
+rule = "True"
 
 [node name="ToGladeWestAboveBirdBench" parent="GladeWestBirdBench" unique_id=154525691 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.77254903, 0.25490198, 0.4509804, 1)
 position = Vector2(1497, 179)
 rotation = -1.5707964
 connects_to = "GladeWestAboveBirdBench"
+rule = "BouncyFlowers"
 
 [node name="ToGladeWestBreakableWallByDragon" parent="GladeWestBirdBench" unique_id=1518983970 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5372549, 0, 0.44705883, 1)
 position = Vector2(1292, 224)
 scale = Vector2(-1, -1)
 connects_to = "GladeWestBreakableWallByDragon"
+rule = "AbilityDizzy & AbilityProgressiveRoll*3"
 
 [node name="GladeAboveStartButton" parent="." unique_id=1303753435 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -431,18 +484,21 @@ polygon = PackedVector2Array(1339, 282, 1346, 282, 1351, 277, 1375, 277, 1381, 2
 [node name="ButtonPulleyAboveStart" parent="GladeAboveStartButton" unique_id=2084623513 instance=ExtResource("5_wxaf2")]
 position = Vector2(1361, 273)
 event_name = "ButtonPulleyAboveStart"
+rule = "True"
 
 [node name="ToGladeWestBirdBench" parent="GladeAboveStartButton" unique_id=1473133035 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.14901961, 1, 1, 1)
 position = Vector2(1411, 238)
 rotation = -1.5707964
 connects_to = "GladeWestBirdBench"
+rule = "BounceFlowers"
 
 [node name="ToSTART" parent="GladeAboveStartButton" unique_id=1495350931 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1337, 275)
 rotation = 1.5707964
 connects_to = "START"
+rule = "Pulleys"
 
 [node name="GladeWestOfStart" parent="." unique_id=1253395495 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -453,35 +509,40 @@ polygon = PackedVector2Array(1266, 288, 1266, 301, 1333, 301, 1338, 306, 1338, 2
 modulate = Color(0, 1, 0, 1)
 position = Vector2(1330, 304)
 connects_to = "START"
+rule = "True"
 
 [node name="ToGladeWestBelowBenchAlcove" parent="GladeWestOfStart" unique_id=1885822433 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 0, 1)
 position = Vector2(1288, 286)
 rotation = -1.5707964
 connects_to = "GladeWestBelowBenchAlcove"
+rule = "BouncyFlowers"
 
 [node name="GladeWestBelowBenchAlcove" parent="." unique_id=1267905326 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
 color = Color(1, 0, 0, 0.41960785)
-polygon = PackedVector2Array(1238, 246, 1238, 276, 1281, 276, 1281, 288, 1308, 288, 1335, 258, 1344, 258, 1344, 246, 1260.9915, 246, 1256, 240, 1249, 240, 1238, 229)
+polygon = PackedVector2Array(1238, 246, 1238, 276, 1249.413, 276, 1281, 276, 1281, 288, 1308, 288, 1335, 258, 1344, 258, 1344, 246, 1260.9915, 246, 1256, 240, 1249, 240, 1238, 229)
 
 [node name="ToGladeWestOfStart" parent="GladeWestBelowBenchAlcove" unique_id=144231960 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(1303, 286)
 rotation = 1.5707964
 connects_to = "GladeWestOfStart"
+rule = "True"
 
 [node name="ToGladeWestAboveTopMiddleElevator" parent="GladeWestBelowBenchAlcove" unique_id=332000402 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(1250, 276)
 rotation = 1.5707964
 connects_to = "GladeWestAboveTopMiddleElevator"
+rule = "True"
 
 [node name="ToGladeWestBelowRailing" parent="GladeWestBelowBenchAlcove" unique_id=2010130805 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(1238, 251)
 rotation = 3.1415927
 connects_to = "GladeWestBelowRailing"
+rule = "AbilityFrameLocking"
 
 [node name="GladeWestAboveTopMiddleElevator" parent="." unique_id=1156022380 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -492,18 +553,21 @@ polygon = PackedVector2Array(1094, 317, 1094, 354, 1106, 354, 1135, 324, 1142, 3
 self_modulate = Color(1, 1, 0, 1)
 position = Vector2(1266, 300)
 connects_to = "GladeWestOfStart"
+rule = "True"
 
 [node name="ToGladeWestElevatorBench" parent="GladeWestAboveTopMiddleElevator" unique_id=1856353053 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 0, 1)
 position = Vector2(1092, 335)
 rotation = 3.1415927
 connects_to = "GladeWestElevatorBench"
+rule = "True"
 
 [node name="ToGladeWestBelowRailing" parent="GladeWestAboveTopMiddleElevator" unique_id=2025937785 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(1134, 295)
 rotation = 3.1415927
 connects_to = "GladeWestBelowRailing"
+rule = "(GladeHorizontalPulleyButton & Pulleys) | AbilitySelfInfusion"
 
 [node name="ToGladeWestAboveLake" parent="GladeWestAboveTopMiddleElevator" unique_id=169197402 instance=ExtResource("6_iuwuh")]
 editor_description = "requires rolling into a Wind Blower to change its direction. again, not sure how this will be handed with split roll so for now setting it to just Ability: Roll. LOOK AT THIS LATER"
@@ -511,6 +575,7 @@ modulate = Color(1, 0, 0.5019608, 1)
 position = Vector2(1120.0001, 331.00003)
 rotation = 2.3561945
 connects_to = "GladeWestAboveLake"
+rule = "WindBlowers & AbilityProgressiveRoll*1"
 
 [node name="GladeWestBelowRailing" parent="." unique_id=874656622 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -522,39 +587,54 @@ position = Vector2(1023, 243)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (9,15)"
 location_id = 10107
+rule = "True"
 
 [node name="Quill10;14" parent="GladeWestBelowRailing" unique_id=792683807 instance=ExtResource("3_toh2j")]
 position = Vector2(1098, 293)
 texture = ExtResource("15_1fnyu")
 location_name = "Glade Quill (10,14)"
 location_id = 2006
+rule = "True"
 
 [node name="GladeHorizontalPulleyButton" parent="GladeWestBelowRailing" unique_id=811610646 instance=ExtResource("5_wxaf2")]
 position = Vector2(1119, 291)
 event_name = "GladeHorizontalPulleyButton"
+rule = "True"
 
 [node name="ToGladeWestAboveTopMiddleElevator" parent="GladeWestBelowRailing" unique_id=48062732 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(1134, 283)
 connects_to = "GladeWestAboveTopMiddleElevator"
+rule = "True"
 
 [node name="ToGladeWestBlueOrb" parent="GladeWestBelowRailing" unique_id=569373005 instance=ExtResource("6_iuwuh")]
 editor_description = "is double sided with same requirements"
-modulate = Color(0, 1, 1, 1)
+self_modulate = Color(0, 1, 1, 1)
 position = Vector2(919, 271)
 rotation = 3.1415927
 connects_to = "GladeWestBlueOrb"
+bidirectional = true
+
+[node name="Label" type="Label" parent="GladeWestBelowRailing/ToGladeWestBlueOrb" unique_id=220699792]
+offset_left = 9.0
+offset_top = 11.999998
+offset_right = 49.0
+offset_bottom = 35.0
+rotation = 3.1415927
+text = "Bi"
 
 [node name="ToGladeWestNearBlueOrb" parent="GladeWestBelowRailing" unique_id=1598934021 instance=ExtResource("6_iuwuh")]
-position = Vector2(928, 283)
+position = Vector2(930, 286)
 rotation = 1.5707964
 connects_to = "GladeWestNearBlueOrb"
+rule = "True"
 
 [node name="ToGladeWestBeforeCliffs" parent="GladeWestBelowRailing" unique_id=574350601 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 0.5019608, 1)
 position = Vector2(1008, 227)
 rotation = -1.5707964
 connects_to = "GladeWestBeforeCliffs"
+rule = "Pulleys"
 
 [node name="GladeWestAboveBirdBench" parent="." unique_id=1972666163 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -566,43 +646,50 @@ position = Vector2(1349, 168)
 texture = ExtResource("15_1fnyu")
 location_name = "Glade Quill (12,16)"
 location_id = 2003
+rule = "True"
 
 [node name="ToGladeWestBirdBench" parent="GladeWestAboveBirdBench" unique_id=1129533720 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(1474, 181)
 connects_to = "GladeWestBirdBench"
+rule = "True"
 
 [node name="GladeWestElevatorBench" parent="." unique_id=265599726 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.5019608, 0, 0.41960785)
-polygon = PackedVector2Array(-319, -13, -319, 34, -288, 34, -281, 41, -197, 41, -188, 47, -151, 47, -162, 58, -162, 70, -150, 70, -145, 75, -145, 82, -125, 82, -125, 77, -114, 77, -114, 70, -132, 70, -137, 64, -155, 64, -132, 41, -78, 41, -71, 34, -71, 28, -66, 23, -47, 23, -42, 28, -43, -14, -97, -14, -102, -8, -114, -8, -132, 10, -137, 10, -143, 16, -155, 15, -155, 10, -167, 10, -167.00003, -9.701202, -167, -27, -192, -27, -197, -21, -217, -21, -221, -27, -298, -27)
+polygon = PackedVector2Array(-319, -13, -319, 34, -288, 34, -281, 41, -197, 41, -188, 47, -151, 47, -162, 58, -162, 70, -150, 70, -145, 75, -145, 82, -125, 82, -125, 77, -114, 77, -114, 70, -132, 70, -137, 64, -155, 64, -132, 41, -78, 41, -71, 34, -71, 28, -66, 23, -47, 23, -42, 28, -42.177185, 20.558157, -43, -14, -97, -14, -102, -8, -114, -8, -132, 10, -137, 10, -143, 16, -155, 15, -155, 10, -167, 10, -167.00003, -9.701202, -167, -27, -192, -27, -197, -21, -217, -21, -221, -27, -298, -27)
 
 [node name="Checkpoint10;13" parent="GladeWestElevatorBench" unique_id=1284274867 instance=ExtResource("3_toh2j")]
 position = Vector2(-125, 29)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (10,13)"
 location_id = 10011
+rule = "True"
 
 [node name="ToSTART" parent="GladeWestElevatorBench" unique_id=1210928346 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(-43, 5)
 connects_to = "START"
+rule = "True"
 
 [node name="ToGladeWestAboveTopMiddleElevator" parent="GladeWestElevatorBench" unique_id=2117927608 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(-161, 14)
 rotation = -1.5707964
 connects_to = "GladeWestAboveTopMiddleElevator"
+rule = "Pulleys"
 
 [node name="ToGladeWestLake" parent="GladeWestElevatorBench" unique_id=714489239 instance=ExtResource("6_iuwuh")]
 position = Vector2(-135, 78)
 rotation = 1.5707964
 connects_to = "GladeWestLake"
+rule = "True"
 
 [node name="ToGladeWestAboveLake" parent="GladeWestElevatorBench" unique_id=1627524972 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 0.5019608, 1)
 position = Vector2(-319, 29)
 rotation = 3.1415927
 connects_to = "GladeWestAboveLake"
+rule = "Pulleys & WindBlowers & GladeWestBenchButton"
 
 [node name="GladeWestNearBlueOrb" parent="." unique_id=1991868290 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)
@@ -614,12 +701,14 @@ position = Vector2(-407, -28)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (8,14)"
 location_id = 10073
+rule = "True"
 
 [node name="ToGladeWestBelowRailing" parent="GladeWestNearBlueOrb" unique_id=297123478 instance=ExtResource("6_iuwuh")]
 editor_description = "Ability: Soul Bond can be skipped with moderately tight timing"
 self_modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(-317, -39)
 connects_to = "GladeWestBelowRailing"
+rule = "Pulleys & AbilitySoulBond & (WindBlowers | AbilitySelfInfusion)"
 
 [node name="Label" type="Label" parent="GladeWestNearBlueOrb/ToGladeWestBelowRailing" unique_id=1874145367]
 offset_left = -3.0
@@ -633,6 +722,7 @@ modulate = Color(1, 0, 0.5019608, 1)
 position = Vector2(-344, 0)
 rotation = 1.5707964
 connects_to = "GladeWestAboveLake"
+rule = "True"
 
 [node name="GladeWestBlueOrb" parent="." unique_id=1616173515 instance=ExtResource("1_4b1yi")]
 color = Color(0, 1, 1, 0.41960785)
@@ -645,11 +735,13 @@ position = Vector2(-631, -37)
 texture = SubResource("AtlasTexture_oym3q")
 location_name = "Glade Blue Orb (6,14) "
 location_id = 3005
+rule = "(WindBlowers & AbilityProgressiveRoll*1) | AbilitySelfInfusion"
 
 [node name="ToGladeWestNearBlueOrb" parent="GladeWestBlueOrb" unique_id=1692470830 instance=ExtResource("6_iuwuh")]
 position = Vector2(-368, -60)
 rotation = 1.5707964
 connects_to = "GladeWestNearBlueOrb"
+rule = "True"
 
 [node name="GladeWestLake" parent="." unique_id=1235517050 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)
@@ -661,12 +753,14 @@ modulate = Color(1, 0.5019608, 0, 1)
 position = Vector2(-128, 92)
 rotation = -1.5707964
 connects_to = "GladeWestElevatorBench"
+rule = "BoxCrabs"
 
 [node name="ToGladeWestBelowStartLeft" parent="GladeWestLake" unique_id=785718392 instance=ExtResource("6_iuwuh")]
 editor_description = "can be done without box crabs with a well timed coyote jump"
 self_modulate = Color(1, 0.5019608, 0.5019608, 1)
 position = Vector2(-72, 80)
 connects_to = "GladeWestBelowStartLeft"
+rule = "GladeBelowStartButton | (BoxCrabs & RailPlatforms)"
 
 [node name="Label" type="Label" parent="GladeWestLake/ToGladeWestBelowStartLeft" unique_id=1713896855]
 offset_left = -4.0
@@ -680,6 +774,7 @@ modulate = Color(1, 0.5019608, 1, 1)
 position = Vector2(-205, 91)
 rotation = 3.1415927
 connects_to = "WaterworksEntrance"
+rule = "BoxCrabs | AbilitySelfInfusion"
 
 [node name="GladeWestBelowStartLeft" parent="." unique_id=1173547258 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.5019608, 0.5019608, 0.41960785)
@@ -688,17 +783,20 @@ polygon = PackedVector2Array(-79, 99, -79, 113, -71, 113, -71, 107, -18, 107, -1
 [node name="GladeBelowStartButton" parent="GladeWestBelowStartLeft" unique_id=693153934 instance=ExtResource("5_wxaf2")]
 position = Vector2(-71, 106)
 event_name = "GladeBelowStartButton"
+rule = "True"
 
 [node name="ToGladeWestLake" parent="GladeWestBelowStartLeft" unique_id=282036002 instance=ExtResource("6_iuwuh")]
 position = Vector2(-69, 93)
 rotation = 3.1415927
 connects_to = "GladeWestLake"
+rule = "True"
 
 [node name="ToGladeWestBelowStartMiddle" parent="GladeWestBelowStartLeft" unique_id=939439731 instance=ExtResource("6_iuwuh")]
 editor_description = "requires a slide jump"
 modulate = Color(1, 1, 0, 1)
 position = Vector2(-22, 71)
 connects_to = "GladeWestBelowStartMiddle"
+rule = "True"
 
 [node name="GladeWestBelowStartMiddle" parent="." unique_id=869553568 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 0, 0.41960785)
@@ -709,17 +807,20 @@ position = Vector2(30, 87)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (11,12)"
 location_id = 10077
+rule = "True"
 
 [node name="ToGladeWestBelowStartLeft" parent="GladeWestBelowStartMiddle" unique_id=529857966 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 0.5019608, 1)
 position = Vector2(-18, 80)
 rotation = 3.1415927
 connects_to = "GladeWestBelowStartLeft"
+rule = "True"
 
 [node name="ToGladeWestBelowStartRight" parent="GladeWestBelowStartMiddle" unique_id=1276410843 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(70, 75)
 connects_to = "GladeWestBelowStartRight"
+rule = "Pulleys | AbilitySelfInfusion"
 
 [node name="GladeWestBelowStartRight" parent="." unique_id=1824658537 instance=ExtResource("1_4b1yi")]
 color = Color(0, 1, 1, 0.41960785)
@@ -730,12 +831,14 @@ modulate = Color(1, 1, 0, 1)
 position = Vector2(71, 90)
 rotation = 3.1415927
 connects_to = "GladeWestBelowStartMiddle"
+rule = "Pulleys | AbilitySelfInfusion"
 
 [node name="ToGladeWestWarehouse" parent="GladeWestBelowStartRight" unique_id=1985846733 instance=ExtResource("6_iuwuh")]
 editor_description = "can be done without box crabs with a coyote jump"
 modulate = Color(0.5019608, 0, 1, 1)
 position = Vector2(88, 83)
 connects_to = "GladeWestWarehouse"
+rule = "BoxCrabs"
 
 [node name="GladeWestWarehouse" parent="." unique_id=1167655691 instance=ExtResource("1_4b1yi")]
 color = Color(0.5019608, 0, 1, 0.41960785)
@@ -747,21 +850,25 @@ position = Vector2(168, 70)
 texture = ExtResource("15_1fnyu")
 location_name = "Glade Quill (12,12)"
 location_id = 2002
+rule = "( AbilityProgressiveRoll*2 & BoxCrabs) | (GladeWarehouseButton & Pulleys & AbilitySoulBond & BoxCrabs)"
 
 [node name="GladeWarehouseButton" parent="GladeWestWarehouse" unique_id=1312583356 instance=ExtResource("5_wxaf2")]
 position = Vector2(323, 99)
 event_name = "GladeWarehouseButton"
+rule = "True"
 
 [node name="ToGladeCastleEntrance" parent="GladeWestWarehouse" unique_id=488476934 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 0, 1)
 position = Vector2(341, 94)
 connects_to = "GladeCastleEntrance"
+rule = "GladeWarehouseButton"
 
 [node name="ToGladeWestBelowStartRight" parent="GladeWestWarehouse" unique_id=2120170044 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(97, 95)
 rotation = 1.5707964
 connects_to = "GladeWestBelowStartRight"
+rule = "True"
 
 [node name="GladeWestAboveLake" parent="." unique_id=1103433954 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0, 0.5019608, 0.41960785)
@@ -770,16 +877,19 @@ polygon = PackedVector2Array(-247, 82, -198, 82, -209, 70, -234, 70, -240, 64, -
 [node name="GladeWestBenchButton" parent="GladeWestAboveLake" unique_id=1995446014 instance=ExtResource("5_wxaf2")]
 position = Vector2(-407, 26)
 event_name = "GladeWestBenchButton"
+rule = "True"
 
 [node name="ToGladeWestNearBlueOrb" parent="GladeWestAboveLake" unique_id=1949312581 instance=ExtResource("6_iuwuh")]
 position = Vector2(-361, 0)
 rotation = -1.5707964
 connects_to = "GladeWestNearBlueOrb"
+rule = "Pulleys & GladeWestBenchButton"
 
 [node name="ToGladeWestElevatorBench" parent="GladeWestAboveLake" unique_id=1760202080 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 0, 1)
 position = Vector2(-316, 14)
 connects_to = "GladeWestElevatorBench"
+rule = "True"
 
 [node name="ToWaterworksEntrance" parent="GladeWestAboveLake" unique_id=1224792207 instance=ExtResource("6_iuwuh")]
 editor_description = "requires a nontrivial jump, as well as box crabs to still be there even if you dont have the item.   if this jump is excluded then this is doable with Pulley or Box Crabs or Ability: Self Infusion"
@@ -787,17 +897,20 @@ modulate = Color(1, 0.5019608, 1, 1)
 position = Vector2(-272, 75)
 rotation = 1.5707964
 connects_to = "WaterworksEntrance"
+rule = "True"
 
 [node name="ToGladeWestBeforeWaterworks" parent="GladeWestAboveLake" unique_id=1618156964 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.2509804, 1, 0.5019608, 1)
 position = Vector2(-351, 77)
 rotation = 1.5707964
 connects_to = "GladeWestBeforeWaterworks"
+rule = "Pulleys"
 
 [node name="ToGladeWestLake" parent="GladeWestAboveLake" unique_id=2113223547 instance=ExtResource("6_iuwuh")]
 position = Vector2(-198, 73)
 rotation = 1.5707964
 connects_to = "GladeWestLake"
+rule = "BoxCrabs | AbilitySelfInfusion | AbilityProgressiveRoll*1"
 
 [node name="GladeWestSwampTunnel" parent="." unique_id=2044868770 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 0.5019608, 0.41960785)
@@ -808,12 +921,14 @@ modulate = Color(1, 0.5019608, 1, 1)
 position = Vector2(-398, 142)
 rotation = 0.7853982
 connects_to = "WaterworksEntrance"
+rule = "True"
 
 [node name="ToGladeWestBeforeWaterworks" parent="GladeWestSwampTunnel" unique_id=687374355 instance=ExtResource("6_iuwuh")]
 editor_description = "also doable with a tight slide jump + pulleys"
 modulate = Color(0.2509804, 1, 0.5019608, 1)
 position = Vector2(-388, 130)
 connects_to = "GladeWestBeforeWaterworks"
+rule = "AbilitySelfInfusion"
 
 [node name="GladeWestBeforeWaterworks" parent="." unique_id=706251094 instance=ExtResource("1_4b1yi")]
 editor_description = "if box crabs are made to disappear entirely without the item, instead of unmoveable, this will have to be split into two regions."
@@ -826,24 +941,28 @@ position = Vector2(-383, 112)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (8,12)"
 location_id = 10010
+rule = "True"
 
 [node name="ToGladeWestAboveLake" parent="GladeWestBeforeWaterworks" unique_id=814961294 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 0.5019608, 1)
 position = Vector2(-341, 91)
 rotation = -1.5707964
 connects_to = "GladeWestAboveLake"
+rule = "Pulleys"
 
 [node name="ToGladeWestSwampTunnel" parent="GladeWestBeforeWaterworks" unique_id=2146833417 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0.5019608, 1)
 position = Vector2(-417, 130)
 rotation = 1.5707964
 connects_to = "GladeWestSwampTunnel"
+rule = "True"
 
 [node name="ToWaterworksEntrance" parent="GladeWestBeforeWaterworks" unique_id=438678769 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.5019608, 1, 1)
 position = Vector2(-364, 165)
 rotation = 1.5707964
 connects_to = "WaterworksEntrance"
+rule = "True"
 
 [node name="GladeWestBeforeCliffs" parent="." unique_id=2037951118 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.5019608, 0.5019608, 0.41960785)
@@ -854,11 +973,13 @@ modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(-198, -119)
 rotation = 1.5707964
 connects_to = "GladeWestBelowRailing"
+rule = "True"
 
 [node name="ToGladeWestCliffsOutlook" parent="GladeWestBeforeCliffs" unique_id=65760950 instance=ExtResource("6_iuwuh")]
 position = Vector2(-238, -173)
 rotation = -1.5707964
 connects_to = "GladeWestCliffsOutlook"
+rule = "BouncyFlowers"
 
 [node name="GladeWestCliffsOutlook" parent="." unique_id=365538028 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)
@@ -869,11 +990,13 @@ modulate = Color(1, 0.5019608, 0.5019608, 1)
 position = Vector2(-210, -170)
 rotation = 1.5707964
 connects_to = "GladeWestBeforeCliffs"
+rule = "True"
 
 [node name="ToGladeWestTopElevator" parent="GladeWestCliffsOutlook" unique_id=45908937 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-251, -248)
 connects_to = "GladeWestTopElevator"
+rule = "AbilitySelfInfusion"
 
 [node name="GladeWestTopElevator" parent="." unique_id=1342107164 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0, 1, 0.41960785)
@@ -884,46 +1007,54 @@ position = Vector2(-131, -172)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (10,16)"
 location_id = 10050
+rule = "True"
 
 [node name="ToGladeWestCliffsOutlook" parent="GladeWestTopElevator" unique_id=1508415998 instance=ExtResource("6_iuwuh")]
 position = Vector2(-251, -232)
 rotation = 3.1415927
 connects_to = "GladeWestCliffsOutlook"
+rule = "True"
 
 [node name="ToGladeWestBelowRailing" parent="GladeWestTopElevator" unique_id=2067420390 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(-64, -154)
 rotation = 1.5707964
 connects_to = "GladeWestBelowRailing"
+rule = "True"
 
 [node name="ToGladeWestSkyDragon" parent="GladeWestTopElevator" unique_id=151421574 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.2509804, 0.2509804, 1)
 position = Vector2(-194, -247)
 connects_to = "GladeWestSkyDragon"
+rule = "CliffsSkyDragonBlockMoved | AbilitySelfInfusion"
 
 [node name="ToGladeWestBreakableWallByDragon" parent="GladeWestTopElevator" unique_id=1500593504 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5372549, 0, 0.44705883, 1)
 position = Vector2(-61, -173)
 connects_to = "GladeWestBreakableWallByDragon"
+rule = "AbilityProgressiveRoll*3"
 
 [node name="GladeWestSkyDragon" parent="." unique_id=1463746411 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.2509804, 0.2509804, 0.41960785)
-polygon = PackedVector2Array(-197, -230, -197, -249, -61, -249, -61, -211, -133, -211, -126, -217, -126, -224, -132, -229, -137, -229, -137, -224, -163, -224, -173, -235, -193, -235)
+polygon = PackedVector2Array(-197, -230, -197, -249, -61, -249, -61, -236.78326, -61, -211, -133, -211, -126, -217, -126, -224, -132, -229, -137, -229, -137, -224, -163, -224, -173, -235, -193, -235)
 
 [node name="SkyDragon" parent="GladeWestSkyDragon" unique_id=1558156685 instance=ExtResource("3_toh2j")]
 position = Vector2(-110, -240)
 location_name = "Sky Dragon"
 location_id = 7002
+rule = "True"
 
 [node name="ToGladeWestTopElevator" parent="GladeWestSkyDragon" unique_id=919016329 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-106, -212)
 rotation = 1.5707964
 connects_to = "GladeWestTopElevator"
+rule = "True"
 
 [node name="ToGladeWestBeforeBrazier" parent="GladeWestSkyDragon" unique_id=117906404 instance=ExtResource("6_iuwuh")]
 position = Vector2(-58, -235)
 connects_to = "GladeWestBeforeBrazier"
+rule = "AbilitySelfInfusion"
 
 [node name="GladeWestBeforeBrazier" parent="." unique_id=2032772188 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)
@@ -934,42 +1065,49 @@ position = Vector2(-3, -199)
 texture = SubResource("AtlasTexture_mdm1d")
 location_name = "Glade Yellow Orb (11,16) "
 location_id = 3301
+rule = "True"
 
 [node name="Checkpoint12;17" parent="GladeWestBeforeBrazier" unique_id=876781374 instance=ExtResource("3_toh2j")]
 position = Vector2(91, -229)
 texture = ExtResource("4_jbh7q")
 location_name = "Checkpoint (12,17)"
 location_id = 10092
+rule = "True"
 
 [node name="ToGladeWestAboveBirdBench" parent="GladeWestBeforeBrazier" unique_id=308441430 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.77254903, 0.2627451, 0.4509804, 1)
 position = Vector2(126, -205)
 rotation = 1.5707964
 connects_to = "GladeWestAboveBirdBench"
+rule = "True"
 
 [node name="ToGladeWestTopElevator" parent="GladeWestBeforeBrazier" unique_id=1477950831 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(-60, -202)
 rotation = 3.1415927
 connects_to = "GladeWestTopElevator"
+rule = "AbilityFrameLocking | AbilitySelfInfusion"
 
 [node name="ToGladeWestBelowRailing" parent="GladeWestBeforeBrazier" unique_id=1513839013 instance=ExtResource("6_iuwuh")]
 modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(-43, -195)
 rotation = 1.5707964
 connects_to = "GladeWestBelowRailing"
+rule = "True"
 
 [node name="ToGladeWestBrazier" parent="GladeWestBeforeBrazier" unique_id=475892842 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 0, 1)
 position = Vector2(122, -254)
 rotation = -1.5707964
 connects_to = "GladeWestBrazier"
+rule = "Pulleys & ( AbilityFrameLocking | AbilitySelfInfusion)"
 
 [node name="ToGladeWestBreakableWallByDragon" parent="GladeWestBeforeBrazier" unique_id=692854305 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5372549, 0, 0.44705883, 1)
 position = Vector2(23.000008, -142.00002)
 rotation = 2.3561945
 connects_to = "GladeWestBreakableWallByDragon"
+rule = "AbilityDizzy & AbilityProgressiveRoll*3"
 
 [node name="GladeWestBrazier" parent="." unique_id=1926090929 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0, 0, 0.41960785)
@@ -979,12 +1117,14 @@ polygon = PackedVector2Array(162, -218, 175, -218, 176, -273, 162, -273, 151, -2
 position = Vector2(101, -254)
 rotation = 1.5707964
 connects_to = "GladeWestBeforeBrazier"
+rule = "True"
 
 [node name="ToGladeWestPostBrazier" parent="GladeWestBrazier" unique_id=1668659210 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(95, -273)
 rotation = 3.1415927
 connects_to = "GladeWestPostBrazier"
+rule = "AbilityFrameLocking | AbilitySelfInfusion"
 
 [node name="GladeWestPostBrazier" parent="." unique_id=944521765 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 0, 0.41960785)
@@ -995,17 +1135,20 @@ modulate = Color(0, 0.015686275, 1, 1)
 position = Vector2(23, -309)
 rotation = 3.1415927
 connects_to = "GladeWestBeforeFruit"
+rule = "AbilityFrameLocking & AbilityProgressiveRoll*2"
 
 [node name="ToGladeWestBeforeBrazier" parent="GladeWestPostBrazier" unique_id=1399081464 instance=ExtResource("6_iuwuh")]
 position = Vector2(24, -256)
 rotation = 1.5707964
 connects_to = "GladeWestBeforeBrazier"
+rule = "True"
 
 [node name="ToGladeWestSkyDragon" parent="GladeWestPostBrazier" unique_id=363357227 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.2509804, 0.2509804, 1)
 position = Vector2(-58, -260)
 rotation = 2.3561945
 connects_to = "GladeWestSkyDragon"
+rule = "AbilitySelfInfusion"
 
 [node name="GladeWestBeforeFruit" parent="." unique_id=1994498789 instance=ExtResource("1_4b1yi")]
 color = Color(0, 0, 1, 0.41960785)
@@ -1016,43 +1159,50 @@ modulate = Color(0, 1, 0, 1)
 position = Vector2(-132, -276)
 rotation = 2.3561945
 connects_to = "GladeWestBelowFruit"
+rule = "AbilityProgressiveRoll*1 | AbilityFrameLocking | AbilitySelfInfusion"
 
 [node name="ToGladeWestPostBrazier" parent="GladeWestBeforeFruit" unique_id=373903216 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 1, 0, 1)
 position = Vector2(26, -326)
 connects_to = "GladeWestPostBrazier"
+rule = "True"
 
 [node name="ToGladeWestSkyDragon" parent="GladeWestBeforeFruit" unique_id=1131486544 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0.2509804, 0.2509804, 1)
 position = Vector2(-116, -276)
 rotation = 1.5707964
 connects_to = "GladeWestSkyDragon"
+rule = "True"
 
 [node name="ToGladeWestFruit" parent="GladeWestBeforeFruit" unique_id=1810498419 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
 position = Vector2(-144, -311)
 rotation = 3.1415927
 connects_to = "GladeWestFruit"
+rule = "AbilitySelfInfusion | (AbilityFrameLocking & AbilityProgressiveRoll*2)"
 
 [node name="GladeWestFruit" parent="." unique_id=1788518637 instance=ExtResource("1_4b1yi")]
 color = Color(0, 1, 1, 0.41960785)
-polygon = PackedVector2Array(-298, -342, -298, -278, -143, -278, -143, -342)
+polygon = PackedVector2Array(-298, -342, -298, -278, -143, -278, -143.00002, -309.82324, -143, -342)
 
 [node name="Fruit Relic" parent="GladeWestFruit" unique_id=1589266951 instance=ExtResource("3_toh2j")]
 position = Vector2(-260, -310)
 location_name = "Fruit Relic"
 location_id = 5002
+rule = "True"
 
 [node name="ToGladeWestBeforeFruit" parent="GladeWestFruit" unique_id=1641125394 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 0, 1, 1)
 position = Vector2(-143, -328)
 connects_to = "GladeWestBeforeFruit"
+rule = "AbilitySelfInfusion"
 
 [node name="ToGladeWestBelowFruit" parent="GladeWestFruit" unique_id=1189932749 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
 position = Vector2(-214, -280)
 rotation = 1.5707964
 connects_to = "GladeWestBelowFruit"
+rule = "True"
 
 [node name="GladeWestBelowFruit" parent="." unique_id=1911095091 instance=ExtResource("1_4b1yi")]
 color = Color(0, 1, 0, 0.41960785)
@@ -1063,11 +1213,13 @@ modulate = Color(1, 0.2509804, 0.2509804, 1)
 position = Vector2(-164, -259)
 rotation = 1.5707964
 connects_to = "GladeWestSkyDragon"
+rule = "True"
 
 [node name="ToGladeWestCliffsOutlook" parent="GladeWestBelowFruit" unique_id=610705470 instance=ExtResource("6_iuwuh")]
 position = Vector2(-267, -256)
 rotation = 1.5707964
 connects_to = "GladeWestCliffsOutlook"
+rule = "True"
 
 [node name="GladeWestBreakableWallByDragon" parent="." unique_id=2078597765 instance=ExtResource("1_4b1yi")]
 color = Color(0.5372549, 0, 0.44705883, 0.41960785)
@@ -1077,14 +1229,17 @@ polygon = PackedVector2Array(6, -140, 24, -140, 24, -117, 30, -117, 30, -109, 24
 self_modulate = Color(0.14901961, 1, 1, 1)
 position = Vector2(30, -103)
 connects_to = "GladeWestBirdBench"
+rule = "True"
 
 [node name="ToGladeWestBeforeBrazier" parent="GladeWestBreakableWallByDragon" unique_id=556035212 instance=ExtResource("6_iuwuh")]
 position = Vector2(34, -129)
 rotation = -0.7853982
 connects_to = "GladeWestBeforeBrazier"
+rule = "True"
 
 [node name="ToGladeWestBelowRailing" parent="GladeWestBreakableWallByDragon" unique_id=1675769885 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0.5019608, 1, 0.5019608, 1)
 position = Vector2(-23, -139)
 scale = Vector2(-1, -1)
 connects_to = "GladeWestBelowRailing"
+rule = "True"
