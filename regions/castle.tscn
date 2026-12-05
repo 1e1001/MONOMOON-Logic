@@ -361,7 +361,7 @@ rule = "True"
 modulate = Color(0.30588236, 0.47843137, 1, 1)
 position = Vector2(1560, 76)
 connects_to = "CastleSpirePostGreenhouse"
-rule = "RailPlatforms & Progressive Acorns+Squirrels*1 & BubblePumps"
+rule = "RailPlatforms & ProgressiveAcornsSquirrels*1 & BubblePumps"
 
 [node name="CastleSpirePostGreenhouse" parent="." unique_id=1370035480 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)

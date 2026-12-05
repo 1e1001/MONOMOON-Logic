@@ -99,7 +99,7 @@ func _ready() -> void:
 	await get_tree().process_frame
 	
 	if not verify():
-		get_tree().root.mode = Window.MODE_MINIMIZED
+		prints("Verification failed, not outputting")
 		return
 	
 	var data: Dictionary = {}

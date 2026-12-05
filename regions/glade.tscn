@@ -435,7 +435,7 @@ modulate = Color(0.14901961, 1, 1, 1)
 position = Vector2(1588, 227)
 rotation = -1.5707964
 connects_to = "GladeWestBirdBench"
-rule = "Pulleys & BounceFlowers"
+rule = "Pulleys & BouncyFlowers"
 
 [node name="GladeWestBirdBench" parent="." unique_id=187671127 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
@@ -491,7 +491,7 @@ modulate = Color(0.14901961, 1, 1, 1)
 position = Vector2(1411, 238)
 rotation = -1.5707964
 connects_to = "GladeWestBirdBench"
-rule = "BounceFlowers"
+rule = "BouncyFlowers"
 
 [node name="ToSTART" parent="GladeAboveStartButton" unique_id=1495350931 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 0, 1)
@@ -614,6 +614,7 @@ position = Vector2(919, 271)
 rotation = 3.1415927
 connects_to = "GladeWestBlueOrb"
 bidirectional = true
+rule = "Pulleys"
 
 [node name="Label" type="Label" parent="GladeWestBelowRailing/ToGladeWestBlueOrb" unique_id=220699792]
 offset_left = 9.0
