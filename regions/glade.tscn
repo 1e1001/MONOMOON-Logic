@@ -344,6 +344,13 @@ rotation = -4.7190456
 connects_to = "DenEntrance"
 rule = "AbilitySelfInfusion"
 
+[node name="ToGladeLeftSkyRuins" parent="GladeEastAboveDen" unique_id=1020294716 instance=ExtResource("6_iuwuh")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(-36, -78)
+rotation = -1.5707964
+connects_to = "GladeLeftSkyRuins"
+rule = "ForestAcornForVase & AbilitySoulBond"
+
 [node name="GladeLeftSkyRuins" parent="." unique_id=85360349 instance=ExtResource("1_4b1yi")]
 position = Vector2(1338, -80)
 color = Color(0, 1, 1, 0.41960785)
@@ -380,6 +387,12 @@ offset_bottom = 35.0
 rotation = 3.1415927
 text = "!"
 
+[node name="ToForestGladeDrop" parent="GladeLeftSkyRuins" unique_id=709873858 instance=ExtResource("6_iuwuh")]
+position = Vector2(-159, -42)
+rotation = -1.5707964
+connects_to = "ForestGladeDrop"
+rule = "(Pulleys & ForestPulleyGlade) | (ForestAcornForVase & AbilitySoulBond)"
+
 [node name="GladeEastBouncyFlowers" parent="." unique_id=462258308 instance=ExtResource("1_4b1yi")]
 position = Vector2(1338, -51)
 color = Color(1, 1, 0, 0.41960785)
@@ -392,6 +405,13 @@ position = Vector2(-12, 18)
 scale = Vector2(-1, -1)
 connects_to = "GladeEastAboveDen"
 rule = "True"
+
+[node name="Connection" parent="GladeEastBouncyFlowers" unique_id=1146113389 instance=ExtResource("6_iuwuh")]
+modulate = Color(1, 0, 1, 1)
+position = Vector2(-41, -51)
+scale = Vector2(-1, -1)
+connects_to = "ForestVaseAcorn"
+rule = "AbilityRoll | AbilityProgressiveRoll"
 
 [node name="GladeWestCastle" parent="." unique_id=213201027 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
