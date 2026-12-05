@@ -35,6 +35,7 @@ enum Item {
 	PageChestDiamondsWall,
 	PageEnding,
 	PageRelics,
+	PageEarthDragonPuzzleHint,
 	OrbBlue = 3000,
 	OrbGreen = 3100,
 	OrbRed = 3200,
@@ -54,6 +55,9 @@ enum Item {
 	EmblemSky,
 	EmblemCrown,
 	
+	DragonEggCrack = 8000,
+	Braziers = 8003,
+	
 	Pulleys = 10000,
 	DirectionalBlocks,
 	BouncyFlowers,
@@ -71,11 +75,10 @@ enum Item {
 	RepelStones,
 	SpringPlatforms,
 	MoonlightPlatforms,
-	MovablePlatforms,
+	RailPlatforms,
 	PipeLevers,
 	SwingingHammers,
 	Mech,
-	Braziers,
 	
 	WindBlowers = 11000,
 	BoxCrabs,
@@ -93,7 +96,8 @@ enum Item {
 	AbilityDizzy = 12000,
 	AbilitySleep,
 	AbilityRoll,
+	AbilityProgressiveRoll,
 	AbilitySelfInfusion,
 	AbilityFrameLocking,
-	AbilityMoonSeparation
+	AbilitySoulBond
 }

@@ -1,136 +1,24 @@
-extends Control
+class_name Main extends Control
 
-var list_of_items = [
-	"Map",
-	"Conch",
-	"Lyre",
-	"Map Markers",
-	"Page: Ruins Emblems",
-	"Page: Moon Repair",
-	"Page: Canvas Usage",
-	"Page: Telescopes",
-	"Page: Castle Interior",
-	"Page: Castle Power Mechanism",
-	"Page: Sky Dragon Magic Grid",
-	"Page: Constellation Owl",
-	"Page: Den Creatures",
-	"Page: Magic Grid",
-	"Page: Earth Dragon Magic Grid",
-	"Page: Chest Ritual Bed",
-	"Page: Slide",
-	"Page: Throne",
-	"Page: Canvas Regions",
-	"Page: Waterworks Water Wheel",
-	"Page: Waterworks Map",
-	"Page: Checkpoint Mechanism",
-	"Page: Engineers Tower",
-	"Page: Swamp Creatures",
-	"Page: Water Dragon Magic Grid",
-	"Page: Water Dragon Puzzle Hint",
-	"Page: Sky Dragon Puzzle Hint",
-	"Page: Chest Two-Button Door",
-	"Page: Chest Repel Stone",
-	"Page: Chest Diamonds Wall",
-	"Page: Ending",
-	"Page: Relics",
-	"Page: Earth Dragon Puzzle Hint",
-	"Blue Orb",
-	"Green Orb",
-	"Red Orb",
-	"Yellow Orb",
-	"Golden Quill",
-	"Skull Relic",
-	"Amulet Relic",
-	"Fruit Relic",
-	"Mirror Relic",
-	"Hourglass Relic",
-	"Wand Relic",
-	"Scales Relic",
-	"Crown Relic",
-	"Moon Fragments",
-	"Earth Emblem",
-	"Sea Emblem",
-	"Sky Emblem",
-	"Crown Emblem",
-	"Dragon Egg Crack",
-	"Ability: Dizzy",
-	"Ability: Sleep",
-	"Ability: Roll",
-	"Ability: Roll Bonk",
-	"Ability: Roll Wall Smash",
-	"Ability: Self Infusion",
-	"Ability: Frame Locking",
-	"Ability: Soul Bond",
-	"Braziers",
-	"Castle Power",
-	"Pulleys",
-	"Directional Blocks",
-	"Bouncy Flowers",
-	"Moon Crate",
-	"Sliding Tiles",
-	"Pull Down Platforms",
-	"Progressive Acorns+Squirrels",
-	"Blue Crystal Tiles",
-	"Green Crystal Tiles",
-	"Yellow Crystal Tiles",
-	"Crystal Tiles",
-	"Submarine",
-	"Bubble Pumps",
-	"Low Gravity Wands",
-	"Repel Stones",
-	"Spring Platforms",
-	"Moonlight Platforms",
-	"Rail Platforms",
-	"Pipe Levers",
-	"Swinging Hammers",
-	"Mech",
-	"Wind Blowers",
-	"Box Crabs",
-	"Grabbers",
-	"Moles",
-	"Porcupines",
-	"Frogs",
-	"Bumpers",
-	"Grapplers",
-	"Armadillos",
-	"Goats",
-	"LilyBads",
-	"Worms",
-]
+const Item = preload("res://_items.gd").Item
 
 var used_rule_ids: Dictionary[int, Node] = {}
+static var parser := Parser.new()
 
-func compress_rule(rule: RuleBase, parent: Node) -> Array[String]:
-	if rule.get_instance_id() in used_rule_ids and rule is not RuleTrue:
-		push_error("%s: Duplicate resource ID found (shared with %s)" % [parent.get_path(), used_rule_ids[rule.get_instance_id()].get_path()])
-	else:
-		used_rule_ids[rule.get_instance_id()] = parent
-	
-	if rule is RuleTrue: return []
-	if rule is RuleFalse:
-		push_error("%s: RuleFalse" % parent.get_path())
-		return []
-	
-	var r: Array[String] = []
-	
-	if rule is RuleHas:
-		if rule.item.is_empty():
-			push_error("%s: Item rule is blank" % parent.get_path())
-		else:
-			r.append(rule.item)
-	elif rule is RuleHasAll or rule is RuleHasAny:
-		if rule.item_names.size() < 2:
-			push_error("%s: HasAny/HasAll needs at minimum 2 items" % parent.get_path())
-		r.append_array(rule.item_names)
-	elif rule is RuleOr or rule is RuleAnd:
-		if rule.children.size() < 2:
-			push_error("%s: Rule requires at minimum 2 children" % parent.get_path())
-		
-		for child in rule.children:
-			r.append_array(compress_rule(child, parent))
-	else:
-		push_error("%s: Unknown rule '%s'" % [parent.get_path(), rule.get_script().get_global_name()])
-	return r
+func _parse_rule(ast: Parser.AST) -> Array[String]:
+	if ast is Parser.ASTItem:
+		return [ast.word]
+	if ast is Parser.ASTEvent:
+		return [ast.word]
+	if ast is Parser.And or ast is Parser.Or:
+		return _parse_rule(ast.left) + _parse_rule(ast.right)
+	if ast is Parser.Parenthesis:
+		return _parse_rule(ast.contained)
+	return []
+
+func compress_rule(rule: String) -> Array[String]:
+	var ast = parser.parse_ast(rule)
+	return _parse_rule(ast)
 
 func verify() -> bool:
 	var _verified := true
@@ -152,35 +40,66 @@ func verify() -> bool:
 		else:
 			events.append(n)
 	
+	var connections = []
+	
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
 			if child is LogicalBase:
 				if child.todo:
 					push_error("TODO: %s" % child.get_path())
 				
-				var items = compress_rule(child.rule, child)
+				var items = compress_rule(child.rule)
 				if not items.is_empty():
 					for i in items:
-						if i in list_of_items: continue
+						if i in Item: continue
 						if i in events: continue
-						push_error("Unknown item or event '%s' (%s)" % [i, child.get_path()])
+						push_error("%s: Unknown item or event '%s'" % [child.get_path(), i])
 						_verified = false
 			if child is Connection:
 				if child.skip_verify:
-					push_warning("Skipping verification for %s" % child.get_path())
+					push_warning("%s: Skipping verification" % child.get_path())
 					continue
 				if child.connects_to == null or child.connects_to == '':
-					push_error("Connection is null at %s" % child.get_path())
+					push_error("%s: Connection is null" % child.get_path())
 					_verified = false
 				elif child.connects_to not in subregions:
-					push_error("Unknown region '%s' (%s)" % [child.connects_to, child.get_path()])
+					push_error("%s: Unknown region '%s'" % [child.get_path(), child.connects_to])
+					_verified = false
+				elif child.name != "To" + child.connects_to:
+					child.name = "To" + child.connects_to
+				if child.connection_name in connections:
+					push_error("%s: Duplicate connection '%s'" % [child.get_path(), child.connection_name])
+					_verified = false
+				else:
+					connections.append(child.connection_name)
+				if child.bidirectional:
+					# GladeEast
+					var parent = get_tree().root.find_child(child.connects_to, true, false)
+					if parent.has_node("To" + child.get_parent().name):
+						push_error("Attempted to create bidirectional connection to regions that already have bidirectional connections (%s -> %s)" % [child.get_parent().name, child.connects_to])
+						_verified = false
+						continue
+					var sibling = child.duplicate()
+					sibling.name = "To" + child.get_parent().name
+					sibling.bidirectional = false
+					sibling.connects_to = child.get_parent().name
+					parent.add_child(sibling)
+					prints("Created bidirectional connection %s -> %s" % [parent.name, sibling.connects_to])
+				if child.rule.strip_edges().is_empty():
+					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
+					child.rule = "False"
+				if child.rule.strip_edges() == "False":
+					push_error("%s: False rule" % child.get_path())
 					_verified = false
 	
 	return _verified
 
 func _ready() -> void:
+	await get_tree().process_frame
+	await get_tree().process_frame
+	
 	if not verify():
-		get_tree().root.mode = Window.MODE_MINIMIZED
+		prints("Verification failed, not outputting")
 		return
 	
 	var data: Dictionary = {}
