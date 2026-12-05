@@ -3,6 +3,8 @@ class_name Connection
 extends LogicalBase
 
 @export var connects_to: String
+## Toggle this for connections that share the same rule to and from.
+@export var bidirectional := false
 ## Use this for connections that currently do not exist, such as the Castle Paintings.
 @export var skip_verify := false
 
@@ -14,5 +16,5 @@ func to_json() -> Dictionary:
 	return {
 		"name": connection_name,
 		"connects": connects_to if connects_to else "UNDEFINED",
-		"access_rule": rule.to_json()
+		"access_rule": Main.parser.parse(rule)
 	}

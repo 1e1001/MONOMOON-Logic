@@ -7,7 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://dau21uyuj1kwk" path="res://regions/sky_ruins.tscn" id="5_q0n7l"]
 [ext_resource type="PackedScene" uid="uid://bd371qitfurwu" path="res://regions/waterworks.tscn" id="6_tj8uw"]
 [ext_resource type="PackedScene" uid="uid://cy7rfjlfta2ws" path="res://regions/cliffs.tscn" id="7_wgwrf"]
-[ext_resource type="PackedScene" uid="uid://b4uuti2a767j1" path="res://regions/den.tscn" id="8_q0n7l"]
+[ext_resource type="PackedScene" uid="uid://rg7voqdfvjb2" path="res://regions/den.tscn" id="8_q0n7l"]
+[ext_resource type="PackedScene" uid="uid://7e41xybjyqm1" path="res://regions/forest.tscn" id="9_tj8uw"]
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
@@ -38,4 +39,9 @@ metadata/_edit_lock_ = true
 [node name="Cliffs" parent="Subregions" index="4" unique_id=1100834256 instance=ExtResource("7_wgwrf")]
 metadata/_edit_lock_ = true
 
-[node name="Den" parent="Subregions" index="5" unique_id=1145271095 instance=ExtResource("8_q0n7l")]
+[node name="Den" parent="Subregions" index="5" unique_id=994604743 instance=ExtResource("8_q0n7l")]
+metadata/_edit_lock_ = true
+
+[node name="Forest" parent="Subregions" index="6" unique_id=310576387 instance=ExtResource("9_tj8uw")]
+position = Vector2(2947, 154)
+metadata/_edit_lock_ = true

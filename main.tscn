@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://cr5mv4elcakg6" path="res://monomoon-map-full.png" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="2_1bvp3"]
 [ext_resource type="Texture2D" uid="uid://jdoy2sh4xc5c" path="res://grid.png" id="2_h2yge"]
+[ext_resource type="FontFile" uid="uid://be3e1iu25kl16" path="res://SpaceMono-Regular.ttf" id="4_1bvp3"]
 
 [node name="Main" type="Control" unique_id=224307317]
 layout_mode = 3
@@ -38,7 +39,7 @@ texture = ExtResource("1_ig7tw")
 metadata/_edit_lock_ = true
 
 [node name="Grid" type="TextureRect" parent="." unique_id=1398263289]
-modulate = Color(1, 1, 1, 0.41960785)
+self_modulate = Color(1, 1, 1, 0.41960785)
 texture_filter = 1
 layout_mode = 0
 offset_left = -120.0
@@ -47,4 +48,49 @@ offset_right = 3483.0
 offset_bottom = 1191.0
 texture = ExtResource("2_h2yge")
 stretch_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="NumbersX" type="RichTextLabel" parent="Grid" unique_id=163189238]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 1257.0
+offset_right = 3563.0
+offset_bottom = 1305.0
+theme_override_fonts/normal_font = ExtResource("4_1bvp3")
+theme_override_font_sizes/normal_font_size = 32
+text = "00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 3
+metadata/_edit_lock_ = true
+
+[node name="NumbersY" type="RichTextLabel" parent="Grid" unique_id=1344155777]
+layout_mode = 0
+offset_left = -47.0
+offset_top = 9.0
+offset_right = -7.0
+offset_bottom = 1243.0
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("4_1bvp3")
+theme_override_font_sizes/normal_font_size = 32
+text = "19
+18
+17
+16
+15
+14
+13
+12
+11
+10
+09
+08
+07
+06
+05
+04
+03
+02
+01"
+vertical_alignment = 3
 metadata/_edit_lock_ = true
