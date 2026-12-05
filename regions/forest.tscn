@@ -1,0 +1,139 @@
+[gd_scene format=3 uid="uid://7e41xybjyqm1"]
+
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_8qwm7"]
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="1_ihd2k"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="3_kt866"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="3_qa4b8"]
+[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="5_dk31j"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="6_nml0i"]
+
+[node name="Forest" type="Node2D" unique_id=310576387]
+
+[node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
+z_index = -1
+z_as_relative = false
+offset_left = -3146.0002
+offset_top = -424.00003
+offset_right = 2853.9998
+offset_bottom = 2004.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_8qwm7")
+metadata/_edit_lock_ = true
+
+[node name="ForestGladeDrop" parent="." unique_id=1025167529 instance=ExtResource("1_ihd2k")]
+position = Vector2(-306, 37)
+color = Color(1, 1, 1, 0.42352942)
+polygon = PackedVector2Array(-230, 12, -191, 12, -181, 2, -181, -18, -158, -18, -151, -18, -151, -10, -156, -10, -186, 20, -202, 20, -202, 24, -197, 24, -190, 31, -217, 31, -217, 26, -230, 26)
+uv = PackedVector2Array(-229.5, -40, -150.5, -44, -161.5, 26, -214.5, 25)
+metadata/_edit_lock_ = true
+
+[node name="ForestPulleyGlade" parent="ForestGladeDrop" unique_id=660489408 instance=ExtResource("3_qa4b8")]
+position = Vector2(-195, 16)
+rule = "True"
+
+[node name="ToGladeLeftSkyRuins" parent="ForestGladeDrop" unique_id=1020294716 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(-220, 31)
+rotation = 1.5707964
+connects_to = "GladeLeftSkyRuins"
+rule = "True"
+
+[node name="ToForestVaseClimb" parent="ForestGladeDrop" unique_id=1460501416 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 0, 1)
+position = Vector2(-159, -16)
+rotation = -1.5707964
+connects_to = "ForestVaseClimb"
+rule = "MoonlightPlatforms | (ForestAcornForVase & AbilitySoulBond)"
+
+[node name="ForestVaseClimb" parent="." unique_id=1687333155 instance=ExtResource("1_ihd2k")]
+position = Vector2(-265, 42)
+color = Color(0, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-270, -52, -263, -59, -258, -59, -258, -106, -234, -129, -234, -142, -227, -149, -221, -149, -215, -155, -165, -155, -165, -148, -171, -142, -171, -135, -173, -135, -179, -141, -191, -141, -213, -119, -197, -119, -191, -125, -149, -125, -149, -117, -177, -117, -177, -112, -165, -100, -165, -75, -171, -75, -171, -70, -195, -46, -195, -39, -207, -39, -207, -35, -202, -35, -195, -28, -195, -23, -222, -23, -222, -21, -238, -21, -238, -15, -258, -15, -258, -39, -270, -39)
+uv = PackedVector2Array(-268.5, -39, -203.5, -39, -228.5, 7, -268.5, -4, -271.5, -47)
+metadata/_edit_lock_ = true
+
+[node name="ToForestGladeDrop" parent="ForestVaseClimb" unique_id=1754478948 instance=ExtResource("3_kt866")]
+position = Vector2(-217, -22)
+rotation = 1.5707964
+connects_to = "ForestGladeDrop"
+rule = "True"
+
+[node name="ToForestSquirrelVase" parent="ForestVaseClimb" unique_id=1234598111 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-181, -154)
+rotation = -1.5707964
+connects_to = "ForestSquirrelVase"
+rule = "ForestAcornForVase & AbilitySoulBond & ProgressiveAcornsSquirrels * 2"
+
+[node name="ForestVaseAcorn" parent="." unique_id=843601977 instance=ExtResource("1_ihd2k")]
+position = Vector2(-273, 97)
+color = Color(1, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-183, -48, -135, -48, -115, -28, -115, -22, -121, -22, -121, -4, -136, -4, -136, -17, -141, -22, -146, -22, -146, -16, -166, -16, -166, -28, -190, -28, -190, -41)
+uv = PackedVector2Array(-186.5, -53, -110.5, -48, -135.5, -6, -176.5, -16)
+metadata/_edit_lock_ = true
+
+[node name="ForestAcornForVase" parent="ForestVaseAcorn" unique_id=1635415347 instance=ExtResource("3_qa4b8")]
+position = Vector2(-178, -35)
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ToGladeEastAboveDen" parent="ForestVaseAcorn" unique_id=294606959 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 0, 1)
+position = Vector2(-136, -5)
+rotation = 1.5707964
+connects_to = "GladeEastAboveDen"
+rule = "True"
+
+[node name="ToGladeEastBouncyFlowers" parent="ForestVaseAcorn" unique_id=893238439 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-120, -17)
+connects_to = "GladeEastBouncyFlowers"
+rule = "True"
+
+[node name="ForestSquirrelVase" parent="." unique_id=961752369 instance=ExtResource("1_ihd2k")]
+position = Vector2(-299, -108)
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(-162, -17, -146, -17, -146, -33, -169, -33, -181, -21, -199, -21, -217, -3, -242, -3, -242, -34, -235, -41, -137, -41, -137, -16, -131, -10, -131, -5, -174, -5)
+uv = PackedVector2Array(-226.5, -52, -144.5, -46, -157.5, -13, -223.5, -10)
+metadata/_edit_lock_ = true
+
+[node name="SquirrelVase" parent="ForestSquirrelVase" unique_id=1669423231 instance=ExtResource("3_qa4b8")]
+position = Vector2(-225, -11)
+rule = "True"
+
+[node name="ToForestVaseClimb" parent="ForestSquirrelVase" unique_id=1630533851 instance=ExtResource("3_kt866")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(-164, -5)
+rotation = 1.5707964
+connects_to = "ForestVaseClimb"
+rule = "True"
+
+[node name="ForestTelescope" parent="." unique_id=1825107751 instance=ExtResource("1_ihd2k")]
+position = Vector2(-220, 22)
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-237, -3, -230, -3, -225, -8, -225, -20, -219, -25, -219, -32, -207, -43, -89, -43, -79, -33, -8, -33, -2, -39, 23, -39, 28, -33, 52, -33, 57, -37, 52, -37, 40, -49, 30, -49, 30, -62, 41, -62, 52, -51, 59, -51, 66, -44, 66, -31, 59, -31, 47, -19, 35, -19, 11, 5, -14, 5, -20, -1, -98, -1, -104, 5, -151, 5, -151, 11, -219, 11, -219, 5, -237, 5)
+uv = PackedVector2Array(-234.5, -49, -158.5, -48, -164.5, -1, -236.5, 5)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint22;16" parent="ForestTelescope" unique_id=1991404265 instance=ExtResource("5_dk31j")]
+position = Vector2(-159, 6)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (22,16)"
+location_id = 10072
+rule = "True"
+
+[node name="ForestTelescope" parent="ForestTelescope" unique_id=24855959 instance=ExtResource("5_dk31j")]
+position = Vector2(-122, -3)
+location_name = "Forest Telescope"
+location_id = 6000
+rule = "True"
+
+[node name="ForestTelescopeDoor" parent="ForestTelescope" unique_id=436914134 instance=ExtResource("3_qa4b8")]
+position = Vector2(-223, 0)
+rule = "True"
+
+[node name="ToForestGladeDrop" parent="ForestTelescope" unique_id=197236206 instance=ExtResource("3_kt866")]
+position = Vector2(-237, 7)
+scale = Vector2(-1, -1)
+connects_to = "ForestGladeDrop"
+bidirectional = true
+rule = "ForestTelescopeDoor"
