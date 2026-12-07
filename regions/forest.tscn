@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="3_qa4b8"]
 [ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="5_dk31j"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="6_nml0i"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="7_0afre"]
 
 [node name="Forest" type="Node2D" unique_id=310576387]
 
@@ -137,3 +138,32 @@ scale = Vector2(-1, -1)
 connects_to = "ForestGladeDrop"
 bidirectional = true
 rule = "ForestTelescopeDoor"
+
+[node name="ForestSlothArea" parent="." unique_id=524696379 instance=ExtResource("1_ihd2k")]
+position = Vector2(-220, 22)
+color = Color(0.5289878, 0.2419374, 0.06552914, 0.41960785)
+polygon = PackedVector2Array(21, -49, 16, -49, 11, -55, 4, -55, -2, -49, -68, -50, -73, -55, -80, -55, -80, -98, -74, -104, 35, -104, 40, -98, 82, -98, 82, -92, 71, -92, 64, -85, 34, -85, 12, -63, 21, -62)
+uv = PackedVector2Array(-234.5, -49, -158.5, -48, -164.5, -1, -236.5, 5)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint24;17" parent="ForestSlothArea" unique_id=480487190 instance=ExtResource("5_dk31j")]
+position = Vector2(54.250008, -93)
+scale = Vector2(0.82692367, 0.76923066)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (24,17)"
+location_id = 10058
+rule = "True"
+
+[node name="Sloth" parent="ForestSlothArea" unique_id=1731390651 instance=ExtResource("3_qa4b8")]
+position = Vector2(-30, -64)
+event_name = "Sloth"
+rule = "Pull Down Platforms"
+
+[node name="ToForestTelescope" parent="ForestSlothArea" unique_id=558279470 instance=ExtResource("3_kt866")]
+position = Vector2(24.999996, -55.999996)
+rotation = 3.1415927
+scale = Vector2(-0.7019643, -0.67512006)
+texture = ExtResource("7_0afre")
+connects_to = "ForestGladeDrop"
+bidirectional = true
+rule = "Sloth"
