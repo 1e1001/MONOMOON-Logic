@@ -157,7 +157,7 @@ rule = "True"
 [node name="Sloth" parent="ForestSlothArea" unique_id=1731390651 instance=ExtResource("3_qa4b8")]
 position = Vector2(-30, -64)
 event_name = "Sloth"
-rule = "Pull Down Platforms"
+rule = "PullDownPlatforms"
 
 [node name="ToForestTelescope" parent="ForestSlothArea" unique_id=558279470 instance=ExtResource("3_kt866")]
 position = Vector2(24.999996, -55.999996)
