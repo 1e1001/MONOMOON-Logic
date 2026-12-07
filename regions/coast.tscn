@@ -43,7 +43,7 @@ rule = "Lyre"
 [node name="Quill10;4" parent="CoastEntrance" unique_id=1991404265 instance=ExtResource("4_r1g21")]
 position = Vector2(-71, 392)
 texture = ExtResource("5_jrqvc")
-location_name = "Coast Quill (10,4) "
+location_name = "Coast Quill (10,4)"
 location_id = 2020
 rule = "True"
 
@@ -152,8 +152,7 @@ rule = "CoastPainting"
 modulate = Color(1, 1, 0, 1)
 position = Vector2(-728, 407)
 connects_to = "CoastFisher"
-rule = "Pulleys
-"
+rule = "Pulleys"
 
 [node name="ToCoastUnderwater" parent="CoastOutside" unique_id=1800714022 instance=ExtResource("7_gqd0c")]
 modulate = Color(0, 0, 1, 1)
@@ -192,7 +191,7 @@ edit logic if that
 becomes an item"
 position = Vector2(-613, 606)
 texture = SubResource("AtlasTexture_r1g21")
-location_name = "Coast Red Orb (5,1) "
+location_name = "Coast Red Orb (5,1)"
 location_id = 3203
 rule = "AbilitySoulBond"
 
@@ -227,10 +226,9 @@ polygon = PackedVector2Array(-804, 430, -804, 509, -689, 509, -689, 430)
 [node name="Quill4;3" parent="CoastAirPocket" unique_id=1814438447 instance=ExtResource("4_r1g21")]
 position = Vector2(-781, 471)
 texture = ExtResource("5_jrqvc")
-location_name = "Coast Quill (4,3) "
+location_name = "Coast Quill (4,3)"
 location_id = 2021
-rule = "True
-"
+rule = "True"
 
 [node name="ToCoastUnderwater" parent="CoastAirPocket" unique_id=1624710332 instance=ExtResource("7_gqd0c")]
 modulate = Color(0, 0, 1, 1)
@@ -415,7 +413,7 @@ polygon = PackedVector2Array(-696, 335, -686, 335, -680, 342, -663, 342, -663, 3
 [node name="Coast Red Orb" parent="CoastGrapplerOrb" unique_id=1683727497 instance=ExtResource("4_r1g21")]
 position = Vector2(-672, 336)
 texture = SubResource("AtlasTexture_jrqvc")
-location_name = "Coast Red Orb (5,5) "
+location_name = "Coast Red Orb (5,5)"
 location_id = 3206
 rule = "True"
 
@@ -433,7 +431,7 @@ polygon = PackedVector2Array(-953, 245, -953, 287, -949, 281, -877, 281, -872, 2
 [node name="Checkpoint3;6" parent="CoastBeforeGrapplerMaze" unique_id=579585206 instance=ExtResource("4_r1g21")]
 position = Vector2(-893, 268)
 texture = ExtResource("6_g0x4p")
-location_name = "Coast Checkpoint (3,6) "
+location_name = "Coast Checkpoint (3,6)"
 location_id = 10046
 rule = "True"
 
