@@ -175,11 +175,11 @@ position = Vector2(-907, 409)
 connects_to = "CoastHouseInsideBottom"
 rule = "OpenCoastHouse"
 
-[node name="ToCoastGrapplerTimerPuzzle" parent="CoastOutside" unique_id=1847759304 instance=ExtResource("7_gqd0c")]
+[node name="ToCoastGrapplerTimingPuzzle" parent="CoastOutside" unique_id=1847759304 instance=ExtResource("7_gqd0c")]
 modulate = Color(0, 0.49803922, 1, 1)
 position = Vector2(-751, 379)
 rotation = -1.5707964
-connects_to = "CoastGrapplerTimerPuzzle"
+connects_to = "CoastGrapplerTimingPuzzle"
 rule = "Pulleys"
 
 [node name="CoastUnderwater" parent="." unique_id=697037780 instance=ExtResource("2_j6dh7")]
@@ -269,6 +269,7 @@ polygon = PackedVector2Array(-1354, 289, -1270, 289, -1270, 277, -1276, 271, -13
 
 [node name="ToCoastHouseTop" parent="CoastHouseInsideTop" unique_id=1336799523 instance=ExtResource("7_gqd0c")]
 position = Vector2(-1336, 281)
+connects_to = "CoastHouseTop"
 rule = "True"
 
 [node name="ToCoastHouseInsideBottom" parent="CoastHouseInsideTop" unique_id=883099906 instance=ExtResource("7_gqd0c")]
@@ -345,7 +346,7 @@ modulate = Color(1, 1, 0, 1)
 position = Vector2(-781.00006, 386.00006)
 rotation = 0.7853982
 connects_to = "CoastFisher"
-rule = "AbilitySelfInfusion | (Dizzy & AbilityProgressiveRoll*1)"
+rule = "AbilitySelfInfusion | (AbilityDizzy & AbilityProgressiveRoll*1)"
 
 [node name="ToCoastGrapplerTimingPuzzle" parent="CoastHouseTopRight" unique_id=1469890278 instance=ExtResource("7_gqd0c")]
 modulate = Color(0, 0.49803922, 1, 1)
@@ -393,7 +394,7 @@ modulate = Color(1, 0.49803922, 0, 1)
 position = Vector2(-723, 360)
 rotation = 2.3561945
 connects_to = "CoastSecretRoom"
-rule = "Dizzy & ProgressiveRoll*2"
+rule = "AbilityDizzy & AbilityProgressiveRoll*2"
 
 [node name="ToCoastGrapplerOrb" parent="CoastGrapplerTimingPuzzle" unique_id=239432886 instance=ExtResource("7_gqd0c")]
 position = Vector2(-694, 347)
@@ -440,7 +441,7 @@ rule = "True"
 position = Vector2(-834, 311)
 rotation = 0.7853982
 connects_to = "CoastGrapplerOrb"
-rule = "AbilitySelfInfusion | (Dizzy & AbilityProgressiveRoll*1)"
+rule = "AbilitySelfInfusion | (AbilityDizzy & AbilityProgressiveRoll*1)"
 
 [node name="ToCoastGrapplerTimingPuzzle" parent="CoastBeforeGrapplerMaze" unique_id=1489230263 instance=ExtResource("7_gqd0c")]
 modulate = Color(0, 0.49803922, 1, 1)
