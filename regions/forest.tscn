@@ -182,7 +182,7 @@ polygon = PackedVector2Array(82, -98, 95, -98, 101, -92, 108, -92, 113, -86, 114
 uv = PackedVector2Array(-234.5, -49, -158.5, -48, -164.5, -1, -236.5, 5)
 metadata/_edit_lock_ = true
 
-[node name="ToForestTelescope" parent="ForestEastOfSloth" unique_id=804660312 instance=ExtResource("3_kt866")]
+[node name="ToForestSlothAre" parent="ForestEastOfSloth" unique_id=804660312 instance=ExtResource("3_kt866")]
 position = Vector2(84.00001, -97)
 rotation = 0.02825427
 scale = Vector2(-0.44859532, -0.38233706)
