@@ -85,7 +85,7 @@ func parse_ast(rule: String) -> AST:
 	_index = 0
 	result.clear()
 	stack.clear()
-	_rule = rule.split("")
+	_rule = rule.strip_edges().split("")
 	while true:
 		if _index >= _rule.size(): break
 		
