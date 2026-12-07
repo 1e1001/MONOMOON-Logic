@@ -56,7 +56,7 @@ offset_left = -62.0
 offset_top = -58.0
 offset_right = 64.0
 offset_bottom = -9.0
-text = "TODO: Custom rule in APWorld"
+text = "TODO: Events that lead here"
 autowrap_mode = 2
 
 [node name="ToDenCentralLowPath" type="Sprite2D" parent="CatacombsEntrance" unique_id=1904639953]
