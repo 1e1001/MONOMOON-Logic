@@ -164,6 +164,27 @@ position = Vector2(24.999996, -55.999996)
 rotation = 3.1415927
 scale = Vector2(-0.7019643, -0.67512006)
 texture = ExtResource("7_0afre")
-connects_to = "ForestGladeDrop"
+connects_to = "ForestTelescope"
 bidirectional = true
 rule = "Sloth"
+
+[node name="ToForestEastOfSloth" parent="ForestSlothArea" unique_id=1718876729 instance=ExtResource("3_kt866")]
+position = Vector2(83.00001, -91.999985)
+rotation = -3.1106253
+scale = Vector2(-0.44859532, -0.38233706)
+connects_to = "ForestEastOfSloth"
+rule = "True"
+
+[node name="ForestEastOfSloth" parent="." unique_id=275811093 instance=ExtResource("1_ihd2k")]
+position = Vector2(-220, 22)
+color = Color(0.5850858, 0.043253012, 0.43933338, 0.41960785)
+polygon = PackedVector2Array(82, -98, 95, -98, 101, -92, 108, -92, 113, -86, 114, -80, 119, -73, 119, -62, 117, -62, 106, -74, 94, -74, 88, -79, 82, -79, 82, -90)
+uv = PackedVector2Array(-234.5, -49, -158.5, -48, -164.5, -1, -236.5, 5)
+metadata/_edit_lock_ = true
+
+[node name="ToForestTelescope" parent="ForestEastOfSloth" unique_id=804660312 instance=ExtResource("3_kt866")]
+position = Vector2(84.00001, -97)
+rotation = 0.02825427
+scale = Vector2(-0.44859532, -0.38233706)
+connects_to = "ForestSlothArea"
+rule = "PullDownPlatforms"
