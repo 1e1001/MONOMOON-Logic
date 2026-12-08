@@ -48,7 +48,7 @@ func verify() -> bool:
 				if child.todo:
 					push_error("TODO: %s" % child.get_path())
 				
-				if child.rule.strip_edges().is_empty() or "\n" in child.rule.strip_edges():
+				if child.rule.strip_edges().is_empty():
 					push_error("Invalid rule syntax: %s" % child.get_path())
 					_verified = false
 					continue

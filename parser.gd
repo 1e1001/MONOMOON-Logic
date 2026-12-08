@@ -93,7 +93,7 @@ func parse_ast(rule: String) -> AST:
 		
 		var c := _rule[_index]
 		match c:
-			" ":
+			" ", "\n":
 				_index += 1
 			"|":
 				stack.append(Tokens.Or)
