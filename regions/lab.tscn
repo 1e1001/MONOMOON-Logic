@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_5s1nb"]
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="10_jr46d"]
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="10_q8gqm"]
+[ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="11_5bk5u"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="11_q8gqm"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_5bk5u"]
 
@@ -152,7 +153,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 [node name="Map Markers" type="Sprite2D" parent="LabMoonshardMap" unique_id=1907450835]
 position = Vector2(12.000015, 27)
 scale = Vector2(0.5769231, 0.5769231)
-texture = ExtResource("9_5s1nb")
+texture = ExtResource("11_5bk5u")
 script = ExtResource("6_b8g70")
 location_name = "Map Markers"
 location_id = 1003
