@@ -943,7 +943,7 @@ rule = "True"
 [node name="Quill11;1" parent="BambooGrove" unique_id=736287705 instance=ExtResource("4_r1g21")]
 position = Vector2(64, 605)
 texture = ExtResource("5_jrqvc")
-location_name = "Bamboo Forest Quill (11,1)"
+location_name = "Bamboo Grove Quill (11,1)"
 location_id = 2027
 rule = "True"
 
