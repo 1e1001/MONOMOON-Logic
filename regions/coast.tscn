@@ -27,6 +27,7 @@ region = Rect2(55, 0, 15, 0)
 [node name="Coast" type="Node2D" unique_id=274592861]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=933659387]
+visible = false
 offset_left = -1371.0001
 offset_top = -830.0
 offset_right = 4629.0
