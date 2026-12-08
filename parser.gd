@@ -138,8 +138,8 @@ func _parse_ast() -> AST:
 		token = stack.pop_front()
 		if token == Tokens.Mult:
 			w.count = stack.pop_front()
-			return w
-		elif token == Tokens.Or:
+			token = stack.pop_front()
+		if token == Tokens.Or:
 			var o := Or.new()
 			o.left = w
 			o.right = _parse_ast()
