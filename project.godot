@@ -19,6 +19,10 @@ config/icon="res://icon.svg"
 
 gdscript/warnings/incompatible_ternary=0
 
+[display]
+
+window/size/mode=1
+
 [global_group]
 
 Events=""

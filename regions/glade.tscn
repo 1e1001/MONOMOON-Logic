@@ -27,6 +27,7 @@ region = Rect2(20, 0, 15, 0)
 [node name="Glade" type="Node2D" unique_id=238699749]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1806280294]
+visible = false
 offset_left = -1460.0
 offset_top = -614.00006
 offset_right = 4540.0

@@ -44,6 +44,9 @@ func verify() -> bool:
 	
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
+			# artificial slowdown, because apparently it's running too fast
+			await get_tree().process_frame
+			
 			if child is LogicalBase:
 				if child.todo:
 					push_error("TODO: %s" % child.get_path())
@@ -108,7 +111,7 @@ func _ready() -> void:
 	await get_tree().process_frame
 	await get_tree().process_frame
 	
-	if not verify():
+	if not await verify():
 		prints("Verification failed, not outputting")
 		return
 	
@@ -127,3 +130,4 @@ func _ready() -> void:
 	file.store_string(JSON.stringify(data, "    ", false))
 	file.close()
 	prints("Done.")
+	get_tree().quit(0)
