@@ -16,6 +16,11 @@
 atlas = ExtResource("9_7prgb")
 region = Rect2(20, 0, 15, 0)
 
+[sub_resource type="LabelSettings" id="LabelSettings_eh88f"]
+font_size = 12
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_oym3q"]
 atlas = ExtResource("9_7prgb")
 region = Rect2(0, 0, 15, 0)
@@ -202,6 +207,23 @@ rotation = -6.283336
 connects_to = "DenEntrance"
 rule = "(Pulleys & ButtonPulleyAboveDen) | (BouncyFlowers & AbilitySelfInfusion)"
 
+[node name="ToLabElevator" parent="GladeEast" unique_id=1020294716 instance=ExtResource("6_iuwuh")]
+self_modulate = Color(0.08009998, 0.89, 0.093598284, 1)
+position = Vector2(-106, -17)
+rotation = 1.5852184
+connects_to = "LabElevator"
+bidirectional = true
+rule = "LabElevatorSwitch"
+
+[node name="Label" type="Label" parent="GladeEast/ToLabElevator" unique_id=1711291033]
+offset_left = -6.9127426
+offset_top = 6.1003275
+offset_right = 5.0872574
+offset_bottom = 23.100327
+rotation = -1.5967149
+text = "Bi"
+label_settings = SubResource("LabelSettings_eh88f")
+
 [node name="GladeEastBeforeDenEntrance" parent="." unique_id=1436370469 instance=ExtResource("1_4b1yi")]
 position = Vector2(1228, -2)
 color = Color(1, 0, 1, 0.41960785)
@@ -345,7 +367,7 @@ rotation = -4.7190456
 connects_to = "DenEntrance"
 rule = "AbilitySelfInfusion"
 
-[node name="ToGladeLeftSkyRuins" parent="GladeEastAboveDen" unique_id=1020294716 instance=ExtResource("6_iuwuh")]
+[node name="ToGladeLeftSkyRuins" parent="GladeEastAboveDen" unique_id=1496122595 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(0, 1, 1, 1)
 position = Vector2(-36, -78)
 rotation = -1.5707964

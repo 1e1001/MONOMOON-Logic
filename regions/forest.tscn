@@ -11,6 +11,7 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
+visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
