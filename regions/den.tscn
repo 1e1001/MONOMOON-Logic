@@ -390,15 +390,6 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Label" type="Label" parent="DenCentralLowPath" unique_id=687898257]
-offset_left = 2442.0
-offset_top = 496.0
-offset_right = 2504.0
-offset_bottom = 512.0
-text = "TODO: Bi-directional True
-into Catacombs Entrance"
-label_settings = SubResource("LabelSettings_75p5a")
-
 [node name="Den Green Orb (22,10)" type="Sprite2D" parent="DenCentralLowPath" unique_id=1335053442]
 editor_description = "Requires 2 Catacombs events"
 position = Vector2(2630, 548)
