@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://d3ev8ldofpl6t"]
+[gd_scene format=3 uid="uid://dq71fbkbws6wm"]
 
 [ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_bb2fk"]
 [ext_resource type="Script" uid="uid://byfgifvau4wpi" path="res://subregion.gd" id="2_mufsp"]
@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="8_51hix"]
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="9_u61jm"]
 
-[node name="Den" type="Node2D" unique_id=994604743]
+[node name="Catacombs" type="Node2D" unique_id=994604743]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=74109518]
 texture_filter = 1
@@ -152,8 +152,7 @@ scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
 event_name = "GearWestOfReaper"
-rule = "RailPlatforms
-SlidingTiles & ButtonNearReaper"
+rule = "RailPlatforms & SlidingTiles & ButtonNearReaper"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsWestOfReaper" unique_id=753219035]
@@ -181,7 +180,7 @@ scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
 event_name = "CatacombsSouthOfEntranceButton"
-rule = ""
+rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="ToCatacombsCatacombsCorridorNearEntrance" type="Sprite2D" parent="CatacombsSouthOfEntrance" unique_id=1319410821]
@@ -307,7 +306,7 @@ skew = -7.390976e-05
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsVerticalCorridor"
-rule = "Grabbers & CatacombsGrabberButtonRoomButton & Sliding Tiles"
+rule = "Grabbers & CatacombsGrabberButtonRoomButton & SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CatacombsGrabberButtonRoomButton" type="Sprite2D" parent="CatacombsrGrabberButtonRoom" unique_id=118106218 groups=["Events"]]
@@ -335,7 +334,7 @@ skew = -7.390976e-05
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsrGrabberButtonRoom"
-rule = "CatacombsGrabberButtonRoomButton & Sliding Tiles"
+rule = "CatacombsGrabberButtonRoomButton & SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCatacombsAboveRitualBedLower" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=671714208]
@@ -348,7 +347,7 @@ texture = ExtResource("7_mufsp")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsAboveRitualBedLower"
 bidirectional = true
-rule = "CatacombsVerticalCorridorSlidingTileButton & Sliding Tiles"
+rule = "CatacombsVerticalCorridorSlidingTileButton & SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="To2" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=226305388]
@@ -359,8 +358,10 @@ scale = Vector2(0.41573524, 0.40984836)
 skew = -7.390976e-05
 texture = ExtResource("7_mufsp")
 script = ExtResource("6_x15s0")
+connects_to = "TODO"
 bidirectional = true
-rule = "CatacombsVerticalCorridorSlidingTileButton & Sliding Tiles"
+skip_verify = true
+rule = "CatacombsVerticalCorridorSlidingTileButton & SlidingTiles"
 todo = true
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
@@ -379,8 +380,10 @@ scale = Vector2(0.41573524, 0.40984836)
 skew = -7.390976e-05
 texture = ExtResource("7_mufsp")
 script = ExtResource("6_x15s0")
+connects_to = "TODO"
 bidirectional = true
-rule = "CatacombsVerticalCorridorSlidingTileButton & Sliding Tiles"
+skip_verify = true
+rule = "CatacombsVerticalCorridorSlidingTileButton & SlidingTiles"
 todo = true
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
@@ -393,3 +396,14 @@ location_name = "Catacombs Checkpoint (20,8)"
 location_id = 10009
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CatacombsVerticalCorridorSlidingTileButton" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=119195616 groups=["Events"]]
+position = Vector2(2587, 517.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "CatacombsVerticalCorridorSlidingTileButton"
+rule = "False
+"
+todo = true
+metadata/_custom_type_script = "uid://cq2udgef86y2m"

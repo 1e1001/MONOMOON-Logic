@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cy7rfjlfta2ws" path="res://regions/cliffs.tscn" id="7_wgwrf"]
 [ext_resource type="PackedScene" uid="uid://rg7voqdfvjb2" path="res://regions/den.tscn" id="8_q0n7l"]
 [ext_resource type="PackedScene" uid="uid://7e41xybjyqm1" path="res://regions/forest.tscn" id="9_tj8uw"]
+[ext_resource type="PackedScene" uid="uid://dq71fbkbws6wm" path="res://regions/catacombs.tscn" id="10_wgwrf"]
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
@@ -41,4 +42,7 @@ metadata/_edit_lock_ = true
 
 [node name="Forest" parent="Subregions" index="6" unique_id=310576387 instance=ExtResource("9_tj8uw")]
 position = Vector2(2947, 154)
+metadata/_edit_lock_ = true
+
+[node name="Catacombs" parent="Subregions" index="7" unique_id=752229208 instance=ExtResource("10_wgwrf")]
 metadata/_edit_lock_ = true
