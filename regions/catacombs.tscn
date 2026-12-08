@@ -387,6 +387,18 @@ rule = "CatacombsVerticalCorridorSlidingTileButton & SlidingTiles"
 todo = true
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
+[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=1230431162]
+z_index = 1
+position = Vector2(2655, 548)
+rotation = -1.574164
+scale = Vector2(0.41573524, 0.4098484)
+skew = -7.43866e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsAboveRitualBedUpperLeft"
+rule = "Grabbers"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="CatacombsCheckpoint20;8" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=954277913]
 position = Vector2(2575, 543.00006)
 scale = Vector2(0.53846157, 0.53846157)
@@ -397,13 +409,72 @@ location_id = 10009
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="CatacombsVerticalCorridorSlidingTileButton" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=119195616 groups=["Events"]]
+[node name="CatacombsAboveRitualBedUpperLeft" type="Polygon2D" parent="." unique_id=231297585 groups=["Regions"]]
+position = Vector2(-207, 160)
+color = Color(1, 0.27064797, 0.8169663, 0.41960785)
+polygon = PackedVector2Array(2644, 524, 2657, 524, 2657, 512, 2692, 512, 2764, 512, 2771, 518, 2771, 525, 2704, 525, 2692, 536, 2657, 536, 2657, 543, 2657, 548, 2645, 548, 2649, 543, 2638, 543, 2638, 536, 2644, 531)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToCatacombsAboveRitualBedLower" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1186532282]
+z_index = 1
+position = Vector2(2648.0002, 548.00006)
+rotation = -4.69521
+scale = Vector2(0.41573524, 0.4098484)
+skew = -7.43866e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsAboveRitualBedLower"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ToCatacombsVerticalCorridorSlidingTileButtonRoom" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1945807783]
+z_index = 1
+position = Vector2(2647, 522.00006)
+rotation = -2.3833306
+scale = Vector2(0.41573524, 0.4098484)
+skew = -7.43866e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsVerticalCorridorSlidingTileButtonRoom"
+rule = "SlidingTiles & CatacombsAboveRitualBedUpperLeftButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsAboveRitualBedUpperLeftButton" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=839293605 groups=["Events"]]
+position = Vector2(2640, 537.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "CatacombsAboveRitualBedUpperLeftButton"
+rule = "True
+"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CatacombsVerticalCorridorSlidingTileButtonRoom" type="Polygon2D" parent="." unique_id=1881689786 groups=["Regions"]]
+position = Vector2(-207, 160)
+color = Color(6.7383053e-06, 0.6787271, 0.9237851, 0.41960785)
+polygon = PackedVector2Array(2644, 524, 2644, 518, 2578, 518, 2578, 512, 2657, 512, 2657, 524)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CatacombsVerticalCorridorSlidingTileButton" type="Sprite2D" parent="CatacombsVerticalCorridorSlidingTileButtonRoom" unique_id=1957326714 groups=["Events"]]
 position = Vector2(2587, 517.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
 event_name = "CatacombsVerticalCorridorSlidingTileButton"
-rule = "False
+rule = "True
 "
-todo = true
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsVerticalCorridorSlidingTileButtonRoom" unique_id=950094356]
+z_index = 1
+position = Vector2(2652.0002, 517.0001)
+rotation = -5.6058593
+scale = Vector2(0.41573524, 0.4098484)
+skew = -7.43866e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsAboveRitualBedUpperLeft"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
