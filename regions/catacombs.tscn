@@ -16,7 +16,6 @@
 [node name="Catacombs" type="Node2D" unique_id=994604743]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=74109518]
-visible = false
 texture_filter = 1
 offset_left = -199.00002
 offset_top = -270.0
@@ -386,7 +385,7 @@ scale = Vector2(0.39120045, 0.38498265)
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsEastOfPotTop"
-rule = "Moles"
+rule = "Moles | (Grabbers & AbilityFrameLocking)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCatacombsEastOfPotLedge" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1380074093]
@@ -480,7 +479,7 @@ scale = Vector2(0.39120045, 0.37450987)
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsEastOfPotLedge"
-rule = "Moles & Grabbers"
+rule = "Grabbers & (Moles | AbilityFrameLocking)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CatacombsAltExitButton" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=2134326518 groups=["Events"]]
