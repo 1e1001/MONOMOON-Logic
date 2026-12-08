@@ -71,6 +71,20 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
+[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsEntrance" unique_id=1032548201]
+z_index = 1
+position = Vector2(2664, 593.00006)
+rotation = -0.0051784515
+scale = Vector2(0.515247, 0.5049935)
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "Catacombs20;10"
+bidirectional = true
+skip_verify = true
+rule = "Catacombs20;10Gear"
+todo = true
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="ToCatacombsDenShortcut" type="Sprite2D" parent="CatacombsEntrance" unique_id=2027990697]
 position = Vector2(2752.0002, 580.99994)
 rotation = -0.010320107
@@ -103,6 +117,16 @@ script = ExtResource("6_x15s0")
 connects_to = "CatacombsWestOfReaperNook"
 rule = "SlidingTiles & ButtonNearReaper"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="GearWestOfReaper" type="Sprite2D" parent="CatacombsEntrance" unique_id=1620414885 groups=["Events"]]
+z_index = 1
+position = Vector2(2794.0002, 653.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "GearWestOfReaper"
+rule = "RailPlatforms & SlidingTiles & ButtonNearReaper"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="CatacombsDenShortcut" type="Polygon2D" parent="." unique_id=1649806478 groups=["Regions"]]
 position = Vector2(-175, -6)
@@ -158,15 +182,6 @@ color = Color(0.9199644, 0.67038006, 1, 0.41960785)
 polygon = PackedVector2Array(2684, 541, 2667, 541, 2667, 528, 2679, 528, 2679, 534, 2684, 534, 2690, 528, 2714, 528, 2719, 534, 2732, 534, 2732, 546, 2721, 546, 2721, 553, 2726, 558, 2684, 558)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
-
-[node name="GearWestOfReaper" type="Sprite2D" parent="CatacombsWestOfReaperNook" unique_id=679769909 groups=["Events"]]
-position = Vector2(2673, 534)
-scale = Vector2(0.625, 0.625)
-texture = ExtResource("8_51hix")
-script = ExtResource("9_u61jm")
-event_name = "GearWestOfReaper"
-rule = "RailPlatforms & SlidingTiles & ButtonNearReaper"
-metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsWestOfReaperNook" unique_id=753219035]
 z_index = 1
@@ -387,6 +402,33 @@ connects_to = "Catacombs19;8"
 bidirectional = true
 rule = "CatacombsVerticalCorridorSlidingTileButton & SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Catacombs20;10" type="Polygon2D" parent="." unique_id=1710665016 groups=["Regions"]]
+position = Vector2(-248, -43)
+color = Color(0.554563, 0.19645736, 0.332184, 0.41960785)
+polygon = PackedVector2Array(2644, 590, 2644, 595, 2655, 595, 2655, 601, 2614, 601, 2607, 607, 2607, 628, 2583, 628, 2583, 607, 2578, 601, 2559, 601, 2554, 607, 2547, 607, 2542, 613, 2536, 613, 2536, 601, 2552, 601, 2542, 590, 2516, 590, 2516, 584, 2474, 584, 2474, 577, 2548, 577, 2565, 595, 2584, 595, 2588, 589, 2601, 589, 2607, 595, 2613, 595, 2613, 590)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CatacombsCheckpoint20;10" type="Sprite2D" parent="Catacombs20;10" unique_id=372379989]
+position = Vector2(2596.0002, 600.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("3_8t4ic")
+script = ExtResource("4_t4v4b")
+location_name = "Catacombs Checkpoint (20,10)"
+location_id = 10008
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="Catacombs20;10Gear" type="Sprite2D" parent="Catacombs20;10" unique_id=2100369591 groups=["Events"]]
+z_index = 1
+position = Vector2(2596, 619)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "Catacombs20;10Gear"
+rule = "Catacombs20;10Gear"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="CatacombsAboveRitualBedLower" type="Polygon2D" parent="." unique_id=1312855315 groups=["Regions"]]
 position = Vector2(-207, 160)
