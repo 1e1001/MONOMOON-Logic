@@ -25,12 +25,6 @@ font_size = 12
 outline_size = 1
 outline_color = Color(0, 0, 0, 1)
 
-[sub_resource type="LabelSettings" id="LabelSettings_75p5a"]
-line_spacing = 0.1
-font_size = 5
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
 [sub_resource type="LabelSettings" id="LabelSettings_csh0h"]
 font_size = 12
 outline_size = 1
@@ -38,6 +32,12 @@ outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_ec2un"]
 font_size = 12
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_75p5a"]
+line_spacing = 0.1
+font_size = 5
 outline_size = 1
 outline_color = Color(0, 0, 0, 1)
 
@@ -360,14 +360,26 @@ polygon = PackedVector2Array(2328, 450, 2328, 457, 2298, 457, 2298, 451, 2292, 4
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="Label" type="Label" parent="DenNearLabElevator" unique_id=277243793]
-offset_left = 2249.0
-offset_top = 422.0
-offset_right = 2311.0
-offset_bottom = 438.0
-text = "TODO: Bi-directional True
-into Lab Elevator area"
-label_settings = SubResource("LabelSettings_75p5a")
+[node name="ToLabElevator" type="Sprite2D" parent="DenNearLabElevator" unique_id=980334740]
+self_modulate = Color(0.111600004, 0.93, 0.76631993, 1)
+z_index = 1
+position = Vector2(2274, 434.99997)
+rotation = -3.1422558
+texture = ExtResource("5_p4xew")
+script = ExtResource("6_75p5a")
+connects_to = "LabElevator"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="DenNearLabElevator/ToLabElevator" unique_id=1664634237]
+offset_left = 5.994031
+offset_top = 9.003946
+offset_right = 17.99403
+offset_bottom = 26.003946
+rotation = -3.1286485
+text = "Bi"
+label_settings = SubResource("LabelSettings_w4fq1")
 
 [node name="DenCentralHighPath" type="Polygon2D" parent="." unique_id=1851098025 groups=["Regions"]]
 color = Color(1, 0.51666665, 0, 0.6313726)

@@ -9,14 +9,12 @@
 [ext_resource type="PackedScene" uid="uid://cy7rfjlfta2ws" path="res://regions/cliffs.tscn" id="7_wgwrf"]
 [ext_resource type="PackedScene" uid="uid://rg7voqdfvjb2" path="res://regions/den.tscn" id="8_q0n7l"]
 [ext_resource type="PackedScene" uid="uid://7e41xybjyqm1" path="res://regions/forest.tscn" id="9_tj8uw"]
+[ext_resource type="PackedScene" uid="uid://b0t8iapt3gynv" path="res://regions/lab.tscn" id="10_wgwrf"]
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
 
-[node name="InGame" parent="." index="0" unique_id=1101992068]
-visible = false
-
-[node name="Grid" parent="." index="2" unique_id=1398263289]
+[node name="Map" parent="." index="1" unique_id=930682606]
 visible = false
 
 [node name="Subregions" type="Node2D" parent="." index="3" unique_id=901554257]
@@ -45,3 +43,5 @@ metadata/_edit_lock_ = true
 [node name="Forest" parent="Subregions" index="6" unique_id=310576387 instance=ExtResource("9_tj8uw")]
 position = Vector2(2947, 154)
 metadata/_edit_lock_ = true
+
+[node name="Workshop" parent="Subregions" index="7" unique_id=811670983 instance=ExtResource("10_wgwrf")]

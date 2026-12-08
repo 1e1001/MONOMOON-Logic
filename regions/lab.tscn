@@ -1,0 +1,536 @@
+[gd_scene format=3 uid="uid://b0t8iapt3gynv"]
+
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_6xi8w"]
+[ext_resource type="Script" uid="uid://byfgifvau4wpi" path="res://subregion.gd" id="2_in4mu"]
+[ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="3_tj0tg"]
+[ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="4_64tbe"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="5_a7de5"]
+[ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="6_b8g70"]
+[ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="7_bfjdx"]
+[ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="8_5s1nb"]
+[ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_5s1nb"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="10_jr46d"]
+[ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="11_q8gqm"]
+[ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_5bk5u"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jampu"]
+font_size = 12
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4ulee"]
+line_spacing = 0.0
+font_size = 3
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_uu8x1"]
+font_size = 5
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Lab" type="Node2D" unique_id=811670983]
+metadata/_edit_lock_ = true
+
+[node name="MAP" type="TextureRect" parent="." unique_id=467508183]
+visible = false
+texture_filter = 1
+offset_left = -199.00002
+offset_top = -270.0
+offset_right = 5801.0
+offset_bottom = 2158.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_6xi8w")
+expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="LabElevator" type="Polygon2D" parent="." unique_id=313309689 groups=["Regions"]]
+position = Vector2(2090, 415)
+color = Color(0.08099998, 0.9, 0.2721, 0.32941177)
+offset = Vector2(-2090, -415)
+polygon = PackedVector2Array(2270, 431, 2270, 445, 2228, 445, 2228, 452, 2208, 452, 2208, 445, 2185, 445, 2179, 439, 2173, 439, 2155, 421, 2031, 421, 2031, 401, 2071, 401, 2077, 407, 2174, 408, 2179, 413, 2203, 413, 2208, 408, 2208, 392, 2228, 392, 2228, 425, 2233, 431, 2240, 431, 2246, 437, 2262, 437, 2262, 431)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="LabElevatorSwitch" type="Sprite2D" parent="LabElevator" unique_id=1986940988 groups=["Events"]]
+position = Vector2(101, 13)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabElevatorSwitch"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="Workshop Checkpoint (19,12)" type="Sprite2D" parent="LabElevator" unique_id=1532928998]
+position = Vector2(146.00024, 24.00003)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("5_a7de5")
+script = ExtResource("6_b8g70")
+location_name = "Workshop Checkpoint (19,12)"
+location_id = 10018
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToLabMoonshardMap" type="Sprite2D" parent="LabElevator" unique_id=958248150]
+z_index = 1
+position = Vector2(-58.000008, -13.000002)
+rotation = -3.1424122
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabMoonshardMap"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="LabMoonshardMap" type="Polygon2D" parent="." unique_id=844744642 groups=["Regions"]]
+position = Vector2(1969, 418)
+color = Color(1, 1, 1, 0.30980393)
+offset = Vector2(-1969, -418)
+polygon = PackedVector2Array(1783, 415, 1788, 420, 1788, 458, 1814, 458, 1821, 451, 1932, 451, 1932, 457, 1964, 457, 1970, 451, 1993, 451, 2000, 457, 2030, 457, 2030, 451, 2059, 451, 2065, 445, 2088, 445, 2088, 431, 2036, 431, 2031, 426, 2031, 401, 1933, 401, 1933, 407, 1836, 407, 1836, 414, 1831, 419, 1813, 419, 1807, 425, 1796, 425, 1796, 413, 1790, 413, 1790, 409, 1826, 409, 1826, 401, 1783, 401)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="LabElevator" type="Sprite2D" parent="LabMoonshardMap" unique_id=1674523376]
+modulate = Color(0.16422011, 0.92, 0.064399995, 1)
+z_index = 1
+position = Vector2(64.00001, 0)
+rotation = -0.008311033
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabElevator"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="LabGladeDoorSwitch" type="Sprite2D" parent="LabMoonshardMap" unique_id=942052639 groups=["Events"]]
+position = Vector2(-148, 17)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabGladeDoorSwitch"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="Workshop Checkpoint (16,12)" type="Sprite2D" parent="LabMoonshardMap" unique_id=363587535]
+position = Vector2(-57.999985, 25)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("5_a7de5")
+script = ExtResource("6_b8g70")
+location_name = "Workshop Checkpoint (16,12)"
+location_id = 10035
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="Lab Quill (16,12)" type="Sprite2D" parent="LabMoonshardMap" unique_id=907359354]
+position = Vector2(-147.99997, -12.999996)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("9_5s1nb")
+script = ExtResource("6_b8g70")
+location_name = "Lab Quill (16,12)"
+location_id = 2023
+rule = "LabGladeDoorSwitch"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToGladeCastleEntrance" type="Sprite2D" parent="LabMoonshardMap" unique_id=2113785335]
+self_modulate = Color(0.92156863, 0.4509804, 0.7411765, 1)
+z_index = 1
+position = Vector2(-184, 24)
+rotation = -3.1332686
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "GladeCastleEntrance"
+bidirectional = true
+rule = "LabGladeDoorSwitch"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="LabMoonshardMap/ToGladeCastleEntrance" unique_id=1864950476]
+offset_left = 6.0746813
+offset_top = 8.949747
+offset_right = 18.07468
+offset_bottom = 25.949747
+rotation = -3.170288
+text = "Bi"
+label_settings = SubResource("LabelSettings_jampu")
+metadata/_edit_lock_ = true
+
+[node name="ToLabMoonResearch" type="Sprite2D" parent="LabMoonshardMap" unique_id=259461577]
+self_modulate = Color(0.63, 0.9753333, 1, 1)
+z_index = 1
+position = Vector2(122.00001, 20)
+rotation = -0.008311033
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabMoonResearch"
+bidirectional = true
+rule = "LabBoxCrabButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="LabMoonshardMap/ToLabMoonResearch" unique_id=1481920331]
+offset_left = -4.925102
+offset_top = -9.041248
+offset_right = 7.074898
+offset_bottom = 7.9587517
+rotation = -6.286888
+text = "Bi"
+label_settings = SubResource("LabelSettings_jampu")
+metadata/_edit_lock_ = true
+
+[node name="LabMoonResearch" type="Polygon2D" parent="." unique_id=2016530137 groups=["Regions"]]
+position = Vector2(1921, 505)
+color = Color(0.03137255, 0.8039216, 0.7764706, 0.34117648)
+offset = Vector2(-1921, -505)
+polygon = PackedVector2Array(2093, 450, 2089, 455, 2083, 455, 2059, 479, 2029, 479, 2023, 473, 1813, 473, 1806, 480, 1806, 503, 1796, 503, 1796, 498, 1789, 491, 1753, 491, 1746, 498, 1746, 503, 1736, 503, 1736, 486, 1729, 479, 1693, 479, 1686, 486, 1686, 503, 1652, 503, 1640, 492, 1640, 474, 1633, 467, 1596, 467, 1589, 473, 1590, 492, 1579, 503, 1572, 503, 1572, 518, 1597, 518, 1603, 512, 1627, 512, 1633, 518, 1669, 518, 1675, 523, 1974, 523, 1993, 541, 2006, 541, 2006, 533, 1999, 533, 1983, 517, 1993, 517, 2012, 499, 2029, 499, 2035, 493, 2072, 493, 2072, 486, 2108, 450, 2108, 445, 2144, 445, 2144, 438, 2137, 431, 2093, 431)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="LabBoxCrabButton" type="Sprite2D" parent="LabMoonResearch" unique_id=1370027743 groups=["Events"]]
+position = Vector2(211, -66)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabBoxCrabButton"
+rule = "BoxCrabs"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="Workshop Checkpoint (15,11)" type="Sprite2D" parent="LabMoonResearch" unique_id=758899578]
+position = Vector2(-196.99997, 11.000001)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("5_a7de5")
+script = ExtResource("6_b8g70")
+location_name = "Workshop Checkpoint (15,11)"
+location_id = 10038
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToLabPaintingRoom" type="Sprite2D" parent="LabMoonResearch" unique_id=1892132437]
+self_modulate = Color(0.26999998, 0.6715001, 1, 1)
+z_index = 1
+position = Vector2(145, -13)
+rotation = 1.5806652
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabPaintingRoom"
+bidirectional = true
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="LabMoonResearch/ToLabPaintingRoom" unique_id=1443875045]
+offset_left = -7.940403
+offset_top = 6.078601
+offset_right = 4.059597
+offset_bottom = 23.078602
+rotation = -7.881186
+text = "Bi"
+label_settings = SubResource("LabelSettings_jampu")
+metadata/_edit_lock_ = true
+
+[node name="LabPaintingComplete1" type="Sprite2D" parent="LabMoonResearch" unique_id=2053510851 groups=["Events"]]
+position = Vector2(158, -24)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabPaintingComplete1"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="LabPaintingRoom" type="Polygon2D" parent="." unique_id=1481319936 groups=["Regions"]]
+position = Vector2(2104, 504)
+color = Color(0, 0.0666666, 1, 0.30588236)
+offset = Vector2(-2104, -504)
+polygon = PackedVector2Array(2058, 493, 2058, 518, 2156, 518, 2156, 491, 2072, 491, 2072, 493)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="LabPaintingComplete2" type="Sprite2D" parent="LabPaintingRoom" unique_id=1468600786 groups=["Events"]]
+position = Vector2(-25, -11)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabPaintingComplete2"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToCastlePaintings" parent="LabPaintingRoom" unique_id=1020294716 instance=ExtResource("10_jr46d")]
+position = Vector2(19, 3)
+texture = ExtResource("11_q8gqm")
+connects_to = "CastlePaintings"
+rule = "LabPaintingComplete1 | LabPaintingComplete2"
+
+[node name="ToLabLiftRoom" type="Sprite2D" parent="LabPaintingRoom" unique_id=2041074271]
+self_modulate = Color(0.635, 0.26999998, 1, 1)
+z_index = 1
+position = Vector2(-7, 16)
+rotation = 1.5806652
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabLiftRoom"
+bidirectional = true
+rule = "RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="LabPaintingRoom/ToLabLiftRoom" unique_id=61429538]
+offset_left = -7.940403
+offset_top = 6.078601
+offset_right = 4.059597
+offset_bottom = 23.078602
+rotation = -7.881186
+text = "Bi"
+label_settings = SubResource("LabelSettings_jampu")
+metadata/_edit_lock_ = true
+
+[node name="LabLiftRoom" type="Polygon2D" parent="." unique_id=415190466 groups=["Regions"]]
+position = Vector2(2094, 560)
+color = Color(1, 0, 0, 0.3372549)
+offset = Vector2(-2094, -560)
+polygon = PackedVector2Array(2089, 520, 2107, 520, 2107, 563, 2123, 563, 2123, 578, 2089, 578, 2089, 571, 2078, 571, 2078, 578, 2061, 578, 2061, 563, 2064, 563, 2064, 559, 2071, 552, 2089, 552)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="LabLiftButton1" type="Sprite2D" parent="LabLiftRoom" unique_id=810672046 groups=["Events"]]
+position = Vector2(-20, 11)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabLiftButton1"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToLabCollection" type="Sprite2D" parent="LabLiftRoom" unique_id=122340503]
+self_modulate = Color(0.49, 0.293265, 0.13229999, 1)
+z_index = 1
+position = Vector2(-34, 9)
+rotation = 3.1434774
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabCollection"
+bidirectional = true
+rule = "LabLiftButton1 & LabLiftButton2"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="LabLiftRoom/ToLabCollection" unique_id=1072111148]
+offset_left = 6.0170603
+offset_top = 8.988697
+offset_right = 18.01706
+offset_bottom = 25.988697
+rotation = -3.142454
+text = "Bi"
+label_settings = SubResource("LabelSettings_jampu")
+metadata/_edit_lock_ = true
+
+[node name="LabCollection" type="Polygon2D" parent="." unique_id=1354133808 groups=["Regions"]]
+position = Vector2(1895, 559)
+color = Color(0.19064496, 0.91, 0.0637, 0.3254902)
+offset = Vector2(-1894, -561)
+polygon = PackedVector2Array(1721, 535, 1969, 535, 1986, 553, 1999, 553, 2005, 559, 2022, 559, 2028, 565, 2060, 565, 2060, 578, 2048, 578, 2042, 584, 1721, 584)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="Workshop Checkpoint (15,11)" type="Sprite2D" parent="LabCollection" unique_id=969016006]
+position = Vector2(120, 17)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("5_a7de5")
+script = ExtResource("6_b8g70")
+location_name = "Workshop Checkpoint (17,10)"
+location_id = 10075
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="Lab Yellow Orb (16,12)" type="Sprite2D" parent="LabCollection" unique_id=222492740]
+position = Vector2(-15.999985, -9.999998)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("12_5bk5u")
+hframes = 4
+frame = 1
+script = ExtResource("6_b8g70")
+location_name = "Lab Yellow Orb (16,10)"
+location_id = 3302
+rule = "ActiveRepelStone"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ActiveRepelStone" type="Sprite2D" parent="LabCollection" unique_id=480996773 groups=["Events"]]
+position = Vector2(-71, 5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "ActiveRepelStone"
+rule = "AbilitySoulBond & RepelStones"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="LabCatacombsPath" type="Polygon2D" parent="." unique_id=2021318328 groups=["Regions"]]
+position = Vector2(2146, 554)
+color = Color(1, 0.8833333, 0, 0.30588236)
+offset = Vector2(-2146, -554)
+polygon = PackedVector2Array(2172, 534, 2125, 534, 2119, 540, 2119, 553, 2137, 553, 2147, 563, 2123, 563, 2123, 578, 2129, 578, 2102, 605, 2083, 605, 2078, 600, 2047, 600, 2029, 617, 2012, 617, 2012, 613, 2024, 613, 2024, 606, 2017, 599, 2005, 599, 1998, 606, 1998, 630, 2059, 630, 2083, 630, 2083, 623, 2078, 618, 2078, 613, 2101, 613, 2144, 571, 2156, 571, 2156, 552, 2149, 545, 2127, 545, 2131, 541, 2172, 541)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="LabLiftButton2" type="Sprite2D" parent="LabCatacombsPath" unique_id=1336699141 groups=["Events"]]
+position = Vector2(-23, -6)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabLiftButton2"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="LabPulleyButton" type="Sprite2D" parent="LabCatacombsPath" unique_id=412264236 groups=["Events"]]
+position = Vector2(-57, 52)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabPulleyButton"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="LabPageChestButtonRight" type="Sprite2D" parent="LabCatacombsPath" unique_id=1142969936 groups=["Events"]]
+position = Vector2(-129, 52)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabPageChestButtonRight"
+rule = "AbilityProgressiveRoll*2"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToLabLiftRoom" type="Sprite2D" parent="LabCatacombsPath" unique_id=1673042985]
+self_modulate = Color(1, 0.58633333, 0.26999998, 1)
+z_index = 1
+position = Vector2(-25, 17)
+rotation = 3.110567
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabLiftRoom"
+bidirectional = true
+rule = "LabLiftButton1 & LabLiftButton2"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="LabCatacombsPath/ToLabLiftRoom" unique_id=1054124088]
+offset_left = 5.717913
+offset_top = 9.181769
+offset_right = 17.717913
+offset_bottom = 26.18177
+rotation = -9.4623165
+text = "Bi"
+label_settings = SubResource("LabelSettings_jampu")
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="LabCatacombsPath" unique_id=2052880492]
+offset_top = -27.0
+offset_right = 45.0
+offset_bottom = -4.0
+text = "TODO:  Lab->Catacombs is free
+             Catacombs->Lab needs
+             Sliding Blocks and the
+             button below here"
+label_settings = SubResource("LabelSettings_4ulee")
+
+[node name="ToLabMoonCratePath" type="Sprite2D" parent="LabCatacombsPath" unique_id=265449380]
+z_index = 1
+position = Vector2(-70.000015, 76.00001)
+rotation = -4.7242026
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabMoonCratePath"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="LabMoonCratePath" type="Polygon2D" parent="." unique_id=7648011 groups=["Regions"]]
+position = Vector2(1893, 625)
+color = Color(1, 1, 1, 0.38039216)
+offset = Vector2(-1893, -625)
+polygon = PackedVector2Array(2083, 623, 2144, 623, 2144, 655, 1885, 655, 1879, 649, 1843, 649, 1837, 655, 1807, 655, 1789, 637, 1718, 637, 1718, 643, 1710, 643, 1710, 637, 1705, 637, 1687, 619, 1673, 619, 1673, 605, 1687, 605, 1699, 617, 1715, 617, 1715, 615, 1730, 615, 1730, 617, 1747, 617, 1753, 611, 1795, 611, 1807, 599, 1915, 599, 1933, 617, 1950, 617, 1950, 613, 1938, 613, 1938, 606, 1945, 599, 1957, 599, 1964, 606, 1964, 630, 1969, 635, 1993, 635, 1998, 630, 2083, 630)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="LabPageChestButtonLeft" type="Sprite2D" parent="LabMoonCratePath" unique_id=1953843056 groups=["Events"]]
+position = Vector2(51, -19)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabPageChestButtonLeft"
+rule = "GetMoonCrate & AbilitySoulBond"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ButtonPageChestCompleted" type="Sprite2D" parent="LabMoonCratePath" unique_id=302648464 groups=["Events"]]
+position = Vector2(88, 20)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "ButtonPageChestCompleted"
+rule = "LabPageChestButtonLeft & LabPageChestButtonRight & PageChestTwoButtonDoor"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="Workshop Checkpoint (16,9)" type="Sprite2D" parent="LabMoonCratePath" unique_id=571672374]
+position = Vector2(-30.999985, 16)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("5_a7de5")
+script = ExtResource("6_b8g70")
+location_name = "Workshop Checkpoint (16,9)"
+location_id = 10041
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToLabCatacombsPath" type="Sprite2D" parent="LabMoonCratePath" unique_id=1193930290]
+modulate = Color(0.92, 0.92, 0.064399995, 1)
+z_index = 1
+position = Vector2(168, 6)
+rotation = -1.5888816
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabCatacombsPath"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="LabMoonCrateStorage" type="Polygon2D" parent="." unique_id=974283271 groups=["Regions"]]
+position = Vector2(1657, 592)
+color = Color(0.9, 0.09000002, 0.09000002, 0.31764707)
+offset = Vector2(-1657, -592)
+polygon = PackedVector2Array(1673, 605, 1673, 619, 1670, 619, 1670, 631, 1662, 631, 1644, 649, 1639, 649, 1633, 655, 1590, 655, 1590, 648, 1597, 641, 1644, 641, 1644, 629, 1651, 623, 1661, 623, 1651, 612, 1645, 612, 1645, 577, 1620, 577, 1620, 534, 1670, 534, 1670, 557, 1706, 557, 1706, 582, 1730, 606, 1730, 615, 1715, 615, 1715, 612, 1693, 589, 1668, 589, 1653, 605)
+script = ExtResource("2_in4mu")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="MoonCrateDoorButton" type="Sprite2D" parent="LabMoonCrateStorage" unique_id=403813420 groups=["Events"]]
+position = Vector2(-15, 51)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "MoonCrateDoorButton"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="GetMoonCrate" type="Sprite2D" parent="LabMoonCrateStorage" unique_id=845039923 groups=["Events"]]
+position = Vector2(-22, -21)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "GetMoonCrate"
+rule = "MoonCrate"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="Label" type="Label" parent="LabMoonCrateStorage" unique_id=730732673]
+offset_left = -71.0
+offset_top = 36.0
+offset_right = -20.0
+offset_bottom = 59.0
+text = "TODO:  Bi-directional
+pulley requirement"
+label_settings = SubResource("LabelSettings_uu8x1")
+
+[node name="ToLabMoonCratePath" type="Sprite2D" parent="LabMoonCrateStorage" unique_id=361684713]
+self_modulate = Color(0.92156863, 0.4509804, 0.7411765, 1)
+z_index = 1
+position = Vector2(17, 20)
+rotation = -0.0013775826
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "LabMoonCratePath"
+bidirectional = true
+rule = "MoonCrateDoorButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="LabMoonCrateStorage/ToLabMoonCratePath" unique_id=1516300047]
+offset_left = -5.987629
+offset_top = -9.008234
+offset_right = 6.012371
+offset_bottom = 7.991766
+rotation = -6.283687
+text = "Bi"
+label_settings = SubResource("LabelSettings_jampu")
+metadata/_edit_lock_ = true
