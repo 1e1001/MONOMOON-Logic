@@ -86,6 +86,7 @@ todo = true
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCatacombsDenShortcut" type="Sprite2D" parent="CatacombsEntrance" unique_id=2027990697]
+z_index = 1
 position = Vector2(2752.0002, 580.99994)
 rotation = -0.010320107
 scale = Vector2(0.41573524, 0.40984836)
@@ -498,7 +499,7 @@ metadata/_custom_type_script = "uid://cq2udgef86y2m"
 [node name="Catacombs19;8" type="Polygon2D" parent="." unique_id=872382536 groups=["Regions"]]
 position = Vector2(-425, 153)
 color = Color(0.07058824, 0.07058824, 0.54901963, 0.41960785)
-polygon = PackedVector2Array(2609, 549, 2567, 549, 2561, 544, 2550, 544, 2550, 532, 2563, 532, 2568, 537, 2616, 537, 2621, 531, 2627, 531, 2622, 526, 2616, 525, 2616, 520, 2610, 520, 2610, 513, 2622, 501, 2629, 500, 2633, 495, 2646, 495, 2646, 502, 2640, 502, 2623, 519, 2635, 519, 2641, 525, 2641, 532, 2635, 532, 2635, 538, 2628, 538, 2617, 549, 2634, 549, 2640, 555, 2718, 555, 2718, 549, 2724, 543, 2767, 543, 2767, 556, 2754, 556, 2748, 562, 2623, 562)
+polygon = PackedVector2Array(2609, 549, 2567, 549, 2561, 544, 2550, 544, 2550, 532, 2563, 532, 2568, 537, 2616, 537, 2621, 531, 2627, 531, 2622, 526, 2616, 525, 2616, 520, 2610, 520, 2610, 513, 2622, 501, 2629, 500, 2633, 495, 2622, 495, 2622, 487, 2616, 483, 2609, 483, 2609, 471, 2616, 471, 2622, 465, 2634, 465, 2634, 484, 2646, 484, 2646, 495, 2646, 502, 2640, 502, 2623, 519, 2635, 519, 2641, 525, 2641, 532, 2635, 532, 2635, 538, 2628, 538, 2617, 549, 2634, 549, 2640, 555, 2718, 555, 2718, 549, 2724, 543, 2767, 543, 2767, 556, 2754, 556, 2748, 562, 2623, 562)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -560,6 +561,26 @@ location_name = "Catacombs Yellow Orb (18,8)"
 location_id = 3303
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CatacombsSlidingPuzzleBottom" type="Polygon2D" parent="." unique_id=675416699 groups=["Regions"]]
+position = Vector2(-300, 57)
+color = Color(0.11699227, 0.45561653, 0.30669653, 0.41960785)
+polygon = PackedVector2Array(2534, 543, 2534, 549, 2564, 549, 2564, 568, 2539, 568, 2535, 573, 2520, 573, 2520, 561, 2497, 561, 2497, 549, 2504, 543, 2527, 543, 2527, 527, 2515, 527, 2510, 520, 2545, 520, 2545, 508, 2521, 508, 2521, 496, 2533, 496, 2533, 491, 2545, 502, 2574, 502, 2574, 515, 2557, 515, 2551, 520, 2551, 527)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsSlidingPuzzleBottom" unique_id=1466255834]
+z_index = 1
+position = Vector2(2503, 562.00006)
+rotation = 11.005551
+scale = Vector2(0.41573524, 0.40984836)
+skew = -7.390976e-05
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "Catacombs19;8"
+bidirectional = true
+rule = "RailPlatforms & Grabbers & SlidingTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CatacombsAboveRitualBedUpperLeft" type="Polygon2D" parent="." unique_id=231297585 groups=["Regions"]]
 position = Vector2(-207, 160)
