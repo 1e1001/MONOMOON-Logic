@@ -111,7 +111,9 @@ rule = "LabPaintingCompleteA | LabPaintingCompleteB"
 [node name="PaintingCatacombs" parent="CastlePaintings" unique_id=1627305273 instance=ExtResource("8_hdk6o")]
 position = Vector2(214, -39)
 texture = ExtResource("9_t2p8e")
-skip_verify = true
+connects_to = "CatacombsCityEntranceAndRitualRoom"
+bidirectional = true
+rule = "UnlockCatacombsPainting"
 
 [node name="PaintingForest" parent="CastlePaintings" unique_id=548818520 instance=ExtResource("8_hdk6o")]
 position = Vector2(195, -39)

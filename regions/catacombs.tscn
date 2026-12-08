@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="8_51hix"]
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="9_u61jm"]
 [ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="11_8t4ic"]
+[ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="12_t4v4b"]
 
 [node name="Catacombs" type="Node2D" unique_id=994604743]
 
@@ -972,6 +973,204 @@ script = ExtResource("6_x15s0")
 connects_to = "CatacombsGrabberPrison"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsAboveCityEntrance" type="Polygon2D" parent="." unique_id=896698234 groups=["Regions"]]
+position = Vector2(71, 186)
+color = Color(0.64765865, 0.13728288, 0.99999994, 0.28235295)
+polygon = PackedVector2Array(2715, 546, 2737, 522, 2774, 522, 2774, 535, 2738, 535, 2721, 553, 2667, 553, 2667, 559, 2610, 559, 2610, 546)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CatacombsAboveCityEntranceShortcutButton" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=1386543355 groups=["Events"]]
+position = Vector2(2748, 527.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "CatacombsAboveCityEntranceShortcutButton"
+rule = "True
+"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToCatacombsSlopeRoom" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=2018107536]
+z_index = 1
+position = Vector2(2768.0002, 516)
+rotation = 10.987457
+scale = Vector2(0.4, 0.4)
+skew = -7.390976e-05
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsSlopeRoom"
+bidirectional = true
+rule = "SlidingTiles & CatacombsAboveCityEntranceShortcutButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ToCatacombsGreenOrbNook" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=1778880908]
+z_index = 1
+position = Vector2(2609.9998, 552)
+rotation = 9.427637
+scale = Vector2(0.4, 0.4)
+skew = -7.390976e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsGreenOrbNook"
+rule = "BoxCrabs & Pulleys & (AbilityRoll | AbilityProgressiveRoll*2)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsGreenOrbNook" type="Polygon2D" parent="." unique_id=349671092 groups=["Regions"]]
+position = Vector2(10, 192)
+color = Color(4.5242905e-06, 0.5273714, 0.73123467, 0.28235295)
+polygon = PackedVector2Array(2643, 553, 2643, 576, 2637, 576, 2637, 546, 2643, 546, 2649, 540, 2671, 540, 2671.0002, 544.91095, 2671, 553)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=2085468582]
+z_index = 1
+position = Vector2(2640.0002, 572.00006)
+rotation = 7.858713
+scale = Vector2(0.4, 0.4)
+skew = -7.390976e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsCityEntranceAndRitualRoom"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="YellowOrb18;8" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=1057823124]
+position = Vector2(2655, 548)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("7_gp06o")
+script = ExtResource("4_t4v4b")
+location_name = "Catacombs Green Orb (23,7)"
+location_id = 3107
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CatacombsWestOfRitualBed" type="Polygon2D" parent="." unique_id=1786010802 groups=["Regions"]]
+position = Vector2(-440, 204)
+color = Color(0.83692634, 4.736066e-05, 0.6300823, 0.28235295)
+polygon = PackedVector2Array(2716, 576, 2661, 576, 2661, 565, 2661, 552, 2649, 552, 2631, 552, 2637, 546, 2637, 541, 2631, 541, 2625, 541, 2620, 546, 2607, 546, 2607, 534, 2613, 528, 2619, 534, 2631, 534, 2631, 528, 2716, 528)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=296691458]
+z_index = 1
+position = Vector2(2645.0002, 553)
+rotation = 1.5689344
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsCityEntranceAndRitualRoom"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsCheckpoint23;7" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=862735558]
+position = Vector2(2680, 535)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("3_8t4ic")
+script = ExtResource("4_t4v4b")
+location_name = "Catacombs Checkpoint (19,7)"
+location_id = 10021
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToCatacombsAbyssEntrance" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=1921231964]
+z_index = 1
+position = Vector2(2613.0002, 547)
+rotation = 1.5689344
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsAbyssEntrance"
+bidirectional = true
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsAbyssEntrance" type="Polygon2D" parent="." unique_id=625526721 groups=["Regions"]]
+position = Vector2(-467, 259)
+color = Color(0, 0.47192228, 0.92665327, 0.28235295)
+polygon = PackedVector2Array(2634, 491, 2646, 491, 2646, 509, 2652, 515, 2652, 522, 2647, 522, 2647, 528, 2658, 539, 2664, 539, 2694, 569, 2713, 588, 2700, 588, 2694, 582, 2666, 553, 2640, 527, 2634, 527, 2634, 511)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="TodoLabel" type="Label" parent="CatacombsAbyssEntrance" unique_id=379360664]
+offset_left = 2666.0
+offset_top = 573.0
+offset_right = 2798.5938
+offset_bottom = 648.0
+scale = Vector2(0.33184147, 0.3010109)
+text = "TODO:
+connect to abyss"
+autowrap_mode = 2
+
+[node name="CatacombsCityEntranceAndRitualRoom" type="Polygon2D" parent="." unique_id=723195089 groups=["Regions"]]
+position = Vector2(-20, 214)
+color = Color(0.3628688, 0.39728037, 2.8878452e-07, 0.28235295)
+polygon = PackedVector2Array(2703, 537, 2703, 531, 2722, 531, 2722, 536, 2727, 542, 2812, 542, 2829, 524, 2901, 524, 2901, 555, 2853, 555, 2841, 567, 2734, 567, 2734, 573, 2697, 573, 2697, 567, 2616, 567, 2547, 567, 2541, 573, 2421, 573, 2416, 567, 2392, 567, 2343, 567, 2301, 567, 2296, 573, 2216, 573, 2216, 566, 2216, 556, 2211, 556, 2211, 542, 2222.5908, 542.00006, 2229, 542, 2241, 542, 2241, 555, 2241, 566, 2296, 566, 2296, 554, 2301, 554, 2338, 517, 2356, 517, 2356, 530, 2349, 530, 2321, 560, 2343, 560, 2373, 530, 2415, 530, 2427, 518, 2535, 518, 2547, 530, 2589, 530, 2619, 559, 2641, 559, 2613, 531, 2607, 531, 2607, 518, 2625, 518, 2661, 554, 2666, 554, 2675, 554, 2697, 554, 2697, 542)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+metadata/_edit_lock_ = true
+
+[node name="CatacombsCheckpoint23;7" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=696913646]
+position = Vector2(2756.0002, 559.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("3_8t4ic")
+script = ExtResource("4_t4v4b")
+location_name = "Catacombs Checkpoint (23,7)"
+location_id = 10044
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="TodoLabel" type="Label" parent="CatacombsCityEntranceAndRitualRoom" unique_id=19004099]
+offset_left = 2862.0
+offset_top = 538.0
+offset_right = 2994.5938
+offset_bottom = 613.0
+scale = Vector2(0.33184147, 0.3010109)
+text = "TODO:
+connect to city"
+autowrap_mode = 2
+
+[node name="UnlockCatacombsPainting" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=2144464083 groups=["Events"]]
+position = Vector2(2602.0002, 555.00006)
+scale = Vector2(1.0000038, 1.0499986)
+texture = ExtResource("12_t4v4b")
+script = ExtResource("9_u61jm")
+event_name = "UnlockCatacombsPainting"
+rule = "True
+"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="RitualBed" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=971030730 groups=["Events"]]
+position = Vector2(2479, 554.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "RitualBedChest"
+rule = "AbilitySleep & PageChestRitualBed"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToCatacombsWestOfRitualBed" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=1925984170]
+z_index = 1
+position = Vector2(2234.0002, 543.00006)
+rotation = 4.7025285
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsWestOfRitualBed"
+rule = "SlidingTiles & WestOfRitualBedButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="RitualBed2" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=2093384684 groups=["Events"]]
+position = Vector2(2216.0002, 551.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "WestOfRitualBedButton"
+rule = "(AbilityRoll | AbilityProgressiveRoll*2)"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="CatacombsSlopeRoom" type="Polygon2D" parent="." unique_id=1358495835 groups=["Regions"]]
 position = Vector2(65, 159)
