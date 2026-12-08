@@ -401,7 +401,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 [node name="CatacombsEastOfPotLedge" type="Polygon2D" parent="." unique_id=89179675 groups=["Regions"]]
 position = Vector2(-268, -66)
 color = Color(0.91417354, 0.5425207, 0.25889626, 0.41960785)
-polygon = PackedVector2Array(2579, 559, 2573, 559, 2573, 564, 2567, 564, 2567, 559, 2561, 559, 2555, 565, 2543, 565, 2543, 552, 2543, 540, 2595, 540, 2595, 565, 2585, 565)
+polygon = PackedVector2Array(2579, 559, 2573, 559, 2573, 564, 2567, 564, 2567, 559, 2561, 559, 2555, 565, 2537, 565, 2537, 540, 2595, 540, 2595, 565, 2585, 565)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -425,13 +425,32 @@ event_name = "CatacombsPotButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
+[node name="ToCatacombsPot" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=1034084121]
+z_index = 1
+position = Vector2(2537, 558)
+rotation = -3.1394567
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsPot"
+rule = "Grabbers & Box Crabs"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="CatacombsPot" type="Polygon2D" parent="." unique_id=2078341379 groups=["Regions"]]
 position = Vector2(-296, -66)
 color = Color(0.17257646, 0.7300885, 0.7621848, 0.41960785)
-polygon = PackedVector2Array(2571, 540, 2571, 565, 2547, 565, 2547, 540)
+polygon = PackedVector2Array(2565, 540, 2565, 565, 2547, 565, 2547, 540)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
-metadata/_edit_lock_ = true
+
+[node name="CatacombsPot" type="Sprite2D" parent="CatacombsPot" unique_id=1624881588 groups=["Events"]]
+position = Vector2(2553, 548.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "CatacombsPot"
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="CatacombsEastOfPotTop" type="Polygon2D" parent="." unique_id=1083261048 groups=["Regions"]]
 position = Vector2(-192, -64)
