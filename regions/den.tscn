@@ -7,33 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="5_p4xew"]
 [ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="6_75p5a"]
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="7_ec2un"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="7_okvs3"]
 [ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="7_w4fq1"]
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="8_ec2un"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_p4xew"]
-font_size = 12
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
-[sub_resource type="LabelSettings" id="LabelSettings_w4fq1"]
-font_size = 12
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
-[sub_resource type="LabelSettings" id="LabelSettings_okvs3"]
-font_size = 12
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
-[sub_resource type="LabelSettings" id="LabelSettings_csh0h"]
-font_size = 12
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
-[sub_resource type="LabelSettings" id="LabelSettings_ec2un"]
-font_size = 12
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_75p5a"]
 line_spacing = 0.1
@@ -152,20 +128,12 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 self_modulate = Color(0, 1, 0.6500001, 1)
 z_index = 1
 position = Vector2(2778, 381)
-texture = ExtResource("5_p4xew")
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "DenBenchRoom"
 bidirectional = true
 rule = "Moles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="DenMoleIntro/ToDenBenchRoom" unique_id=2041992274]
-offset_left = -6.0
-offset_top = -9.0
-offset_right = 6.0
-offset_bottom = 8.0
-text = "Bi"
-label_settings = SubResource("LabelSettings_p4xew")
 
 [node name="DenBenchRoom" type="Polygon2D" parent="." unique_id=1628481937 groups=["Regions"]]
 color = Color(0, 1, 0.116666794, 0.49019608)
@@ -178,21 +146,12 @@ self_modulate = Color(0.98333335, 1, 0, 1)
 z_index = 1
 position = Vector2(2778.145, 453.78125)
 rotation = -3.1356387
-texture = ExtResource("5_p4xew")
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "DenCentralHighPath"
 bidirectional = true
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="DenBenchRoom/ToDenCentralHighPath" unique_id=682848628]
-offset_left = 6.197173
-offset_top = 8.744495
-offset_right = 18.197174
-offset_bottom = 25.744495
-rotation = 3.1360998
-text = "Bi"
-label_settings = SubResource("LabelSettings_p4xew")
 
 [node name="ToDenWestOfBench" type="Sprite2D" parent="DenBenchRoom" unique_id=611354994]
 modulate = Color(0.9, 0.108, 0.108, 1)
@@ -259,20 +218,11 @@ self_modulate = Color(0.5999999, 0, 1, 1)
 z_index = 1
 position = Vector2(2329.0002, 453.99997)
 rotation = -3.1422558
-texture = ExtResource("5_p4xew")
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "DenNearLabElevator"
-rule = "True"
+rule = "Porcupines"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="DenWestOfBench/ToDenNearLabElevator" unique_id=1275216930]
-offset_left = 5.994031
-offset_top = 9.003977
-offset_right = 17.99403
-offset_bottom = 26.003977
-rotation = -3.1286485
-text = "Bi"
-label_settings = SubResource("LabelSettings_w4fq1")
 
 [node name="Den Checkpoint (21,12)" type="Sprite2D" parent="DenWestOfBench" unique_id=1091574330]
 position = Vector2(2434, 441)
@@ -338,21 +288,12 @@ self_modulate = Color(0.9000001, 0, 1, 1)
 z_index = 1
 position = Vector2(2833.9998, 412)
 rotation = -7.8339295
-texture = ExtResource("5_p4xew")
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "DenButtonNearForest"
 bidirectional = true
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="DenEastOfBench/ToDenButtonNearForest" unique_id=211182851]
-offset_left = 7.8780923
-offset_top = -6.1589546
-offset_right = 19.878092
-offset_bottom = 10.841045
-rotation = 1.5678172
-text = "Bi"
-label_settings = SubResource("LabelSettings_okvs3")
 
 [node name="DenNearLabElevator" type="Polygon2D" parent="." unique_id=1995871979 groups=["Regions"]]
 color = Color(0, 0.31666684, 1, 0.38039216)
@@ -365,21 +306,12 @@ self_modulate = Color(0.111600004, 0.93, 0.76631993, 1)
 z_index = 1
 position = Vector2(2274, 434.99997)
 rotation = -3.1422558
-texture = ExtResource("5_p4xew")
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "LabElevator"
 bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="DenNearLabElevator/ToLabElevator" unique_id=1664634237]
-offset_left = 5.994031
-offset_top = 9.003946
-offset_right = 17.99403
-offset_bottom = 26.003946
-rotation = -3.1286485
-text = "Bi"
-label_settings = SubResource("LabelSettings_w4fq1")
 
 [node name="DenCentralHighPath" type="Polygon2D" parent="." unique_id=1851098025 groups=["Regions"]]
 color = Color(1, 0.51666665, 0, 0.6313726)
@@ -436,43 +368,27 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="ToDenCentralHighPath" type="Sprite2D" parent="DenCentralLowPath" unique_id=216086897]
 self_modulate = Color(1, 0.98333335, 0, 1)
-position = Vector2(2515, 487.00003)
+position = Vector2(2509, 486)
 rotation = -7.8388014
-texture = ExtResource("5_p4xew")
+scale = Vector2(0.7108765, 0.71087646)
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "DenCentralHighPath"
 bidirectional = true
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Label" type="Label" parent="DenCentralLowPath/ToDenCentralHighPath" unique_id=29036488]
-offset_left = 9.922981
-offset_top = -5.1512213
-offset_right = 21.922981
-offset_bottom = 11.848779
-rotation = 1.5823625
-text = "Bi"
-label_settings = SubResource("LabelSettings_csh0h")
-
 [node name="ToDenMoleBouncePuzzle" type="Sprite2D" parent="DenCentralLowPath" unique_id=1992791062]
 self_modulate = Color(1.1551381e-06, 0.9480087, 0.76242876, 1)
 z_index = 1
 position = Vector2(2688.0002, 567)
 rotation = -6.2960863
-texture = ExtResource("5_p4xew")
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "DenMoleBouncePuzzle"
 bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="DenCentralLowPath/ToDenMoleBouncePuzzle" unique_id=777890172]
-offset_left = -7.8834724
-offset_top = -9.10246
-offset_right = 4.1165276
-offset_bottom = 7.89754
-text = "Bi"
-label_settings = SubResource("LabelSettings_ec2un")
 
 [node name="Label" type="Label" parent="DenCentralLowPath" unique_id=687898257]
 offset_left = 2442.0
@@ -547,21 +463,12 @@ self_modulate = Color(0, 0.7666669, 1, 1)
 z_index = 1
 position = Vector2(2704, 498.00003)
 rotation = -3.1356387
-texture = ExtResource("5_p4xew")
+texture = ExtResource("7_okvs3")
 script = ExtResource("6_75p5a")
 connects_to = "DenCentralRailsWest"
 bidirectional = true
 rule = "RailPlatforms & Porcupines"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="DenCentralRailsEast/ToDenCentralRailsWest" unique_id=1396074243]
-offset_left = 6.197173
-offset_top = 8.744495
-offset_right = 18.197174
-offset_bottom = 25.744495
-rotation = 3.1360998
-text = "Bi"
-label_settings = SubResource("LabelSettings_p4xew")
 
 [node name="ToDenCanvernsEntrance" type="Sprite2D" parent="DenCentralRailsEast" unique_id=1904639953]
 modulate = Color(0.6833334, 0, 1, 1)
