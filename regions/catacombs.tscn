@@ -125,7 +125,7 @@ scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
 event_name = "GearWestOfReaper"
-rule = "RailPlatforms & SlidingTiles & ButtonNearReaper"
+rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="CatacombsDenShortcut" type="Polygon2D" parent="." unique_id=1649806478 groups=["Regions"]]
@@ -437,6 +437,17 @@ connects_to = "CatacombsPot"
 rule = "Grabbers & BoxCrabs"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
+[node name="ToCatacombsEastOfPotTop" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=683042290]
+z_index = 1
+position = Vector2(2594.9998, 544)
+rotation = -6.278167
+scale = Vector2(0.39120045, 0.37450987)
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsEastOfPotTop"
+rule = "AbilitySelfInfusion"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="CatacombsPot" type="Polygon2D" parent="." unique_id=2078341379 groups=["Regions"]]
 position = Vector2(-296, -66)
 color = Color(0.17257646, 0.7300885, 0.7621848, 0.41960785)
@@ -479,7 +490,7 @@ scale = Vector2(0.39120045, 0.37450987)
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsEastOfPotLedge"
-rule = "Grabbers & (Moles | AbilityFrameLocking)"
+rule = "(Grabbers & (Moles | AbilityFrameLocking)) | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CatacombsAltExitButton" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=2134326518 groups=["Events"]]
