@@ -565,7 +565,7 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 [node name="CatacombsSlidingPuzzleBottom" type="Polygon2D" parent="." unique_id=675416699 groups=["Regions"]]
 position = Vector2(-300, 57)
 color = Color(0.11699227, 0.45561653, 0.30669653, 0.41960785)
-polygon = PackedVector2Array(2534, 543, 2534, 549, 2564, 549, 2564, 568, 2539, 568, 2535, 573, 2520, 573, 2520, 561, 2497, 561, 2497, 549, 2504, 543, 2527, 543, 2527, 527, 2515, 527, 2510, 520, 2545, 520, 2545, 508, 2521, 508, 2521, 496, 2533, 496, 2533, 491, 2545, 502, 2574, 502, 2574, 515, 2557, 515, 2551, 520, 2551, 527)
+polygon = PackedVector2Array(2534, 543, 2534, 549, 2564, 549, 2564, 568, 2539, 568, 2535, 573, 2520, 573, 2520, 561, 2497, 561, 2497, 549, 2504, 543, 2527, 543, 2527, 526, 2515, 526, 2510, 520, 2545, 520, 2545, 508, 2521, 508, 2521, 496, 2533, 496, 2533, 491, 2545, 502, 2574, 502, 2574, 515, 2557, 515, 2551, 520, 2551, 527)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -580,6 +580,20 @@ script = ExtResource("6_x15s0")
 connects_to = "Catacombs19;8"
 bidirectional = true
 rule = "RailPlatforms & Grabbers & SlidingTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsSlidingPuzzleBottom" unique_id=375339722]
+z_index = 1
+position = Vector2(2581.9998, 507)
+rotation = -0.0051784515
+scale = Vector2(0.515247, 0.5049935)
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "Catacombs20;10"
+bidirectional = true
+skip_verify = true
+rule = "Catacombs20;10Gear"
+todo = true
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CatacombsAboveRitualBedUpperLeft" type="Polygon2D" parent="." unique_id=231297585 groups=["Regions"]]
