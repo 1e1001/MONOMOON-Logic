@@ -222,12 +222,12 @@ text = "Bi"
 label_settings = SubResource("LabelSettings_jampu")
 metadata/_edit_lock_ = true
 
-[node name="LabPaintingComplete1" type="Sprite2D" parent="LabMoonResearch" unique_id=2053510851 groups=["Events"]]
+[node name="LabPaintingCompleteA" type="Sprite2D" parent="LabMoonResearch" unique_id=2053510851 groups=["Events"]]
 position = Vector2(158, -24)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabPaintingComplete1"
+event_name = "LabPaintingCompleteA"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -239,12 +239,12 @@ polygon = PackedVector2Array(2058, 493, 2058, 518, 2156, 518, 2156, 491, 2072, 4
 script = ExtResource("2_in4mu")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="LabPaintingComplete2" type="Sprite2D" parent="LabPaintingRoom" unique_id=1468600786 groups=["Events"]]
+[node name="LabPaintingCompleteB" type="Sprite2D" parent="LabPaintingRoom" unique_id=1468600786 groups=["Events"]]
 position = Vector2(-25, -11)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabPaintingComplete2"
+event_name = "LabPaintingCompleteB"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -252,7 +252,7 @@ metadata/_custom_type_script = "uid://cq2udgef86y2m"
 position = Vector2(19, 3)
 texture = ExtResource("11_q8gqm")
 connects_to = "CastlePaintings"
-rule = "LabPaintingComplete1 | LabPaintingComplete2"
+rule = "LabPaintingCompleteA | LabPaintingCompleteB"
 
 [node name="ToLabLiftRoom" type="Sprite2D" parent="LabPaintingRoom" unique_id=2041074271]
 self_modulate = Color(0.635, 0.26999998, 1, 1)

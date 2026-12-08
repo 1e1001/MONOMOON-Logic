@@ -106,7 +106,7 @@ skip_verify = true
 position = Vector2(175, -39)
 texture = ExtResource("9_t2p8e")
 connects_to = "LabPaintingRoom"
-rule = "LabPaintingComplete1 | LabPaintingComplete2"
+rule = "LabPaintingCompleteA | LabPaintingCompleteB"
 
 [node name="PaintingCatacombs" parent="CastlePaintings" unique_id=1627305273 instance=ExtResource("8_hdk6o")]
 position = Vector2(214, -39)
