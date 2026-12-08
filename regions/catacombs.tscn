@@ -347,7 +347,7 @@ texture = ExtResource("7_mufsp")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsAboveRitualBedLower"
 bidirectional = true
-rule = "CatacombsVerticalCorridorSlidingTileButton & SlidingTiles"
+rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="To2" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=226305388]
@@ -389,7 +389,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=1230431162]
 z_index = 1
-position = Vector2(2655, 548)
+position = Vector2(2652, 548)
 rotation = -1.574164
 scale = Vector2(0.41573524, 0.4098484)
 skew = -7.43866e-05
@@ -409,16 +409,30 @@ location_id = 10009
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
+[node name="ToCatacombsGrabberPrison" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=1213672607]
+z_index = 1
+position = Vector2(2861, 554)
+rotation = 0.0048321486
+scale = Vector2(0.41573524, 0.4098484)
+skew = -7.43866e-05
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsGrabberPrison"
+bidirectional = true
+rule = "SlidingTiles & CatacombsGrabberPrisonButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="CatacombsAboveRitualBedUpperLeft" type="Polygon2D" parent="." unique_id=231297585 groups=["Regions"]]
 position = Vector2(-207, 160)
 color = Color(1, 0.27064797, 0.8169663, 0.41960785)
 polygon = PackedVector2Array(2644, 524, 2657, 524, 2657, 512, 2692, 512, 2764, 512, 2771, 518, 2771, 525, 2704, 525, 2692, 536, 2657, 536, 2657, 543, 2657, 548, 2645, 548, 2649, 543, 2638, 543, 2638, 536, 2644, 531)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
+metadata/_edit_lock_ = true
 
 [node name="ToCatacombsAboveRitualBedLower" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1186532282]
 z_index = 1
-position = Vector2(2648.0002, 548.00006)
+position = Vector2(2688.0002, 541.00006)
 rotation = -4.69521
 scale = Vector2(0.41573524, 0.4098484)
 skew = -7.43866e-05
@@ -450,6 +464,16 @@ rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
+[node name="CatacombsAboveRitualBedUpperLeftEastButton" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1667017043 groups=["Events"]]
+position = Vector2(2750, 519.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "CatacombsAboveRitualBedUpperLeftEastButton"
+rule = "True
+"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
 [node name="CatacombsVerticalCorridorSlidingTileButtonRoom" type="Polygon2D" parent="." unique_id=1881689786 groups=["Regions"]]
 position = Vector2(-207, 160)
 color = Color(6.7383053e-06, 0.6787271, 0.9237851, 0.41960785)
@@ -476,5 +500,101 @@ skew = -7.43866e-05
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsAboveRitualBedUpperLeft"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsGrabberPrison" type="Polygon2D" parent="." unique_id=298402741 groups=["Regions"]]
+position = Vector2(6, 162)
+color = Color(1, 0.4, 0.39215687, 0.27450982)
+polygon = PackedVector2Array(2629, 541, 2618, 529, 2599, 529, 2593, 523, 2581, 523, 2581, 516, 2587, 510, 2618, 510, 2629, 522, 2666, 522, 2677, 534, 2726, 534, 2744, 541, 2744, 546, 2761, 546, 2761, 553, 2743, 553, 2737, 559, 2647, 559, 2647, 541)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CatacombsCheckpoint22;8" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=347927388]
+position = Vector2(2606.0002, 522.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("3_8t4ic")
+script = ExtResource("4_t4v4b")
+location_name = "Catacombs Checkpoint (22,8)"
+location_id = 10053
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=1038030686]
+z_index = 1
+position = Vector2(2569.9998, 517.99994)
+rotation = 9.4315405
+scale = Vector2(0.73573524, 0.40984836)
+skew = -7.390976e-05
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsAboveRitualBedUpperLeft"
+bidirectional = true
+rule = "SlidingTiles & CatacombsAboveRitualBedUpperLeftEastButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsGrabberPrisonButton" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=2030216521 groups=["Events"]]
+position = Vector2(2680, 551)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "CatacombsGrabberPrisonButton"
+rule = "True
+"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToCatacombsGrabberPrisonExitButtonRoom" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=1394950103]
+z_index = 1
+position = Vector2(2743, 537)
+rotation = 11.632627
+scale = Vector2(0.4, 0.4)
+skew = -7.390976e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsGrabberPrisonExitButtonRoom"
+rule = "SlidingTiles & CatacombsGrabberPrisonButton & Grabbers"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="To" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=91276708]
+z_index = 1
+position = Vector2(2763, 549.99994)
+rotation = -0.01617837
+scale = Vector2(0.2607851, 0.2589023)
+skew = -5.209446e-05
+texture = ExtResource("7_mufsp")
+script = ExtResource("6_x15s0")
+connects_to = "TODO"
+bidirectional = true
+skip_verify = true
+rule = "CatacombsGrabberPrisonExitButton"
+todo = true
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CatacombsGrabberPrisonExitButtonRoom" type="Polygon2D" parent="." unique_id=367744616 groups=["Regions"]]
+position = Vector2(6, 162)
+color = Color(0.1254902, 1, 0.37254903, 0.28235295)
+polygon = PackedVector2Array(2726, 534, 2737, 522, 2774, 522, 2774, 530, 2766, 530, 2756, 541, 2744, 541)
+script = ExtResource("2_mufsp")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CatacombsGrabberPrisonExitButton" type="Sprite2D" parent="CatacombsGrabberPrisonExitButtonRoom" unique_id=289578807 groups=["Events"]]
+position = Vector2(2771, 527.00006)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("8_51hix")
+script = ExtResource("9_u61jm")
+event_name = "CatacombsGrabberPrisonExitButton"
+rule = "True
+"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToCatacombsGrabberPrison" type="Sprite2D" parent="CatacombsGrabberPrisonExitButtonRoom" unique_id=1354692886]
+z_index = 1
+position = Vector2(2735.0002, 534.0001)
+rotation = 8.586248
+scale = Vector2(0.4, 0.4)
+skew = -7.390976e-05
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "CatacombsGrabberPrison"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
