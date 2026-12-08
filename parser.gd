@@ -3,7 +3,7 @@ extends Resource
 
 const TEST_RULE = "( Pulleys & Porcupines ) | AbilityProgressiveRoll * 3"
 
-const ALPHABET = "qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM0123456789"
+const ALPHABET = "qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM0123456789;"
 const Item = preload("res://_items.gd").Item
 
 enum Tokens {
