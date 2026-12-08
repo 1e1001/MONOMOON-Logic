@@ -3,12 +3,14 @@ extends Resource
 
 const TEST_RULE = "( Pulleys & Porcupines ) | AbilityProgressiveRoll * 3"
 
-const ALPHABET = "qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM"
+const ALPHABET = "qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM0123456789"
 const Item = preload("res://_items.gd").Item
 
 enum Tokens {
 	Or, And, LeftParen, RightParen, Word, Mult
 }
+
+var current_node: Node
 
 @abstract
 class AST extends RefCounted:
@@ -150,7 +152,7 @@ func _parse_ast() -> AST:
 		elif token == Tokens.RightParen or token == null:
 			return w
 		else:
-			assert(false, ("Invalid syntax (unexpected char %s)" % token)
+			assert(false, ("Invalid syntax (unexpected char in token %s) in rule '%s' of node %s" % [token, "".join(_rule), current_node.name])
 				if token != null else ("Invalid syntax (unexpected EOF)"))
 			return null
 	
