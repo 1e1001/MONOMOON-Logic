@@ -1062,7 +1062,7 @@ connects_to = "CatacombsCityEntranceAndRitualRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="YellowOrb18;8" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=1057823124]
+[node name="GreenOrb23;7" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=1057823124]
 position = Vector2(2655, 548)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_gp06o")
