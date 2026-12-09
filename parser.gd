@@ -117,6 +117,7 @@ func parse_ast(rule: String) -> AST:
 					_index += 1
 				stack.append(int("".join(s)))
 			_:
+				assert(_rule[_index] in ALPHABET, "Invalid syntax (names cannot contain '%s')" % _rule[_index])
 				var s := []
 				stack.append(Tokens.Word)
 				while _index < _rule.size() and _rule[_index] in ALPHABET:
@@ -368,6 +369,7 @@ func compress_item(ast: ASTItem) -> Dictionary:
 				}
 			]
 		}
+	@warning_ignore("integer_division")
 	if item / 1000 == 12: # ability
 		return {
 			"rule": "Or",
