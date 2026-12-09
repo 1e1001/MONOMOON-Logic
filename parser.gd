@@ -369,6 +369,7 @@ func compress_item(ast: ASTItem) -> Dictionary:
 				}
 			]
 		}
+	@warning_ignore("integer_division")
 	if item / 1000 == 12: # ability
 		return {
 			"rule": "Or",
