@@ -48,6 +48,15 @@ connects_to = "CliffsIntro2"
 rule = "DirectionalBlocks"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
+[node name="ToTundraPainting" type="Sprite2D" parent="CliffsIntro1" unique_id=76613027]
+position = Vector2(526, 248)
+rotation = 1.5707964
+texture = ExtResource("7_wmnnp")
+script = ExtResource("8_gr5p3")
+connects_to = "TundraPainting"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="CliffsIntro2" type="Polygon2D" parent="." unique_id=1488929284 groups=["Regions"]]
 color = Color(0, 1, 0, 0.41960785)
 polygon = PackedVector2Array(794, 235, 787, 228, 781, 228, 781, 223, 774, 223, 774, 210, 781, 203, 800, 203, 800, 217, 794, 217, 799, 222, 805, 222, 810, 217, 810, 204, 818, 204, 824, 210, 841, 210, 847, 216, 853, 216, 853, 211, 866, 211, 866, 222, 890, 222, 896, 228, 896, 239, 913, 240, 913, 211, 937, 211, 937, 204, 956, 204, 956, 241, 942, 241, 942, 234, 932, 234, 932, 241, 920, 241, 920, 246, 926, 246, 926, 259, 900, 259, 900, 253, 894, 253, 894, 247, 888, 247, 888, 241, 859, 241, 853, 235)
@@ -334,7 +343,7 @@ bidirectional = true
 rule = "DirectionalBlocks & Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CliffsTelescope2" type="Sprite2D" parent="CliffsObservatory" unique_id=1231730555]
+[node name="CliffsBlueOrb" type="Sprite2D" parent="CliffsObservatory" unique_id=1231730555]
 position = Vector2(53, 146)
 texture = ExtResource("12_kyvoy")
 region_enabled = true
@@ -494,3 +503,8 @@ location_name = "Cliffs Checkpoint (1,18)"
 location_id = 10105
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CliffsFountain" parent="CliffsFountain" unique_id=855498198 instance=ExtResource("2_708md")]
+position = Vector2(148, 49)
+event_name = "CliffsFountain"
+rule = "Lyre"
