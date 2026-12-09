@@ -12,7 +12,6 @@
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="10_latmx"]
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="11_5k3l3"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_kyvoy"]
-[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="13_5k3l3"]
 
 [node name="Cliffs" type="Node2D" unique_id=1100834256]
 
@@ -505,6 +504,7 @@ location_id = 10105
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="CliffsFountain" parent="CliffsFountain" unique_id=1991404265 instance=ExtResource("13_5k3l3")]
-position = Vector2(145, 51)
+[node name="CliffsFountain" parent="CliffsFountain" unique_id=855498198 instance=ExtResource("2_708md")]
+position = Vector2(148, 49)
+event_name = "CliffsFountain"
 rule = "Lyre"
