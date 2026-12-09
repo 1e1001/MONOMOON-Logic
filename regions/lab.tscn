@@ -14,15 +14,11 @@
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="11_5bk5u"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="11_q8gqm"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_5bk5u"]
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="15_jampu"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4ulee"]
 line_spacing = 0.0
 font_size = 3
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
-[sub_resource type="LabelSettings" id="LabelSettings_uu8x1"]
-font_size = 5
 outline_size = 1
 outline_color = Color(0, 0, 0, 1)
 
@@ -460,15 +456,6 @@ event_name = "GetMoonCrate"
 rule = "MoonCrate"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="Label" type="Label" parent="LabMoonCrateStorage" unique_id=730732673]
-offset_left = -71.0
-offset_top = 36.0
-offset_right = -20.0
-offset_bottom = 59.0
-text = "TODO:  Bi-directional
-pulley requirement"
-label_settings = SubResource("LabelSettings_uu8x1")
-
 [node name="ToLabMoonCratePath" type="Sprite2D" parent="LabMoonCrateStorage" unique_id=361684713]
 self_modulate = Color(0.92156863, 0.4509804, 0.7411765, 1)
 z_index = 1
@@ -480,3 +467,23 @@ connects_to = "LabMoonCratePath"
 bidirectional = true
 rule = "MoonCrateDoorButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="LabWaterworksEntrance" parent="." unique_id=1025167529 instance=ExtResource("15_jampu")]
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(1556, 599, 1556, 607, 1567, 607, 1584, 624, 1584, 630, 1596, 630, 1596, 636, 1640, 636, 1640, 629, 1632, 629, 1621, 617, 1608, 617, 1603, 623, 1592, 623, 1592, 618, 1579, 606, 1579, 599)
+
+[node name="ToLabMoonCrateStorage" parent="LabWaterworksEntrance" unique_id=1685272684 instance=ExtResource("10_jr46d")]
+modulate = Color(0.49803922, 0, 1, 1)
+position = Vector2(1614, 636)
+rotation = 1.5707964
+texture = ExtResource("10_q8gqm")
+connects_to = "LabMoonCrateStorage"
+bidirectional = true
+rule = "Pulleys"
+
+[node name="ToWaterworksBelowPipe" parent="LabWaterworksEntrance" unique_id=53919809 instance=ExtResource("10_jr46d")]
+modulate = Color(1, 0.24705882, 0, 1)
+position = Vector2(1557, 602)
+rotation = 3.1415927
+connects_to = "WaterworksBelowPipe"
+rule = "True"
