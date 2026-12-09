@@ -186,25 +186,36 @@ func _parse_ast() -> AST:
 	assert(false, "Invalid syntax (unexpected char %s)" % token)
 	return null
 
+func _flattened_rule(rule: Dictionary, term: String) -> Array:
+	if rule.rule == term and rule.options.is_empty():
+		return rule.children
+	return [rule]
+
 # compress an AST into JSON format for Archipelago's RuleBuilder
 func compress(ast: AST) -> Dictionary:
 	if ast is Or:
 		var left = compress(ast.left)
 		var right = compress(ast.right)
+		var children = []
+		children.append_array(_flattened_rule(left, "Or"))
+		children.append_array(_flattened_rule(right, "Or"))
 		return {
 			"rule": "Or",
 			"options": [],
 			"filtered_resolution": false,
-			"children": [left, right]
+			"children": children
 		}
 	if ast is And:
 		var left = compress(ast.left)
 		var right = compress(ast.right)
+		var children = []
+		children.append_array(_flattened_rule(left, "And"))
+		children.append_array(_flattened_rule(right, "And"))
 		return {
 			"rule": "And",
 			"options": [],
 			"filtered_resolution": false,
-			"children": [left, right]
+			"children": children
 		}
 	if ast is ASTItem:
 		return compress_item(ast)
@@ -232,6 +243,7 @@ func compress(ast: AST) -> Dictionary:
 			"options": [],
 			"filtered_resolution": false
 		}
+	assert(false, "Invalid ast node %s" % ast)
 	return {}
 
 static var item_to_name = {
@@ -340,54 +352,30 @@ func compress_item(ast: ASTItem) -> Dictionary:
 	if item == Item.AbilityProgressiveRoll:
 		return {
 			"rule": "Or",
-			"options": [],
-			"filtered_resolution": false,
+			"options": [{"option": "worlds.monomoon.options.ShuffleAbilities", "value": 1, "operator": "eq"}],
+			"filtered_resolution": true,
 			"children": [
 				{
-					"rule": "Or",
-					"options": [{"option": "worlds.monomoon.options.ShuffleAbilities", "value": 1, "operator": "eq"}],
+					"rule": "Has",
+					"options": [{"option": "worlds.monomoon.options.ProgressiveRoll", "value": 1, "operator": "eq"}],
 					"filtered_resolution": false,
-					"children": [
-						{
-							"rule": "Has",
-							"options": [{"option": "worlds.monomoon.options.ProgressiveRoll", "value": 1, "operator": "eq"}],
-							"filtered_resolution": false,
-							"args": {"item_name": "Ability: Progressive Roll", "count": ast.count}
-						},
-						{
-							"rule": "Has",
-							"options": [{"option": "worlds.monomoon.options.ProgressiveRoll", "value": 0, "operator": "eq"}],
-							"filtered_resolution": false,
-							"args": {"item_name": "Ability: Roll", "count": 1}
-						}
-					]
+					"args": {"item_name": "Ability: Progressive Roll", "count": ast.count}
 				},
 				{
-					"rule": "True_",
-					"options": [{"option": "worlds.monomoon.options.ShuffleAbilities", "value": 0, "operator": "eq"}],
-					"filtered_resoltuion": false
+					"rule": "Has",
+					"options": [{"option": "worlds.monomoon.options.ProgressiveRoll", "value": 0, "operator": "eq"}],
+					"filtered_resolution": false,
+					"args": {"item_name": "Ability: Roll", "count": 1}
 				}
 			]
 		}
 	@warning_ignore("integer_division")
 	if item / 1000 == 12: # ability
 		return {
-			"rule": "Or",
-			"options": [],
-			"filtered_resolution": false,
-			"children": [
-				{
-					"rule": "Has",
-					"options": [{"option": "worlds.monomoon.options.ShuffleAbilities", "value": 1, "operator": "eq"}],
-					"filtered_resolution": false,
-					"args": {"item_name": item_to_name[item], "count": ast.count}
-				},
-				{
-					"rule": "True_",
-					"options": [{"option": "worlds.monomoon.options.ShuffleAbilities", "value": 0, "operator": "eq"}],
-					"filtered_resolution": false
-				}
-			]
+			"rule": "Has",
+			"options": [{"option": "worlds.monomoon.options.ShuffleAbilities", "value": 1, "operator": "eq"}],
+			"filtered_resolution": true,
+			"args": {"item_name": item_to_name[item], "count": ast.count}
 		}
 	# TODO: do mechanisms and creatures based on yaml option
 	return {
