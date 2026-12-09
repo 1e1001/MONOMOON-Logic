@@ -7,7 +7,7 @@ extends LogicalBase
 
 func to_json() -> Dictionary:
 	return {
-		"name": location_name if location_name else name,
+		"name": location_name,
 		"id": location_id,
 		"access_rule": Main.parser.parse(rule),
 		"pos": [global_position.x, global_position.y]

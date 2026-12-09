@@ -47,6 +47,27 @@ func verify() -> bool:
 		else:
 			events.append(n)
 	
+	var locations = {}
+	var location_names = {}
+	for region in get_tree().get_nodes_in_group(&"Regions"):
+		for child in region.get_children():
+			if child is Location:
+				if child.location_name == "":
+					push_error("%s: location_name is blank" % child.get_path())
+					_verified = false
+					continue
+				
+				if child.location_id in locations:
+					push_error("%s shares a location ID '%s' with %s" % [child.get_path(), child.location_id, locations[child.location_id].get_path()])
+					_verified = false
+				else:
+					locations[child.location_id] = child
+				if child.location_name in location_names:
+					push_error("%s shares a location name '%s' with %s" % [child.get_path(), child.location_name, locations[child.location_id].get_path()])
+					_verified = false
+				else:
+					location_names[child.location_name] = child
+	
 	debug("Detected", events.size(), "events")
 	
 	var connections = []
