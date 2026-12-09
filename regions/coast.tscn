@@ -42,7 +42,6 @@ polygon = PackedVector2Array(-391, 381, -391.00006, 391.094, -391, 418, -331, 41
 
 [node name="CoastFountain" parent="CoastEntrance" unique_id=660489408 instance=ExtResource("3_hpt3t")]
 position = Vector2(-187, 404)
-event_name = "CoastFountain"
 rule = "Lyre"
 
 [node name="Quill10;4" parent="CoastEntrance" unique_id=1991404265 instance=ExtResource("4_r1g21")]
@@ -144,7 +143,6 @@ rule = "Lyre & Submarine"
 
 [node name="CoastPainting" parent="CoastOutside" unique_id=393618292 instance=ExtResource("3_hpt3t")]
 position = Vector2(-947, 405)
-event_name = "CoastPainting"
 rule = "True"
 
 [node name="ToCastlePaintings" parent="CoastOutside" unique_id=1117155768 instance=ExtResource("7_gqd0c")]
@@ -251,7 +249,6 @@ rule = "True"
 
 [node name="OpenCoastHouse" parent="CoastHouseInsideBottom" unique_id=1961453763 instance=ExtResource("3_hpt3t")]
 position = Vector2(-1225, 315)
-event_name = "OpenCoastHouse"
 rule = "True"
 
 [node name="ToCoastOutside" parent="CoastHouseInsideBottom" unique_id=640870808 instance=ExtResource("7_gqd0c")]
@@ -541,7 +538,6 @@ rule = "True"
 
 [node name="CoastBubbleLakeButton" parent="CoastAboveBubbleLake" unique_id=591667509 instance=ExtResource("3_hpt3t")]
 position = Vector2(-1130, 112)
-event_name = "CoastBubbleLakeButton"
 rule = "True"
 
 [node name="ToCoastTelescope" parent="CoastAboveBubbleLake" unique_id=1987222191 instance=ExtResource("7_gqd0c")]
@@ -642,7 +638,6 @@ rule = "True"
 [node name="SeaCaveExitButton" parent="SeaCaveMain" unique_id=189292931 instance=ExtResource("3_hpt3t")]
 position = Vector2(-57, 486)
 scale = Vector2(0.5, 0.5)
-event_name = "SeaCaveExitButton"
 rule = "True"
 
 [node name="ToSeaCaveElevator" parent="SeaCaveMain" unique_id=438642538 instance=ExtResource("7_gqd0c")]
@@ -716,7 +711,6 @@ rule = "True"
 [node name="SeaCaveElevatorButton" parent="SeaCaveElevator" unique_id=574956654 instance=ExtResource("3_hpt3t")]
 position = Vector2(-106, 542)
 scale = Vector2(0.5, 0.5)
-event_name = "SeaCaveElevatorButton"
 rule = "True"
 
 [node name="SeaCavePrePillars" parent="SeaCaveElevator" unique_id=794917520 instance=ExtResource("7_gqd0c")]
@@ -794,7 +788,6 @@ rule = "True"
 [node name="SeaCaveLakeButton" parent="SeaCaveLake" unique_id=916648988 instance=ExtResource("3_hpt3t")]
 position = Vector2(-222, 462)
 scale = Vector2(0.5, 0.5)
-event_name = "SeaCaveLakeButton"
 rule = "Bumpers"
 
 [node name="Label" type="Label" parent="SeaCaveLake/SeaCaveLakeButton" unique_id=965771984]
@@ -827,7 +820,6 @@ rule = "Bumpers & Grapplers & Lyre & AbilityProgressiveRoll*2"
 [node name="SeaCavePulleyButton" parent="SeaCaveOrb" unique_id=1286097366 instance=ExtResource("3_hpt3t")]
 position = Vector2(-293, 509)
 scale = Vector2(0.5, 0.5)
-event_name = "SeaCavePulleyButton"
 rule = "True"
 
 [node name="ToSeaCaveMain" parent="SeaCaveOrb" unique_id=1011331197 instance=ExtResource("7_gqd0c")]
@@ -857,7 +849,6 @@ polygon = PackedVector2Array(96, 530, 106, 530, 125, 544, 145, 544, 145, 513, 13
 
 [node name="SeaCaveBottomPillarWall" parent="SeaCavePrePillars" unique_id=702202133 instance=ExtResource("3_hpt3t")]
 position = Vector2(135, 532)
-event_name = "SeaCaveBottomPillarWall"
 rule = "True"
 
 [node name="ToSeaCavePillars" parent="SeaCavePrePillars" unique_id=1263180814 instance=ExtResource("7_gqd0c")]
@@ -923,7 +914,6 @@ polygon = PackedVector2Array(-221, 598, -221, 618, -206, 618, -206, 598)
 [node name="SeaCaveGroveWall" parent="SeaCaveGroveWall" unique_id=19282393 instance=ExtResource("3_hpt3t")]
 position = Vector2(-213, 607)
 scale = Vector2(0.5, 0.5)
-event_name = "SeaCaveGroveWall"
 rule = "True"
 
 [node name="BambooGrove" parent="." unique_id=123178463 instance=ExtResource("2_j6dh7")]
@@ -945,9 +935,8 @@ location_name = "Bamboo Grove Quill (11,1)"
 location_id = 2027
 rule = "True"
 
-[node name="MONOMOON (Ending 3)" parent="BambooGrove" unique_id=292938295 instance=ExtResource("3_hpt3t")]
+[node name="Ending3" parent="BambooGrove" unique_id=292938295 instance=ExtResource("3_hpt3t")]
 position = Vector2(331, 601)
-event_name = "Ending3"
 rule = "RelicSkull & RelicAmulet & RelicFruit & RelicMirror & RelicHourglass & RelicWand & RelicScales & RelicCrown & DragonEggCrack*3"
 
 [node name="ToSeaCaveMain" parent="BambooGrove" unique_id=1153253512 instance=ExtResource("7_gqd0c")]
