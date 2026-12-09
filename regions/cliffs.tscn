@@ -479,7 +479,7 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsFountain" type="Polygon2D" parent="." unique_id=1201802747 groups=["Regions"]]
-color = Color(0, 1, 0, 0.41960785)
+color = Color(0, 0, 1, 0.41960785)
 polygon = PackedVector2Array(236, 61, 236, 7, 231, 2, 1, 2, 1, 20, 6, 24, 6, 37, 12, 43, 12, 61, 96, 61, 120, 85, 137, 85, 137, 91, 114, 113, 103, 113, 96, 120, 96, 127, 115, 127, 146, 96, 146, 91, 217, 91, 217, 77, 144, 78, 139, 72, 114, 72, 104, 61)
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
