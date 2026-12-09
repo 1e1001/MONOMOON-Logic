@@ -23,6 +23,7 @@ region = Rect2(0, 0, 15, 0)
 [node name="Waterworks" type="Node2D" unique_id=1710472746]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=611923691]
+visible = false
 offset_left = -1371.0001
 offset_top = -830.0
 offset_right = 4629.0
@@ -32,6 +33,7 @@ texture = ExtResource("1_bro33")
 metadata/_edit_lock_ = true
 
 [node name="Grid" type="TextureRect" parent="." unique_id=1138441923]
+visible = false
 self_modulate = Color(1, 1, 1, 0.41960785)
 texture_filter = 1
 offset_left = -1292.0
@@ -464,7 +466,7 @@ connects_to = "WaterworksBeforePipe"
 rule = "Pulleys & AbilitySoulBond"
 
 [node name="ToWaterworksBelowPipe" parent="WaterworksTunnels" unique_id=564896760 instance=ExtResource("2_bro33")]
-modulate = Color(1, 0, 0, 1)
+modulate = Color(1, 0.24705882, 0, 1)
 position = Vector2(316, 29)
 connects_to = "WaterworksBelowPipe"
 rule = "Pulleys & AbilitySoulBond"
@@ -488,7 +490,7 @@ bidirectional = true
 rule = "WaterworksTunnelsGate"
 
 [node name="WaterworksBelowPipe" parent="." unique_id=1383823511 instance=ExtResource("1_ak1o5")]
-color = Color(1, 0, 0, 0.41960785)
+color = Color(1, 0.24705882, 0, 0.41960785)
 polygon = PackedVector2Array(328, 106, 328, 130, 336, 130, 341, 124, 341, 118, 353, 118, 359, 124, 365, 124, 376, 112, 384, 112, 384, 0, 347, 0, 347, 58, 335, 58, 335, 76, 341, 76, 347, 82, 347, 94, 360, 94, 371, 106, 377, 106, 372, 112, 359, 112, 354, 106)
 
 [node name="WaterworksWheelPipe" parent="WaterworksBelowPipe" unique_id=2068070676 instance=ExtResource("10_cjqmw")]
@@ -497,9 +499,15 @@ event_name = "WaterworksWheelPipe"
 rule = "True"
 
 [node name="ToWaterworksBeforePipe" parent="WaterworksBelowPipe" unique_id=329544456 instance=ExtResource("2_bro33")]
-modulate = Color(1, 0, 0, 1)
+modulate = Color(1, 0.24705882, 0, 1)
 position = Vector2(311, 120)
 texture = ExtResource("11_0k4sc")
 connects_to = "WaterworksBeforePipe"
 bidirectional = true
 rule = "WaterworksWheelPipe"
+
+[node name="ToLabWaterworksEntrance" parent="WaterworksBelowPipe" unique_id=1905219588 instance=ExtResource("2_bro33")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(385, 51)
+connects_to = "LabWaterworksEntrance"
+rule = "Pulleys & AbilitySoulBond"
