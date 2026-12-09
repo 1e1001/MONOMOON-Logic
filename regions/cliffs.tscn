@@ -100,7 +100,6 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 position = Vector2(898, 208)
 texture = ExtResource("9_c0hmg")
 script = ExtResource("10_latmx")
-event_name = "CliffsIntro2Button"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -117,7 +116,6 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 position = Vector2(859, 147)
 texture = ExtResource("9_c0hmg")
 script = ExtResource("10_latmx")
-event_name = "CliffsIntro3ButtonAndBlock"
 rule = "DirectionalBlocks"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -165,7 +163,6 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsBlock1ButtonAndBlock" parent="CliffsEastHubLower" unique_id=660489408 instance=ExtResource("2_708md")]
 position = Vector2(501, 148)
-event_name = "CliffsBlock1ButtonAndBlock"
 rule = "DirectionalBlocks"
 
 [node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsEastHubLower" unique_id=1555321568]
@@ -200,7 +197,6 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 position = Vector2(660, 140)
 texture = ExtResource("9_c0hmg")
 script = ExtResource("10_latmx")
-event_name = "CliffsEastHubUpperButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -242,12 +238,10 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsSkyDragonBlockMoved" parent="CliffsEastHubUpper" unique_id=1686181574 instance=ExtResource("2_708md")]
 position = Vector2(944, 108)
-event_name = "CliffsSkyDragonBlockMoved"
 rule = "CliffsBirdButton"
 
 [node name="CliffsBlock2ButtonAndBlock" parent="CliffsEastHubUpper" unique_id=90156699 instance=ExtResource("2_708md")]
 position = Vector2(619, 74)
-event_name = "CliffsBlock2ButtonAndBlock"
 rule = "DirectionalBlocks"
 
 [node name="ToGladeWestCliffsOutlook" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1052465471]
@@ -268,7 +262,6 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CliffsBirdButton" parent="CliffsBird" unique_id=1473447068 instance=ExtResource("2_708md")]
 position = Vector2(911, 17)
-event_name = "CliffsBirdButton"
 rule = "DirectionalBlocks & AbilityProgressiveRoll*2"
 
 [node name="AmuletRelic" type="Sprite2D" parent="CliffsBird" unique_id=1139712764]
@@ -356,7 +349,6 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CliffsPainting" parent="CliffsObservatory" unique_id=807299379 instance=ExtResource("2_708md")]
 position = Vector2(176, 173)
-event_name = "CliffsPainting"
 rule = "True"
 
 [node name="CliffsBlockShuffle" type="Polygon2D" parent="." unique_id=917755072 groups=["Regions"]]
@@ -375,12 +367,10 @@ text = "blocks 2/3 need to go through this frame"
 
 [node name="CliffsBlock2ToPower" parent="CliffsBlockShuffle" unique_id=1711192251 instance=ExtResource("2_708md")]
 position = Vector2(464, 113)
-event_name = "CliffsBlock2ToPower"
 rule = "CliffsBlock2ButtonAndBlock"
 
 [node name="CliffsBlock3ToPower" parent="CliffsBlockShuffle" unique_id=1629602147 instance=ExtResource("2_708md")]
 position = Vector2(440, 83)
-event_name = "CliffsBlock3ToPower"
 rule = "CliffsBlock3"
 
 [node name="ToCliffsAboveObservatory" type="Sprite2D" parent="CliffsBlockShuffle" unique_id=314202263]
@@ -437,7 +427,6 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CliffsBlocks45ToPower" parent="CliffsSouthwestPuzzles" unique_id=853182714 instance=ExtResource("2_708md")]
 position = Vector2(242, 253)
-event_name = "CliffsBlocks45ToPower"
 rule = "DirectionalBlocks"
 
 [node name="CliffsAboveObservatory" type="Polygon2D" parent="." unique_id=914386432 groups=["Regions"]]
@@ -459,7 +448,6 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsBlock3" parent="CliffsAboveObservatory" unique_id=236244980 instance=ExtResource("2_708md")]
 position = Vector2(387, 51)
-event_name = "CliffsBlock3"
 rule = "DirectionalBlocks"
 
 [node name="CheckpointCliffsNorthWest" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=811190452]
@@ -506,5 +494,4 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CliffsFountain" parent="CliffsFountain" unique_id=855498198 instance=ExtResource("2_708md")]
 position = Vector2(148, 49)
-event_name = "CliffsFountain"
 rule = "Lyre"

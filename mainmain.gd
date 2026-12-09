@@ -40,7 +40,7 @@ func verify() -> bool:
 	
 	var events = []
 	for node: Event in get_tree().get_nodes_in_group(&"Events"):
-		var n = node.event_name if node.event_name else node.name
+		var n = node.name
 		if n in events:
 			push_error("Duplicate event name '%s'" % n)
 			_verified = false

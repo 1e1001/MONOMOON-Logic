@@ -175,7 +175,6 @@ rule = "CastleEastDoor"
 
 [node name="CastleEastDoor" parent="CastleEast" unique_id=1554834237 instance=ExtResource("5_hgpbq")]
 position = Vector2(-190, -33)
-event_name = "CastleEastDoor"
 rule = "CastlePowerSwitch"
 
 [node name="ToGladeCastleEast" parent="CastleEast" unique_id=2080348177 instance=ExtResource("8_hdk6o")]
@@ -264,7 +263,6 @@ polygon = PackedVector2Array(1645, 222, 1645, 241, 1693, 241, 1698, 246, 1698, 2
 
 [node name="OpenDirectionalBlocks" parent="CastleSpireLyrePuzzle" unique_id=591391784 instance=ExtResource("5_hgpbq")]
 position = Vector2(1861, 224)
-event_name = "OpenDirectionalBlocks"
 rule = "Lyre & DirectionalBlocks"
 
 [node name="ToCastleSpireBase" parent="CastleSpireLyrePuzzle" unique_id=1785781806 instance=ExtResource("8_hdk6o")]
@@ -288,7 +286,6 @@ polygon = PackedVector2Array(1638, 222, 1638, 217, 1626, 217, 1626, 211, 1614, 2
 
 [node name="FlowersPulleyOpen" parent="CastleSpireFlowers" unique_id=1196116624 instance=ExtResource("5_hgpbq")]
 position = Vector2(1717, 177)
-event_name = "FlowersPulleyOpen"
 rule = "True"
 
 [node name="ToCastleSpireBase" parent="CastleSpireFlowers" unique_id=865405457 instance=ExtResource("8_hdk6o")]
@@ -389,7 +386,6 @@ rule = "OpenDirectionalBlocks"
 
 [node name="ButtonCastleSpirePostGreenhouse" parent="CastleSpirePostGreenhouse" unique_id=150637621 instance=ExtResource("5_hgpbq")]
 position = Vector2(1627.8899, 78.11885)
-event_name = "ButtonCastleSpirePostGreenhouse"
 rule = "True"
 
 [node name="CastleSpireSternumLeft" parent="." unique_id=586429144 instance=ExtResource("1_fi8go")]
