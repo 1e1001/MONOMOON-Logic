@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="5_wxaf2"]
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="6_iuwuh"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="9_7prgb"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="10_w36q6"]
 [ext_resource type="Texture2D" uid="uid://22lhgnaquhfe" path="res://monomoon-mapmarker.png" id="13_40df2"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="15_1fnyu"]
 [ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="16_64rho"]
@@ -15,11 +16,6 @@
 [sub_resource type="AtlasTexture" id="AtlasTexture_ef8bs"]
 atlas = ExtResource("9_7prgb")
 region = Rect2(20, 0, 15, 0)
-
-[sub_resource type="LabelSettings" id="LabelSettings_eh88f"]
-font_size = 12
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_oym3q"]
 atlas = ExtResource("9_7prgb")
@@ -211,18 +207,10 @@ rule = "(Pulleys & ButtonPulleyAboveDen) | (BouncyFlowers & AbilitySelfInfusion)
 self_modulate = Color(0.08009998, 0.89, 0.093598284, 1)
 position = Vector2(-106, -17)
 rotation = 1.5852184
+texture = ExtResource("10_w36q6")
 connects_to = "LabElevator"
 bidirectional = true
 rule = "LabElevatorSwitch"
-
-[node name="Label" type="Label" parent="GladeEast/ToLabElevator" unique_id=1711291033]
-offset_left = -6.9127426
-offset_top = 6.1003275
-offset_right = 5.0872574
-offset_bottom = 23.100327
-rotation = -1.5967149
-text = "Bi"
-label_settings = SubResource("LabelSettings_eh88f")
 
 [node name="GladeEastBeforeDenEntrance" parent="." unique_id=1436370469 instance=ExtResource("1_4b1yi")]
 position = Vector2(1228, -2)

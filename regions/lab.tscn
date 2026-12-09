@@ -10,13 +10,10 @@
 [ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="8_5s1nb"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_5s1nb"]
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="10_jr46d"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="10_q8gqm"]
+[ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="11_5bk5u"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="11_q8gqm"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_5bk5u"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_jampu"]
-font_size = 12
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_4ulee"]
 line_spacing = 0.0
@@ -134,44 +131,43 @@ self_modulate = Color(0.92156863, 0.4509804, 0.7411765, 1)
 z_index = 1
 position = Vector2(-184, 24)
 rotation = -3.1332686
-texture = ExtResource("7_bfjdx")
+texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "GladeCastleEntrance"
 bidirectional = true
 rule = "LabGladeDoorSwitch"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Label" type="Label" parent="LabMoonshardMap/ToGladeCastleEntrance" unique_id=1864950476]
-offset_left = 6.0746813
-offset_top = 8.949747
-offset_right = 18.07468
-offset_bottom = 25.949747
-rotation = -3.170288
-text = "Bi"
-label_settings = SubResource("LabelSettings_jampu")
-metadata/_edit_lock_ = true
-
 [node name="ToLabMoonResearch" type="Sprite2D" parent="LabMoonshardMap" unique_id=259461577]
 self_modulate = Color(0.63, 0.9753333, 1, 1)
 z_index = 1
 position = Vector2(122.00001, 20)
 rotation = -0.008311033
-texture = ExtResource("7_bfjdx")
+texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "LabMoonResearch"
 bidirectional = true
-rule = "LabBoxCrabButton"
+rule = "LabBoxCrabButtonA | LabBoxCrabButtonB"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Label" type="Label" parent="LabMoonshardMap/ToLabMoonResearch" unique_id=1481920331]
-offset_left = -4.925102
-offset_top = -9.041248
-offset_right = 7.074898
-offset_bottom = 7.9587517
-rotation = -6.286888
-text = "Bi"
-label_settings = SubResource("LabelSettings_jampu")
-metadata/_edit_lock_ = true
+[node name="Map Markers" type="Sprite2D" parent="LabMoonshardMap" unique_id=1907450835]
+position = Vector2(12.000015, 27)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("11_5bk5u")
+script = ExtResource("6_b8g70")
+location_name = "Map Markers"
+location_id = 1003
+rule = "LabGladeDoorSwitch"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="LabBoxCrabButtonA" type="Sprite2D" parent="LabMoonshardMap" unique_id=1965962082 groups=["Events"]]
+position = Vector2(104, 10)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_tj0tg")
+script = ExtResource("4_64tbe")
+event_name = "LabBoxCrabButtonA"
+rule = "BoxCrabs"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="LabMoonResearch" type="Polygon2D" parent="." unique_id=2016530137 groups=["Regions"]]
 position = Vector2(1921, 505)
@@ -181,12 +177,12 @@ polygon = PackedVector2Array(2093, 450, 2089, 455, 2083, 455, 2059, 479, 2029, 4
 script = ExtResource("2_in4mu")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="LabBoxCrabButton" type="Sprite2D" parent="LabMoonResearch" unique_id=1370027743 groups=["Events"]]
+[node name="LabBoxCrabButtonB" type="Sprite2D" parent="LabMoonResearch" unique_id=1370027743 groups=["Events"]]
 position = Vector2(211, -66)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabBoxCrabButton"
+event_name = "LabBoxCrabButtonB"
 rule = "BoxCrabs"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -205,22 +201,12 @@ self_modulate = Color(0.26999998, 0.6715001, 1, 1)
 z_index = 1
 position = Vector2(145, -13)
 rotation = 1.5806652
-texture = ExtResource("7_bfjdx")
+texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "LabPaintingRoom"
 bidirectional = true
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="LabMoonResearch/ToLabPaintingRoom" unique_id=1443875045]
-offset_left = -7.940403
-offset_top = 6.078601
-offset_right = 4.059597
-offset_bottom = 23.078602
-rotation = -7.881186
-text = "Bi"
-label_settings = SubResource("LabelSettings_jampu")
-metadata/_edit_lock_ = true
 
 [node name="LabPaintingCompleteA" type="Sprite2D" parent="LabMoonResearch" unique_id=2053510851 groups=["Events"]]
 position = Vector2(158, -24)
@@ -259,22 +245,12 @@ self_modulate = Color(0.635, 0.26999998, 1, 1)
 z_index = 1
 position = Vector2(-7, 16)
 rotation = 1.5806652
-texture = ExtResource("7_bfjdx")
+texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "LabLiftRoom"
 bidirectional = true
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="LabPaintingRoom/ToLabLiftRoom" unique_id=61429538]
-offset_left = -7.940403
-offset_top = 6.078601
-offset_right = 4.059597
-offset_bottom = 23.078602
-rotation = -7.881186
-text = "Bi"
-label_settings = SubResource("LabelSettings_jampu")
-metadata/_edit_lock_ = true
 
 [node name="LabLiftRoom" type="Polygon2D" parent="." unique_id=415190466 groups=["Regions"]]
 position = Vector2(2094, 560)
@@ -298,22 +274,12 @@ self_modulate = Color(0.49, 0.293265, 0.13229999, 1)
 z_index = 1
 position = Vector2(-34, 9)
 rotation = 3.1434774
-texture = ExtResource("7_bfjdx")
+texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "LabCollection"
 bidirectional = true
 rule = "LabLiftButton1 & LabLiftButton2"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="LabLiftRoom/ToLabCollection" unique_id=1072111148]
-offset_left = 6.0170603
-offset_top = 8.988697
-offset_right = 18.01706
-offset_bottom = 25.988697
-rotation = -3.142454
-text = "Bi"
-label_settings = SubResource("LabelSettings_jampu")
-metadata/_edit_lock_ = true
 
 [node name="LabCollection" type="Polygon2D" parent="." unique_id=1354133808 groups=["Regions"]]
 position = Vector2(1895, 559)
@@ -394,22 +360,12 @@ self_modulate = Color(1, 0.58633333, 0.26999998, 1)
 z_index = 1
 position = Vector2(-25, 17)
 rotation = 3.110567
-texture = ExtResource("7_bfjdx")
+texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "LabLiftRoom"
 bidirectional = true
 rule = "LabLiftButton1 & LabLiftButton2"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="LabCatacombsPath/ToLabLiftRoom" unique_id=1054124088]
-offset_left = 5.717913
-offset_top = 9.181769
-offset_right = 17.717913
-offset_bottom = 26.18177
-rotation = -9.4623165
-text = "Bi"
-label_settings = SubResource("LabelSettings_jampu")
-metadata/_edit_lock_ = true
 
 [node name="Label" type="Label" parent="LabCatacombsPath" unique_id=2052880492]
 offset_top = -27.0
@@ -518,19 +474,9 @@ self_modulate = Color(0.92156863, 0.4509804, 0.7411765, 1)
 z_index = 1
 position = Vector2(17, 20)
 rotation = -0.0013775826
-texture = ExtResource("7_bfjdx")
+texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "LabMoonCratePath"
 bidirectional = true
 rule = "MoonCrateDoorButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="LabMoonCrateStorage/ToLabMoonCratePath" unique_id=1516300047]
-offset_left = -5.987629
-offset_top = -9.008234
-offset_right = 6.012371
-offset_bottom = 7.991766
-rotation = -6.283687
-text = "Bi"
-label_settings = SubResource("LabelSettings_jampu")
-metadata/_edit_lock_ = true
