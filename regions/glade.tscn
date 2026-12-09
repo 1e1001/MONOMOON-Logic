@@ -152,7 +152,7 @@ position = Vector2(-1057, -209)
 color = Color(1, 1, 1, 0.41960785)
 polygon = PackedVector2Array(1836, 195, 1836, 231, 1887, 231, 1887, 195)
 
-[node name="Drawbridge" parent="GladeCastleEast" unique_id=18610113 instance=ExtResource("5_wxaf2")]
+[node name="CastleDrawbridge" parent="GladeCastleEast" unique_id=18610113 instance=ExtResource("5_wxaf2")]
 position = Vector2(1877, 200)
 event_name = "CastleDrawbridge"
 rule = "True"
