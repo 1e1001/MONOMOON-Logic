@@ -90,12 +90,12 @@ metadata/_edit_lock_ = true
 [node name="FerrisWheelRequirements" type="Label" parent="." unique_id=825065678]
 offset_left = 101.0
 offset_top = 211.0
-offset_right = 597.0
+offset_right = 545.0
 offset_bottom = 286.0
 scale = Vector2(0.25, 0.25)
 text = "To Spin FerrisWheel:
 (WaterworksControlsTop | WaterworksControlsBottom) 
-& WaterworksBottomLeftSwitch & WaterworksFerriswheelRight"
+& WaterworksBottomLeftSwitch & WaterworksWheelPipe"
 
 [node name="WaterworksEntrance" parent="." unique_id=1025167529 instance=ExtResource("1_ak1o5")]
 position = Vector2(-1172, -560)
@@ -195,6 +195,13 @@ rotation = 1.5707964
 texture = ExtResource("11_0k4sc")
 connects_to = "WaterworksBeforeBlockade"
 bidirectional = true
+rule = "RailPlatforms"
+
+[node name="ToWaterworksPulleyRoom" parent="WaterworksTank" unique_id=1049436280 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0.49803922, 0, 1)
+position = Vector2(130, -17)
+rotation = -1.5707964
+connects_to = "WaterworksPulleyRoom"
 rule = "RailPlatforms"
 
 [node name="WaterworksBottomLeftSwitch" parent="." unique_id=68500087 instance=ExtResource("1_ak1o5")]
@@ -381,3 +388,118 @@ position = Vector2(-36, 148)
 rotation = -1.5707964
 connects_to = "WaterworksLowerCheckpoint"
 rule = "Pulleys"
+
+[node name="WaterworksPulleyRoom" parent="." unique_id=1833512936 instance=ExtResource("1_ak1o5")]
+color = Color(1, 0.49803922, 0, 0.41960785)
+polygon = PackedVector2Array(137, -43, 53, -43, 53, -86, 60, -94, 119, -94, 119, -62, 126, -56, 131, -56, 137, -50)
+
+[node name="ToWaterworksTank" parent="WaterworksPulleyRoom" unique_id=1333700676 instance=ExtResource("2_bro33")]
+modulate = Color(0, 0.24705882, 0.49803922, 1)
+position = Vector2(130, -37)
+rotation = 1.5707964
+connects_to = "WaterworksTank"
+rule = "True"
+
+[node name="ToWaterworksBoxCorridor" parent="WaterworksPulleyRoom" unique_id=491475103 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0, 0.24705882, 1)
+position = Vector2(115, -80)
+connects_to = "WaterworksBoxCorridor"
+rule = "Pulleys"
+
+[node name="WaterworksBoxCorridor" parent="." unique_id=1199612726 instance=ExtResource("1_ak1o5")]
+color = Color(1, 0, 0.24705882, 0.41960785)
+polygon = PackedVector2Array(119, -93, 119, -67, 137, -67, 160, -44, 168, -44, 168, -51, 143, -75, 143, -85, 160, -68, 167, -68, 167, -61, 210, -61, 210, -75, 204, -68, 191, -68, 186, -75, 178, -75, 174, -69, 168, -74, 168, -81, 160, -81, 149, -93)
+
+[node name="ToWaterworksPulleyRoom" parent="WaterworksBoxCorridor" unique_id=1657034774 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0.49803922, 0, 1)
+position = Vector2(116, -65)
+rotation = 3.1415927
+connects_to = "WaterworksPulleyRoom"
+rule = "True"
+
+[node name="WaterworksTunnels" parent="." unique_id=1157640068 instance=ExtResource("1_ak1o5")]
+color = Color(0.24705882, 0.49803922, 0, 0.41960785)
+polygon = PackedVector2Array(210, -76, 210, -67, 220, -67, 220, -61, 209, -50, 172, -50, 172, -43, 220, -43, 220, -38, 214, -38, 208, -32, 208, -20, 214, -20, 214, -12, 209, -7, 203, -7, 203, 4, 210, 4, 221, 16, 197, 16, 197, 23, 202, 23, 202, 29, 226, 53, 233, 53, 238, 59, 238, 63, 221, 63, 221, 77, 227, 71, 246, 71, 246, 65, 259, 65, 259, 46, 251, 39, 227, 39, 216, 27, 210, 27, 210, 23, 239, 23, 244, 29, 275, 29, 285, 38, 280, 38, 279, 53, 287, 58, 287, 64, 301, 64, 293, 58, 293, 52, 288, 46, 294, 40, 293, 22, 263, 22, 258, 15, 251, 15, 247, 8, 233, 8, 228, 2, 221, 2, 217, -2, 227, -12, 234, -12, 239, -6, 256, -6, 262, -13, 281, -13, 287, -8, 287, -1, 300, -1, 307, -7, 313, -7, 317, -13, 331, -13, 331, -19, 336, -19, 337, -46, 323, -46, 318, -52, 307, -52, 307, -55, 313, -55, 313, -65, 316, -65, 316, -60, 325, -60, 325, -67, 342, -67, 348, -74, 402, -74, 402, -87, 396, -93, 334, -93, 334, -75, 287, -75, 269, -93, 250, -93, 250, -78, 263, -78, 281, -60, 292, -60, 292, -57, 263, -57, 240, -80, 240, -87, 221, -87)
+
+[node name="Checkpoint12;11" parent="WaterworksTunnels" unique_id=1396776306 instance=ExtResource("5_0k4sc")]
+position = Vector2(233, -72)
+texture = ExtResource("6_gmov3")
+location_name = "Checkpoint (12,11)"
+location_id = 10076
+rule = "True"
+
+[node name="Quill13;11" parent="WaterworksTunnels" unique_id=1193017633 instance=ExtResource("5_0k4sc")]
+position = Vector2(373, -84)
+texture = ExtResource("8_gmov3")
+location_name = "Waterworks Quill (13,11)"
+location_id = 2015
+rule = "BoxCrabs"
+
+[node name="WaterworksTunnelButton" parent="WaterworksTunnels" unique_id=199595393 instance=ExtResource("10_cjqmw")]
+position = Vector2(217, -78)
+event_name = "WaterworksTunnelButton"
+rule = "True"
+
+[node name="ToWaterworksBoxCorridor" parent="WaterworksTunnels" unique_id=522253336 instance=ExtResource("2_bro33")]
+modulate = Color(0.24705882, 0.49803922, 0, 1)
+position = Vector2(172, -47)
+texture = ExtResource("11_0k4sc")
+connects_to = "WaterworksBoxCorridor"
+bidirectional = true
+rule = "BoxCrabs | WaterworksTunnelButton"
+
+[node name="ToWaterworksBeforeBlockade" parent="WaterworksTunnels" unique_id=1737093223 instance=ExtResource("2_bro33")]
+modulate = Color(0.24705882, 0.49803922, 0, 1)
+position = Vector2(220, 66)
+texture = ExtResource("11_0k4sc")
+connects_to = "WaterworksBeforeBlockade"
+bidirectional = true
+rule = "WaterworksTunnelsGate"
+
+[node name="ToWaterworksBeforePipe" parent="WaterworksTunnels" unique_id=1271594064 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0.49803922, 1, 1)
+position = Vector2(291, 68)
+rotation = 1.5707964
+connects_to = "WaterworksBeforePipe"
+rule = "Pulleys & AbilitySoulBond"
+
+[node name="ToWaterworksBelowPipe" parent="WaterworksTunnels" unique_id=564896760 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(316, 29)
+connects_to = "WaterworksBelowPipe"
+rule = "Pulleys & AbilitySoulBond"
+
+[node name="WaterworksBeforePipe" parent="." unique_id=1113090722 instance=ExtResource("1_ak1o5")]
+color = Color(1, 0.49803922, 1, 0.41960785)
+polygon = PackedVector2Array(221, 80, 221, 89, 257, 125, 283, 125, 283, 117, 307, 94, 307, 88, 299, 88, 295, 82, 318, 82, 324, 75, 329, 75, 329, 57, 323, 63, 317, 63, 317, 70, 311, 70, 311, 75, 305, 75, 300, 70, 282, 70, 282, 88, 288, 88, 293, 95, 299, 95, 282, 112, 263, 111, 259, 106, 245, 106, 239, 98, 239, 94, 246, 94, 246, 89, 257, 89, 257, 95, 266, 95, 266, 80)
+
+[node name="WaterworksTunnelsGate" parent="WaterworksBeforePipe" unique_id=1979497875 instance=ExtResource("10_cjqmw")]
+position = Vector2(252, 77)
+event_name = "WaterworksTunnelsGate"
+rule = "True"
+
+[node name="ToWaterworksBeforeBlockade" parent="WaterworksBeforePipe" unique_id=1863603387 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0.49803922, 1, 1)
+position = Vector2(222, 84)
+rotation = 0.7853982
+texture = ExtResource("11_0k4sc")
+connects_to = "WaterworksBeforeBlockade"
+bidirectional = true
+rule = "WaterworksTunnelsGate"
+
+[node name="WaterworksBelowPipe" parent="." unique_id=1383823511 instance=ExtResource("1_ak1o5")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(328, 106, 328, 130, 336, 130, 341, 124, 341, 118, 353, 118, 359, 124, 365, 124, 376, 112, 384, 112, 384, 0, 347, 0, 347, 58, 335, 58, 335, 76, 341, 76, 347, 82, 347, 94, 360, 94, 371, 106, 377, 106, 372, 112, 359, 112, 354, 106)
+
+[node name="WaterworksWheelPipe" parent="WaterworksBelowPipe" unique_id=2068070676 instance=ExtResource("10_cjqmw")]
+position = Vector2(347, 107)
+event_name = "WaterworksWheelPipe"
+rule = "True"
+
+[node name="ToWaterworksBeforePipe" parent="WaterworksBelowPipe" unique_id=329544456 instance=ExtResource("2_bro33")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(311, 120)
+texture = ExtResource("11_0k4sc")
+connects_to = "WaterworksBeforePipe"
+bidirectional = true
+rule = "WaterworksWheelPipe"
