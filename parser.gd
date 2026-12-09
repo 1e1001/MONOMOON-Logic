@@ -117,6 +117,7 @@ func parse_ast(rule: String) -> AST:
 					_index += 1
 				stack.append(int("".join(s)))
 			_:
+				assert(_rule[_index] in ALPHABET, "Invalid syntax (unexpected char %s)" % _rule[_index])
 				var s := []
 				stack.append(Tokens.Word)
 				while _index < _rule.size() and _rule[_index] in ALPHABET:
