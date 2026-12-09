@@ -385,7 +385,7 @@ scale = Vector2(0.39120045, 0.38498265)
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsEastOfPotTop"
-rule = "Moles | (Grabbers & AbilityFrameLocking)"
+rule = "Moles | (Grabbers & (AbilityFrameLocking & Map))"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCatacombsEastOfPotLedge" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1380074093]
@@ -490,7 +490,7 @@ scale = Vector2(0.39120045, 0.37450987)
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsEastOfPotLedge"
-rule = "(Grabbers & (Moles | AbilityFrameLocking)) | AbilitySelfInfusion"
+rule = "(Grabbers & (Moles | (AbilityFrameLocking & Map))) | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CatacombsAltExitButton" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=2134326518 groups=["Events"]]
