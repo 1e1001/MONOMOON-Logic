@@ -1112,6 +1112,10 @@ rotation = 2.3561945
 connects_to = "GladeWestBreakableWallByDragon"
 rule = "AbilityDizzy & AbilityProgressiveRoll*3"
 
+[node name="GladeToCliffsInfusedRoll" parent="GladeWestBeforeBrazier" unique_id=1144898502 instance=ExtResource("5_wxaf2")]
+position = Vector2(32, -231)
+rule = "AbilitySelfInfusion & AbilityProgressiveRoll*3"
+
 [node name="GladeWestBrazier" parent="." unique_id=1926090929 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0, 0, 0.41960785)
 polygon = PackedVector2Array(162, -218, 175, -218, 176, -273, 162, -273, 151, -285, 151, -315, 146, -319, 146, -338, 142, -341, 96, -341, 96, -254, 157, -254, 162, -259)
