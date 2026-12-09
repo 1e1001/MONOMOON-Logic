@@ -88,12 +88,25 @@ func verify() -> bool:
 						push_error("Invalid Connects To (%s -> %s)" % [child.get_parent().name, child.connects_to])
 						_verified = false
 						continue
-					if parent.has_node("To" + child.get_parent().name):
-						push_error("Attempted to create bidirectional connection to regions that already have bidirectional connections (%s -> %s)" % [child.get_parent().name, child.connects_to])
+					
+					var b = false
+					for c in parent.get_children():
+						if c is Connection and c.connects_to == child.get_parent().name:
+							b = true
+					if b:
+						push_error("Attempted bidirectional connection with existing connections (%s -> %s)" % [child.get_parent().name, child.connects_to])
 						_verified = false
 						continue
+					
 					var sibling = child.duplicate()
-					sibling.name = "To" + child.get_parent().name
+					var n = "To" + child.get_parent().name
+					if parent.has_node(n):
+						var i = 1
+						while parent.has_node("To%s%d" % [child.get_parent().name, i]):
+							i += 1
+						n = "To%s%d" % [child.get_parent().name, i]
+						prints("NOTICE: Bidirectional connection using numbered node name", n)
+					sibling.name = n
 					sibling.bidirectional = false
 					sibling.connects_to = child.get_parent().name
 					parent.add_child(sibling)
