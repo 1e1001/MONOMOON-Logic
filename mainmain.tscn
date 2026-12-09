@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://d4a3x53lwo3h1" path="res://regions/coast.tscn" id="10_wgwrf"]
 [ext_resource type="PackedScene" uid="uid://b0t8iapt3gynv" path="res://regions/lab.tscn" id="11_o4lsl"]
 [ext_resource type="PackedScene" uid="uid://dq71fbkbws6wm" path="res://regions/catacombs.tscn" id="12_ssnfm"]
+[ext_resource type="PackedScene" uid="uid://8vg4as77s7vi" path="res://regions/tundra.tscn" id="13_iaru6"]
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
@@ -53,4 +54,7 @@ metadata/_edit_lock_ = true
 [node name="Lab" parent="Subregions" index="8" unique_id=811670983 instance=ExtResource("11_o4lsl")]
 
 [node name="Catacombs" parent="Subregions" index="9" unique_id=502420581 instance=ExtResource("12_ssnfm")]
+metadata/_edit_lock_ = true
+
+[node name="Tundra" parent="Subregions" index="10" unique_id=1341415115 instance=ExtResource("13_iaru6")]
 metadata/_edit_lock_ = true
