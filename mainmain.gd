@@ -114,7 +114,7 @@ func verify() -> bool:
 				if child.rule.strip_edges().is_empty():
 					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
 					child.rule = "False"
-				if child.rule.strip_edges() == "False":
+				if child.rule.strip_edges() == "False" and not child.todo:
 					push_error("%s: False rule" % child.get_path())
 					_verified = false
 	
