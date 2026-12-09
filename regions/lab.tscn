@@ -16,12 +16,6 @@
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_5bk5u"]
 [ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="15_jampu"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_4ulee"]
-line_spacing = 0.0
-font_size = 3
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
 [node name="Lab" type="Node2D" unique_id=811670983]
 metadata/_edit_lock_ = true
 
@@ -363,16 +357,6 @@ bidirectional = true
 rule = "LabLiftButton1 & LabLiftButton2"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Label" type="Label" parent="LabCatacombsPath" unique_id=2052880492]
-offset_top = -27.0
-offset_right = 45.0
-offset_bottom = -4.0
-text = "TODO:  Lab->Catacombs is free
-             Catacombs->Lab needs
-             Sliding Blocks and the
-             button below here"
-label_settings = SubResource("LabelSettings_4ulee")
-
 [node name="ToLabMoonCratePath" type="Sprite2D" parent="LabCatacombsPath" unique_id=265449380]
 z_index = 1
 position = Vector2(-70.000015, 76.00001)
@@ -380,6 +364,17 @@ rotation = -4.7242026
 texture = ExtResource("7_bfjdx")
 script = ExtResource("8_5s1nb")
 connects_to = "LabMoonCratePath"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ToCatacombsLabShortcut" type="Sprite2D" parent="LabCatacombsPath" unique_id=1488016214]
+z_index = 1
+position = Vector2(25.000004, -18.999985)
+rotation = -6.285764
+scale = Vector2(0.37832642, 0.2771403)
+texture = ExtResource("7_bfjdx")
+script = ExtResource("8_5s1nb")
+connects_to = "CatacombsLabShortcut"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 

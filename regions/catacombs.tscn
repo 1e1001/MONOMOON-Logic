@@ -600,7 +600,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 [node name="CatacombsLabShortcut" type="Polygon2D" parent="." unique_id=212270821 groups=["Regions"]]
 position = Vector2(-367, -92)
 color = Color(0.0875187, 0.02952937, 1, 0.41960785)
-polygon = PackedVector2Array(2565, 609, 2565, 633, 2600, 633, 2600, 645, 2588, 645, 2588, 657, 2612, 657, 2612, 669, 2577, 669, 2552, 669, 2552, 675, 2546, 675, 2546, 669, 2539, 669, 2539, 633, 2521, 633, 2521, 626, 2539, 626, 2539, 609)
+polygon = PackedVector2Array(2565, 609, 2565, 633, 2600, 633, 2600, 645, 2588, 645, 2588, 657, 2612, 657, 2612, 669, 2577, 669, 2552, 669, 2552, 675, 2546, 675, 2546, 669, 2539, 669, 2539, 633, 2539, 626, 2539, 609)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -638,14 +638,16 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="TodoLabel" type="Label" parent="CatacombsLabShortcut" unique_id=332661126]
-offset_left = 2522.0
-offset_top = 617.0
-offset_right = 2637.4167
-offset_bottom = 668.8961
-scale = Vector2(0.33184147, 0.3010109)
-text = "TODO: connect to lab"
-autowrap_mode = 2
+[node name="ToLabCatacombsPath" type="Sprite2D" parent="CatacombsLabShortcut" unique_id=2063372242]
+z_index = 1
+position = Vector2(2538.0002, 630.99994)
+rotation = -3.1529028
+scale = Vector2(0.37054425, 0.28471002)
+texture = ExtResource("5_ureep")
+script = ExtResource("6_x15s0")
+connects_to = "LabCatacombsPath"
+rule = "CatacombsLabShortcutButton & SlidingTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CatacombsAboveRitualBedLower" type="Polygon2D" parent="." unique_id=1312855315 groups=["Regions"]]
 position = Vector2(-207, 160)
