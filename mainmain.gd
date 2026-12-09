@@ -1,6 +1,7 @@
 class_name Main extends Control
 
 const Item = preload("res://_items.gd").Item
+const DEBUG = false
 
 var used_rule_ids: Dictionary[int, Node] = {}
 static var parser := Parser.new()
@@ -20,6 +21,10 @@ func compress_rule(rule: String) -> Array[String]:
 	var ast = parser.parse_ast(rule)
 	return _parse_rule(ast)
 
+func debug(...msg: Array):
+	if DEBUG:
+		print(" ".join(msg))
+
 func verify() -> bool:
 	var _verified := true
 	
@@ -31,6 +36,8 @@ func verify() -> bool:
 		else:
 			subregions.append(node.name)
 	
+	debug("Detected", subregions.size(), "regions")
+	
 	var events = []
 	for node: Event in get_tree().get_nodes_in_group(&"Events"):
 		var n = node.event_name if node.event_name else node.name
@@ -40,6 +47,8 @@ func verify() -> bool:
 		else:
 			events.append(n)
 	
+	debug("Detected", events.size(), "events")
+	
 	var connections = []
 	
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
@@ -47,6 +56,7 @@ func verify() -> bool:
 			if child is LogicalBase:
 				if child.todo:
 					push_error("TODO: %s" % child.get_path())
+					continue
 				
 				if child.rule.strip_edges().is_empty():
 					push_error("Invalid rule syntax: %s" % child.get_path())
@@ -55,16 +65,20 @@ func verify() -> bool:
 				
 				parser.current_node = child
 				var items = compress_rule(child.rule)
+				debug(child.get_path(), "Rule:", items)
 				if not items.is_empty():
 					for i in items:
 						if i in Item: continue
 						if i in events: continue
 						push_error("%s: Unknown item or event '%s'" % [child.get_path(), i])
 						_verified = false
+				if child.rule.strip_edges().is_empty():
+					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
+					child.rule = "False"
+				if child.rule.strip_edges() == "False" and not child.todo:
+					push_error("%s: False rule" % child.get_path())
+					_verified = false
 			if child is Connection:
-				if child.skip_verify:
-					push_warning("%s: Skipping verification" % child.get_path())
-					continue
 				if child.connects_to == null or child.connects_to == '':
 					push_error("%s: Connection is null" % child.get_path())
 					_verified = false
@@ -108,12 +122,6 @@ func verify() -> bool:
 					sibling.connects_to = child.get_parent().name
 					parent.add_child(sibling)
 					prints("Created bidirectional connection %s -> %s" % [parent.name, sibling.connects_to])
-				if child.rule.strip_edges().is_empty():
-					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
-					child.rule = "False"
-				if child.rule.strip_edges() == "False" and not child.todo:
-					push_error("%s: False rule" % child.get_path())
-					_verified = false
 	
 	return _verified
 

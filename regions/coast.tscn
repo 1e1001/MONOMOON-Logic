@@ -864,7 +864,6 @@ rule = "True"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(150, 514)
 connects_to = "SeaCavePillars"
-skip_verify = true
 rule = "False & SeaCaveBottomPillarWall & Pulleys & SeaCaveElevatorButton & AbilitySoulBond"
 todo = true
 
@@ -883,7 +882,6 @@ self_modulate = Color(1, 0.7490196, 0, 1)
 position = Vector2(269, 540)
 connects_to = "SeaCaveEyeRoom"
 bidirectional = true
-skip_verify = true
 todo = true
 
 [node name="Label" type="Label" parent="SeaCavePillars/ToSeaCaveEyeRoom" unique_id=1456782244]

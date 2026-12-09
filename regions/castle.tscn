@@ -90,7 +90,7 @@ rule = "CliffsPainting"
 [node name="PaintingTundra" parent="CastlePaintings" unique_id=2037172257 instance=ExtResource("8_hdk6o")]
 position = Vector2(-8, -39)
 texture = ExtResource("9_t2p8e")
-skip_verify = true
+todo = true
 
 [node name="ToCoastOutside" parent="CastlePaintings" unique_id=1056464332 instance=ExtResource("8_hdk6o")]
 position = Vector2(10, -39)
@@ -101,7 +101,7 @@ rule = "CoastPainting"
 [node name="PaintingSwamp" parent="CastlePaintings" unique_id=2014143465 instance=ExtResource("8_hdk6o")]
 position = Vector2(28, -39)
 texture = ExtResource("9_t2p8e")
-skip_verify = true
+todo = true
 
 [node name="ToLabPaintingRoom" parent="CastlePaintings" unique_id=1786964579 instance=ExtResource("8_hdk6o")]
 position = Vector2(175, -39)
@@ -119,12 +119,11 @@ rule = "UnlockCatacombsPainting"
 [node name="PaintingForest" parent="CastlePaintings" unique_id=548818520 instance=ExtResource("8_hdk6o")]
 position = Vector2(195, -39)
 texture = ExtResource("9_t2p8e")
-skip_verify = true
 
 [node name="PaintingCity" parent="CastlePaintings" unique_id=86574732 instance=ExtResource("8_hdk6o")]
 position = Vector2(232, -39)
 texture = ExtResource("9_t2p8e")
-skip_verify = true
+todo = true
 
 [node name="ToCastleEast" parent="CastlePaintings" unique_id=100572095 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
