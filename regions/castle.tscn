@@ -92,20 +92,22 @@ position = Vector2(-8, -39)
 texture = ExtResource("9_t2p8e")
 skip_verify = true
 
-[node name="PaintingCoast" parent="CastlePaintings" unique_id=1056464332 instance=ExtResource("8_hdk6o")]
+[node name="ToCoastOutside" parent="CastlePaintings" unique_id=1056464332 instance=ExtResource("8_hdk6o")]
 position = Vector2(10, -39)
 texture = ExtResource("9_t2p8e")
-skip_verify = true
+connects_to = "CoastOutside"
+rule = "CoastPainting"
 
 [node name="PaintingSwamp" parent="CastlePaintings" unique_id=2014143465 instance=ExtResource("8_hdk6o")]
 position = Vector2(28, -39)
 texture = ExtResource("9_t2p8e")
 skip_verify = true
 
-[node name="PaintingLab" parent="CastlePaintings" unique_id=1786964579 instance=ExtResource("8_hdk6o")]
+[node name="ToLabPaintingRoom" parent="CastlePaintings" unique_id=1786964579 instance=ExtResource("8_hdk6o")]
 position = Vector2(175, -39)
 texture = ExtResource("9_t2p8e")
-skip_verify = true
+connects_to = "LabPaintingRoom"
+rule = "LabPaintingCompleteA | LabPaintingCompleteB"
 
 [node name="PaintingCatacombs" parent="CastlePaintings" unique_id=1627305273 instance=ExtResource("8_hdk6o")]
 position = Vector2(214, -39)
