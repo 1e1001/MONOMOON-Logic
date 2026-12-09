@@ -12,6 +12,7 @@
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="9_u61jm"]
 [ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="11_8t4ic"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="12_t4v4b"]
+[ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="13_ureep"]
 
 [node name="Catacombs" type="Node2D" unique_id=994604743]
 
@@ -39,7 +40,6 @@ position = Vector2(2867, 685)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "ButtonNearReaper"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -125,7 +125,6 @@ position = Vector2(2794.0002, 653.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "GearWestOfReaper"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -141,7 +140,6 @@ position = Vector2(2727, 570.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsDenShortcutButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -220,7 +218,6 @@ position = Vector2(2611.0002, 580.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsSouthOfEntranceButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -272,7 +269,6 @@ position = Vector2(2617, 510.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsEntranceSecretButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -355,7 +351,6 @@ position = Vector2(2589.0002, 570.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsGrabberButtonRoomButton"
 rule = "Grabbers"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -422,7 +417,6 @@ position = Vector2(2571, 557.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsPotButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -460,7 +454,6 @@ position = Vector2(2553, 548.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsPot"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -498,7 +491,6 @@ position = Vector2(2638.75, 539.25)
 scale = Vector2(0.5208333, 0.5208333)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsAltExitButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -582,7 +574,6 @@ position = Vector2(2596, 619)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "Catacombs20;10Gear"
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -610,7 +601,6 @@ position = Vector2(2549, 678.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsLabShortcutButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -709,7 +699,6 @@ position = Vector2(2730, 557)
 scale = Vector2(-0.3, 0.3)
 texture = ExtResource("11_8t4ic")
 script = ExtResource("9_u61jm")
-event_name = "RollToOrb18;8B"
 rule = "AbilityProgressiveRoll
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -746,7 +735,6 @@ position = Vector2(2592.95, 545.2813)
 scale = Vector2(-0.3, 0.3)
 texture = ExtResource("11_8t4ic")
 script = ExtResource("9_u61jm")
-event_name = "RollToOrb18;8A"
 rule = "AbilityProgressiveRoll
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -860,7 +848,6 @@ position = Vector2(2640, 537.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsAboveRitualBedUpperLeftButton"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -870,7 +857,6 @@ position = Vector2(2750, 519.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsAboveRitualBedUpperLeftEastButton"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -887,7 +873,6 @@ position = Vector2(2587, 517.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsVerticalCorridorSlidingTileButton"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -939,7 +924,6 @@ position = Vector2(2680, 551)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsGrabberPrisonButton"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -974,7 +958,6 @@ position = Vector2(2702, 555)
 scale = Vector2(-0.3, 0.3)
 texture = ExtResource("11_8t4ic")
 script = ExtResource("9_u61jm")
-event_name = "RollToOrb18;8C"
 rule = "AbilityProgressiveRoll
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -991,7 +974,6 @@ position = Vector2(2771, 527.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsGrabberPrisonExitButton"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -1020,7 +1002,6 @@ position = Vector2(2748, 527.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsAboveCityEntranceShortcutButton"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -1081,7 +1062,7 @@ connects_to = "CatacombsCityEntranceAndRitualRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="YellowOrb18;8" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=1057823124]
+[node name="GreenOrb23;7" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=1057823124]
 position = Vector2(2655, 548)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_gp06o")
@@ -1214,7 +1195,6 @@ position = Vector2(2602.0002, 555.00006)
 scale = Vector2(1.0000038, 1.0499986)
 texture = ExtResource("12_t4v4b")
 script = ExtResource("9_u61jm")
-event_name = "UnlockCatacombsPainting"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -1224,7 +1204,6 @@ position = Vector2(2479, 554.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "RitualBedChest"
 rule = "AbilitySleep & PageChestRitualBed"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -1245,7 +1224,6 @@ position = Vector2(2216.0002, 551.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "WestOfRitualBedButton"
 rule = "AbilityProgressiveRoll*2"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -1273,7 +1251,6 @@ position = Vector2(2885, 489.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsSlopeRoomButton"
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -1283,7 +1260,6 @@ position = Vector2(2828, 509)
 scale = Vector2(-0.3, 0.3)
 texture = ExtResource("11_8t4ic")
 script = ExtResource("9_u61jm")
-event_name = "RollToOrb18;8D"
 rule = "AbilityProgressiveRoll
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
@@ -1360,13 +1336,13 @@ connects_to = "CatacombsPulleySmashRoom"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="GreenOrb26;8" type="Sprite2D" parent="CatacombsCrystalTilesRoom" unique_id=51412593]
+[node name="CatacombsQuill25;8" type="Sprite2D" parent="CatacombsCrystalTilesRoom" unique_id=51412593]
 position = Vector2(2766, 476)
 scale = Vector2(0.5, 0.5)
-texture = ExtResource("7_gp06o")
+texture = ExtResource("13_ureep")
 script = ExtResource("4_t4v4b")
-location_name = "Catacombs Green Orb (26,8)"
-location_id = 3100
+location_name = "Catacombs Quill (25,8)"
+location_id = 2011
 rule = "CatacombsCrystalTilesRoomButton"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
@@ -1375,7 +1351,6 @@ position = Vector2(2828, 452.99994)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-event_name = "CatacombsCrystalTilesRoomButton"
 rule = "(CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles & YellowCrystalTiles))
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
