@@ -1217,7 +1217,7 @@ rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="RitualBed" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=971030730 groups=["Events"]]
+[node name="RitualBedChest" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=971030730 groups=["Events"]]
 position = Vector2(2479, 554.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
@@ -1238,7 +1238,7 @@ connects_to = "CatacombsWestOfRitualBed"
 rule = "SlidingTiles & WestOfRitualBedButton & AbilityProgressiveRoll*2"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="RitualBed2" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=2093384684 groups=["Events"]]
+[node name="WestOfRitualBedButton" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=2093384684 groups=["Events"]]
 position = Vector2(2216.0002, 551.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
