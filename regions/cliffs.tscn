@@ -303,6 +303,7 @@ texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
 location_name = "Cliffs Telescope"
 location_id = 6003
+rule = "CliffsBlock1ButtonAndBlock & CliffsBlock2ToPower & CliffsBlock3ToPower & CliffsBlocks45ToPower"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToCliffsBlockShuffle" type="Sprite2D" parent="CliffsObservatory" unique_id=1903681490]
