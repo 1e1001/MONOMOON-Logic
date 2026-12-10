@@ -12,7 +12,16 @@
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="9_u61jm"]
 [ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="11_8t4ic"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="12_t4v4b"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="12_u61jm"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="13_ureep"]
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="15_m42q7"]
+[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="16_qcnr4"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="17_q8lbj"]
+[ext_resource type="Texture2D" uid="uid://bmcd7vqm6ei0c" path="res://fire-pillar.png" id="18_m42q7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qcnr4"]
+atlas = ExtResource("18_m42q7")
+region = Rect2(6, 0, 6, 0)
 
 [node name="Catacombs" type="Node2D" unique_id=994604743]
 
@@ -1091,7 +1100,7 @@ connects_to = "CatacombsCityEntranceAndRitualRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsAbyssEntrance" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=1921231964]
+[node name="ToCatacombsDeepEntrance" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=1921231964]
 z_index = 1
 position = Vector2(2613.0002, 547)
 rotation = 1.5689344
@@ -1099,7 +1108,7 @@ scale = Vector2(0.49481812, 0.49481812)
 skew = -7.390976e-05
 texture = ExtResource("7_mufsp")
 script = ExtResource("6_x15s0")
-connects_to = "CatacombsAbyssEntrance"
+connects_to = "CatacombsDeepEntrance"
 bidirectional = true
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
@@ -1146,22 +1155,20 @@ bidirectional = true
 rule = "(SlidingTiles & WestOfRitualBedButton) | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CatacombsAbyssEntrance" type="Polygon2D" parent="." unique_id=625526721 groups=["Regions"]]
+[node name="CatacombsDeepEntrance" type="Polygon2D" parent="." unique_id=625526721 groups=["Regions"]]
 position = Vector2(-467, 259)
 color = Color(0, 0.47192228, 0.92665327, 0.28235295)
 polygon = PackedVector2Array(2634, 491, 2646, 491, 2646, 509, 2652, 515, 2652, 522, 2647, 522, 2647, 528, 2658, 539, 2664, 539, 2694, 569, 2713, 588, 2700, 588, 2694, 582, 2666, 553, 2640, 527, 2634, 527, 2634, 511)
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="TodoLabel" type="Label" parent="CatacombsAbyssEntrance" unique_id=379360664]
-offset_left = 2666.0
-offset_top = 573.0
-offset_right = 2798.5938
-offset_bottom = 648.0
-scale = Vector2(0.33184147, 0.3010109)
-text = "TODO:
-connect to abyss"
-autowrap_mode = 2
+[node name="ToDeepCatacombsFoyer" parent="CatacombsDeepEntrance" unique_id=1020294716 instance=ExtResource("12_u61jm")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(2730, 581)
+texture = ExtResource("7_mufsp")
+connects_to = "DeepCatacombsFoyer"
+bidirectional = true
+rule = "WestOfRitualBedButton & SlidingTiles"
 
 [node name="CatacombsCityEntranceAndRitualRoom" type="Polygon2D" parent="." unique_id=723195089 groups=["Regions"]]
 position = Vector2(-20, 214)
@@ -1220,6 +1227,7 @@ rule = "SlidingTiles & WestOfRitualBedButton & AbilityProgressiveRoll*2"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="WestOfRitualBedButton" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=2093384684 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2216.0002, 551.00006)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
@@ -1354,3 +1362,90 @@ script = ExtResource("9_u61jm")
 rule = "(CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles & YellowCrystalTiles))
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="DeepCatacombsFoyer" parent="." unique_id=1025167529 instance=ExtResource("15_m42q7")]
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(2285, 847, 2317, 847, 2317, 853, 2341, 853, 2341, 840, 2329, 827, 2285, 827)
+
+[node name="ToDeepCatacombsLaserStart" parent="DeepCatacombsFoyer" unique_id=423924449 instance=ExtResource("12_u61jm")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(2318, 826)
+rotation = -1.5707964
+connects_to = "DeepCatacombsLaserStart"
+rule = "WestOfRitualBedButton & SlidingTiles & AbilityProgressiveRoll*2"
+
+[node name="ToDeepCatacombsLobby" parent="DeepCatacombsFoyer" unique_id=2105944321 instance=ExtResource("12_u61jm")]
+modulate = Color(0.49803922, 0, 0.7490196, 1)
+position = Vector2(2345, 847)
+texture = ExtResource("7_mufsp")
+connects_to = "DeepCatacombsLobby"
+bidirectional = true
+rule = "SlidingTiles"
+
+[node name="DeepCatacombsLaserStart" parent="." unique_id=1681248391 instance=ExtResource("15_m42q7")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(2305, 798, 2305, 827, 2329, 827, 2329, 823, 2419, 823, 2431, 834, 2515, 834, 2515, 805, 2509, 798)
+
+[node name="Checkpoint20;6" parent="DeepCatacombsLaserStart" unique_id=1991404265 instance=ExtResource("16_qcnr4")]
+position = Vector2(2357, 814)
+texture = ExtResource("3_8t4ic")
+location_name = "Deep Catacombs Checkpoint (20,6)"
+location_id = 10089
+rule = "True"
+
+[node name="DeepCatacombsUnblockLaser" parent="DeepCatacombsLaserStart" unique_id=660489408 instance=ExtResource("17_q8lbj")]
+position = Vector2(2456, 812)
+rule = "SlidingTiles"
+
+[node name="DeepCatacombsLobby" parent="." unique_id=1849130109 instance=ExtResource("15_m42q7")]
+color = Color(0.49803922, 0, 0.7490196, 0.41960785)
+polygon = PackedVector2Array(2167, 948, 2221, 948, 2269, 900, 2293, 900, 2305, 912, 2330, 912, 2341, 900, 2366, 900, 2389, 876, 2396, 876, 2396, 858, 2378, 840, 2342, 840, 2377, 876, 2353, 876, 2341, 864, 2185, 864, 2167, 883)
+
+[node name="Checkpoint19;4" parent="DeepCatacombsLobby" unique_id=1432086148 instance=ExtResource("16_qcnr4")]
+position = Vector2(2215, 934)
+texture = ExtResource("3_8t4ic")
+location_name = "Deep Catacombs Checkpoint (19,4)"
+location_id = 10090
+rule = "True"
+
+[node name="ToDeepCatacombsLaserEnd" parent="DeepCatacombsLobby" unique_id=86468524 instance=ExtResource("12_u61jm")]
+modulate = Color(0.24705882, 1, 0, 1)
+position = Vector2(2179, 949)
+rotation = 1.5707964
+connects_to = "DeepCatacombsLaserEnd"
+rule = "True"
+
+[node name="DeepCatacombsLaserEnd" parent="." unique_id=946119629 instance=ExtResource("15_m42q7")]
+color = Color(0.24705882, 1, 0, 0.41960785)
+polygon = PackedVector2Array(2063, 954, 2063, 973, 2131, 973, 2143, 985, 2395, 984, 2395, 930, 2299, 930, 2299, 960, 2210, 960, 2203, 953, 2203, 948, 2167, 948, 2167, 960, 2173, 960, 2184, 972, 2155, 972, 2132, 948, 2132, 930, 2077, 930, 2077, 948, 2071, 954)
+
+[node name="DeepCatacombsLaserWall" parent="DeepCatacombsLaserEnd" unique_id=461126969 instance=ExtResource("17_q8lbj")]
+position = Vector2(2104, 957)
+rule = "DeepCatacombsUnblockLaser & SlidingTiles & AbilityProgressiveRoll*3"
+
+[node name="ToDeepCatacombsLobby" parent="DeepCatacombsLaserEnd" unique_id=1922800488 instance=ExtResource("12_u61jm")]
+modulate = Color(0.49803922, 0, 0.7490196, 1)
+position = Vector2(2196, 962)
+rotation = -1.5707964
+connects_to = "DeepCatacombsLobby"
+rule = "Pulleys"
+
+[node name="ToDeepCatacombsCrimsonFlame" parent="DeepCatacombsLaserEnd" unique_id=1050581013 instance=ExtResource("12_u61jm")]
+modulate = Color(0.49803922, 0, 0.24705882, 1)
+position = Vector2(2049, 963)
+rotation = 3.1415927
+texture = ExtResource("7_mufsp")
+connects_to = "DeepCatacombsCrimsonFlame"
+bidirectional = true
+rule = "DeepCatacombsLaserWall"
+
+[node name="DeepCatacombsCrimsonFlame" parent="." unique_id=1069173566 instance=ExtResource("15_m42q7")]
+color = Color(0.49803922, 0, 0.24705882, 0.41960785)
+polygon = PackedVector2Array(1926, 936, 1926, 979, 2036, 979, 2036, 937, 2029, 930, 1933, 930)
+
+[node name="Activate Braziers" parent="DeepCatacombsCrimsonFlame" unique_id=289389376 instance=ExtResource("16_qcnr4")]
+position = Vector2(1981, 963)
+texture = SubResource("AtlasTexture_qcnr4")
+location_name = "Activate Braziers"
+location_id = 8003
+rule = "True"
