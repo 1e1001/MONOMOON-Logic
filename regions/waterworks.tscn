@@ -107,7 +107,7 @@ polygon = PackedVector2Array(1117, 480, 1117, 504, 1069.1993, 504.00003, 1027, 5
 [node name="Checkpoint9;11" parent="WaterworksEntrance" unique_id=1991404265 instance=ExtResource("5_0k4sc")]
 position = Vector2(1033, 495)
 texture = ExtResource("6_gmov3")
-location_name = "Checkpoint (9,11)"
+location_name = "Waterworks Checkpoint (9,11)"
 location_id = 10012
 rule = "True"
 
@@ -173,7 +173,6 @@ rule = "AbilityProgressiveRoll*3"
 
 [node name="WaterworksControlsTop" parent="WaterworksTank" unique_id=660489408 instance=ExtResource("10_cjqmw")]
 position = Vector2(-30, -3)
-event_name = "WaterworksControlsTop"
 rule = "PipeLevers"
 
 [node name="ToWaterworksEntrance" parent="WaterworksTank" unique_id=1994082959 instance=ExtResource("2_bro33")]
@@ -214,7 +213,6 @@ polygon = PackedVector2Array(-132, 64, -132, 76, -119, 76, -119, 64)
 [node name="WaterworksBottomLeftSwitch" parent="WaterworksBottomLeftSwitch" unique_id=1665799418 instance=ExtResource("10_cjqmw")]
 position = Vector2(-127, 70)
 scale = Vector2(0.25, 0.25)
-event_name = "WaterworksBottomLeftSwitch"
 rule = "PipeLevers"
 
 [node name="WaterworksBeforeBlockade" parent="." unique_id=1544550544 instance=ExtResource("1_ak1o5")]
@@ -224,7 +222,7 @@ polygon = PackedVector2Array(125, 28, 136, 40, 125, 40, 125, 53, 137, 64, 125, 6
 [node name="Checkpoint12;9" parent="WaterworksBeforeBlockade" unique_id=640079969 instance=ExtResource("5_0k4sc")]
 position = Vector2(192, 67)
 texture = ExtResource("6_gmov3")
-location_name = "Checkpoint (12,9)"
+location_name = "Waterworks Checkpoint (12,9)"
 location_id = 10027
 rule = "True"
 
@@ -271,7 +269,6 @@ polygon = PackedVector2Array(-13, 46, -13, 59, 5, 59, 5, 52, 17, 52, 23, 58, 29,
 
 [node name="WaterworksAlcoveSwitchAccess" parent="WaterworksSwitchAlcove" unique_id=1365068765 instance=ExtResource("10_cjqmw")]
 position = Vector2(84, 11)
-event_name = "WaterworksAlcoveSwitchAccess"
 rule = "True"
 
 [node name="ToWaterworksBlockade" parent="WaterworksSwitchAlcove" unique_id=938060469 instance=ExtResource("2_bro33")]
@@ -288,13 +285,11 @@ polygon = PackedVector2Array(-97, 53, -103, 46, -121, 46, -121, 22, -26, 22, -26
 [node name="WaterworksControlsBottom" parent="WaterworksBelowTank" unique_id=1996171970 instance=ExtResource("10_cjqmw")]
 position = Vector2(-30, 23)
 scale = Vector2(0.5, 0.5)
-event_name = "WaterworksControlsBottom"
 rule = "PipeLevers"
 
 [node name="WaterworksBlockadePulleyButton" parent="WaterworksBelowTank" unique_id=1947707935 instance=ExtResource("10_cjqmw")]
 position = Vector2(-80, 47)
 scale = Vector2(0.5, 0.5)
-event_name = "WaterworksBlockadePulleyButton"
 rule = "True"
 
 [node name="ToWaterworksBlockade" parent="WaterworksBelowTank" unique_id=1999226040 instance=ExtResource("2_bro33")]
@@ -316,7 +311,7 @@ polygon = PackedVector2Array(-134, 124, -134, 143, 72, 143, 72, 136, 77, 136, 84
 [node name="Checkpoint10;8" parent="WaterworksLowerCheckpoint" unique_id=1676244758 instance=ExtResource("5_0k4sc")]
 position = Vector2(-61, 133)
 texture = ExtResource("6_gmov3")
-location_name = "Checkpoint (10,8)"
+location_name = "Waterworks Checkpoint (10,8)"
 location_id = 10013
 rule = "True"
 
@@ -366,7 +361,6 @@ rule = "Pulleys & AbilitySoulBond & ( WaterworksControlsBottom | (WaterworksCont
 
 [node name="WaterworksAlcoveAccess" parent="WaterworksAlcoveOrb" unique_id=1072416305 instance=ExtResource("10_cjqmw")]
 position = Vector2(-98, 84)
-event_name = "WaterworksAlcoveAccess"
 rule = "True"
 
 [node name="ToWaterworksLowerCheckpoint" parent="WaterworksAlcoveOrb" unique_id=1856185736 instance=ExtResource("2_bro33")]
@@ -426,7 +420,7 @@ polygon = PackedVector2Array(210, -76, 210, -67, 220, -67, 220, -61, 209, -50, 1
 [node name="Checkpoint12;11" parent="WaterworksTunnels" unique_id=1396776306 instance=ExtResource("5_0k4sc")]
 position = Vector2(233, -72)
 texture = ExtResource("6_gmov3")
-location_name = "Checkpoint (12,11)"
+location_name = "Waterworks Checkpoint (12,11)"
 location_id = 10076
 rule = "True"
 
@@ -439,7 +433,6 @@ rule = "BoxCrabs"
 
 [node name="WaterworksTunnelButton" parent="WaterworksTunnels" unique_id=199595393 instance=ExtResource("10_cjqmw")]
 position = Vector2(217, -78)
-event_name = "WaterworksTunnelButton"
 rule = "True"
 
 [node name="ToWaterworksBoxCorridor" parent="WaterworksTunnels" unique_id=522253336 instance=ExtResource("2_bro33")]
@@ -477,7 +470,6 @@ polygon = PackedVector2Array(221, 80, 221, 89, 257, 125, 283, 125, 283, 117, 307
 
 [node name="WaterworksTunnelsGate" parent="WaterworksBeforePipe" unique_id=1979497875 instance=ExtResource("10_cjqmw")]
 position = Vector2(252, 77)
-event_name = "WaterworksTunnelsGate"
 rule = "True"
 
 [node name="ToWaterworksBeforeBlockade" parent="WaterworksBeforePipe" unique_id=1863603387 instance=ExtResource("2_bro33")]
@@ -495,7 +487,6 @@ polygon = PackedVector2Array(328, 106, 328, 130, 336, 130, 341, 124, 341, 118, 3
 
 [node name="WaterworksWheelPipe" parent="WaterworksBelowPipe" unique_id=2068070676 instance=ExtResource("10_cjqmw")]
 position = Vector2(347, 107)
-event_name = "WaterworksWheelPipe"
 rule = "True"
 
 [node name="ToWaterworksBeforePipe" parent="WaterworksBelowPipe" unique_id=329544456 instance=ExtResource("2_bro33")]

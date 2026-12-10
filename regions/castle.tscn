@@ -225,14 +225,14 @@ polygon = PackedVector2Array(1976, 223, 2024, 223, 2024, 143, 1746, 143, 1746, 1
 [node name="Checkpoint15;15" parent="CastleSpireBase" unique_id=1645514884 instance=ExtResource("2_qfb7g")]
 position = Vector2(1728.9999, 216.99998)
 texture = ExtResource("4_covp4")
-location_name = "Checkpoint (15,15)"
+location_name = "Castle Checkpoint (15,15)"
 location_id = 10056
 rule = "True"
 
 [node name="Checkpoint17;15" parent="CastleSpireBase" unique_id=1805323615 instance=ExtResource("2_qfb7g")]
 position = Vector2(1993, 217.00002)
 texture = ExtResource("4_covp4")
-location_name = "Checkpoint (17,15)"
+location_name = "Castle Checkpoint (17,15)"
 location_id = 10069
 rule = "True"
 
@@ -316,7 +316,7 @@ polygon = PackedVector2Array(1577, 151, 1592, 136, 1622, 136, 1632, 126, 1627, 1
 [node name="Checkpoint14;17" parent="GreenhouseBottom" unique_id=98151241 instance=ExtResource("2_qfb7g")]
 position = Vector2(1592.0001, 115.00001)
 texture = ExtResource("4_covp4")
-location_name = "Checkpoint (14,17)"
+location_name = "Castle Checkpoint (14,17)"
 location_id = 10070
 rule = "True"
 
@@ -349,7 +349,7 @@ polygon = PackedVector2Array(1488, 87, 1488, 79, 1477, 79, 1461, 60, 1445, 59, 1
 [node name="Checkpoint13;18" parent="GreenhouseTop" unique_id=1323996015 instance=ExtResource("2_qfb7g")]
 position = Vector2(1456, 51)
 texture = ExtResource("4_covp4")
-location_name = "Checkpoint (13,18)"
+location_name = "Castle Checkpoint (13,18)"
 location_id = 10071
 rule = "True"
 
@@ -437,7 +437,7 @@ polygon = PackedVector2Array(1757, 84, 1746, 85, 1726, 61, 1708, 60, 1707, 2, 17
 [node name="Checkpoint15;18" parent="CastleSpirePeakLeft" unique_id=1635832989 instance=ExtResource("2_qfb7g")]
 position = Vector2(1718, 47)
 texture = ExtResource("4_covp4")
-location_name = "Checkpoint (15,18)"
+location_name = "Castle Checkpoint (15,18)"
 location_id = 10086
 rule = "True"
 

@@ -54,7 +54,7 @@ rule = "True"
 [node name="Checkpoint8;4" parent="CoastEntrance" unique_id=1264403081 instance=ExtResource("4_r1g21")]
 position = Vector2(-301, 393)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (8,4)"
+location_name = "Coast Checkpoint (8,4)"
 location_id = 10033
 rule = "True"
 
@@ -93,7 +93,7 @@ rule = "True"
 [node name="Checkpoint5;4" parent="CoastFisher" unique_id=547249702 instance=ExtResource("4_r1g21")]
 position = Vector2(-674, 400)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (5,4)"
+location_name = "Coast Checkpoint (5,4)"
 location_id = 10043
 rule = "True"
 
@@ -466,7 +466,7 @@ polygon = PackedVector2Array(-1130, 275, -1136, 275, -1153, 257, -1160, 257, -11
 [node name="Checkpoint1;7" parent="CoastBelowBubbleLake" unique_id=124989734 instance=ExtResource("4_r1g21")]
 position = Vector2(-1107, 202)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (1,7)"
+location_name = "Coast Checkpoint (1,7)"
 location_id = 10047
 rule = "True"
 
@@ -532,7 +532,7 @@ polygon = PackedVector2Array(-930, 113, -943, 113, -967, 89, -1021, 89, -1026, 9
 [node name="Checkpoint2;9" parent="CoastAboveBubbleLake" unique_id=722041222 instance=ExtResource("4_r1g21")]
 position = Vector2(-1010, 77)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (2,9)"
+location_name = "Coast Checkpoint (2,9)"
 location_id = 10059
 rule = "True"
 

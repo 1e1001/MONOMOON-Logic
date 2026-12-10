@@ -48,7 +48,7 @@ position = Vector2(-172, 0)
 [node name="Checkpoint12;14" parent="START" unique_id=1991404265 instance=ExtResource("3_toh2j")]
 position = Vector2(-39.00005, -70.999985)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (12,14)"
+location_name = "Glade Checkpoint (12,14)"
 location_id = 10051
 rule = "True"
 
@@ -102,7 +102,7 @@ rule = "True"
 [node name="Checkpoint17;13" parent="GladeCastleEntrance" unique_id=1896929089 instance=ExtResource("3_toh2j")]
 position = Vector2(2018, 365)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (17,13)"
+location_name = "Glade Checkpoint (17,13)"
 location_id = 10001
 rule = "True"
 
@@ -452,7 +452,7 @@ polygon = PackedVector2Array(1580, 228, 1610, 228, 1610, 222, 1604, 216, 1604, 2
 [node name="Checkpoint13;16" parent="GladeWestBirdBench" unique_id=1471886900 instance=ExtResource("3_toh2j")]
 position = Vector2(1534, 185)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (13,16)"
+location_name = "Glade Checkpoint (13,16)"
 location_id = 10052
 rule = "True"
 
@@ -591,7 +591,7 @@ polygon = PackedVector2Array(1129, 282, 1129, 295, 1112, 295, 1112, 301, 1069, 3
 [node name="Checkpoint9;15" parent="GladeWestBelowRailing" unique_id=22517241 instance=ExtResource("3_toh2j")]
 position = Vector2(1023, 243)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (9,15)"
+location_name = "Glade Checkpoint (9,15)"
 location_id = 10107
 rule = "True"
 
@@ -667,7 +667,7 @@ polygon = PackedVector2Array(-319, -13, -319, 34, -288, 34, -281, 41, -197, 41, 
 [node name="Checkpoint10;13" parent="GladeWestElevatorBench" unique_id=1284274867 instance=ExtResource("3_toh2j")]
 position = Vector2(-125, 29)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (10,13)"
+location_name = "Glade Checkpoint (10,13)"
 location_id = 10011
 rule = "True"
 
@@ -705,7 +705,7 @@ uv = PackedVector2Array(-390, -57, -329, -57, -324, -52, -317, -52, -317, -20, -
 [node name="Checkpoint8;14" parent="GladeWestNearBlueOrb" unique_id=2112949054 instance=ExtResource("3_toh2j")]
 position = Vector2(-407, -28)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (8,14)"
+location_name = "Glade Checkpoint (8,14)"
 location_id = 10073
 rule = "True"
 
@@ -810,7 +810,7 @@ polygon = PackedVector2Array(-23, 64, -23, 77, -12, 77, 11, 99, -18, 99, -18, 10
 [node name="Checkpoint11;12" parent="GladeWestBelowStartMiddle" unique_id=2002253154 instance=ExtResource("3_toh2j")]
 position = Vector2(30, 87)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (11,12)"
+location_name = "Glade Checkpoint (11,12)"
 location_id = 10077
 rule = "True"
 
@@ -942,7 +942,7 @@ polygon = PackedVector2Array(-408, 166, -353, 166, -358, 161, -358, 155, -347, 1
 [node name="Checkpoint8;12" parent="GladeWestBeforeWaterworks" unique_id=881074491 instance=ExtResource("3_toh2j")]
 position = Vector2(-383, 112)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (8,12)"
+location_name = "Glade Checkpoint (8,12)"
 location_id = 10010
 rule = "True"
 
@@ -1008,7 +1008,7 @@ polygon = PackedVector2Array(-251, -242, -251, -230, -240, -230, -174, -163, -61
 [node name="Checkpoint10;16" parent="GladeWestTopElevator" unique_id=395299917 instance=ExtResource("3_toh2j")]
 position = Vector2(-131, -172)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (10,16)"
+location_name = "Glade Checkpoint (10,16)"
 location_id = 10050
 rule = "True"
 
@@ -1073,7 +1073,7 @@ rule = "True"
 [node name="Checkpoint12;17" parent="GladeWestBeforeBrazier" unique_id=876781374 instance=ExtResource("3_toh2j")]
 position = Vector2(91, -229)
 texture = ExtResource("4_jbh7q")
-location_name = "Checkpoint (12,17)"
+location_name = "Glade Checkpoint (12,17)"
 location_id = 10092
 rule = "True"
 
