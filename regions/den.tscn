@@ -392,7 +392,7 @@ texture = ExtResource("7_ec2un")
 script = ExtResource("4_p4xew")
 location_name = "Den Green Orb (22,10)"
 location_id = 3105
-todo = true
+rule = "GearWestOfReaper & CatacombsDenShortcutButton"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="DenMoleBouncePuzzle" type="Polygon2D" parent="." unique_id=304279448 groups=["Regions"]]

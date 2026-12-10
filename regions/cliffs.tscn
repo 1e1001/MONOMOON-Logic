@@ -48,6 +48,15 @@ connects_to = "CliffsIntro2"
 rule = "DirectionalBlocks"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
+[node name="ToTundraPainting" type="Sprite2D" parent="CliffsIntro1" unique_id=76613027]
+position = Vector2(526, 248)
+rotation = 1.5707964
+texture = ExtResource("7_wmnnp")
+script = ExtResource("8_gr5p3")
+connects_to = "TundraPainting"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="CliffsIntro2" type="Polygon2D" parent="." unique_id=1488929284 groups=["Regions"]]
 color = Color(0, 1, 0, 0.41960785)
 polygon = PackedVector2Array(794, 235, 787, 228, 781, 228, 781, 223, 774, 223, 774, 210, 781, 203, 800, 203, 800, 217, 794, 217, 799, 222, 805, 222, 810, 217, 810, 204, 818, 204, 824, 210, 841, 210, 847, 216, 853, 216, 853, 211, 866, 211, 866, 222, 890, 222, 896, 228, 896, 239, 913, 240, 913, 211, 937, 211, 937, 204, 956, 204, 956, 241, 942, 241, 942, 234, 932, 234, 932, 241, 920, 241, 920, 246, 926, 246, 926, 259, 900, 259, 900, 253, 894, 253, 894, 247, 888, 247, 888, 241, 859, 241, 853, 235)
@@ -91,7 +100,6 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 position = Vector2(898, 208)
 texture = ExtResource("9_c0hmg")
 script = ExtResource("10_latmx")
-event_name = "CliffsIntro2Button"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -108,7 +116,6 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 position = Vector2(859, 147)
 texture = ExtResource("9_c0hmg")
 script = ExtResource("10_latmx")
-event_name = "CliffsIntro3ButtonAndBlock"
 rule = "DirectionalBlocks"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -156,7 +163,6 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsBlock1ButtonAndBlock" parent="CliffsEastHubLower" unique_id=660489408 instance=ExtResource("2_708md")]
 position = Vector2(501, 148)
-event_name = "CliffsBlock1ButtonAndBlock"
 rule = "DirectionalBlocks"
 
 [node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsEastHubLower" unique_id=1555321568]
@@ -191,7 +197,6 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 position = Vector2(660, 140)
 texture = ExtResource("9_c0hmg")
 script = ExtResource("10_latmx")
-event_name = "CliffsEastHubUpperButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -233,12 +238,10 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsSkyDragonBlockMoved" parent="CliffsEastHubUpper" unique_id=1686181574 instance=ExtResource("2_708md")]
 position = Vector2(944, 108)
-event_name = "CliffsSkyDragonBlockMoved"
 rule = "CliffsBirdButton"
 
 [node name="CliffsBlock2ButtonAndBlock" parent="CliffsEastHubUpper" unique_id=90156699 instance=ExtResource("2_708md")]
 position = Vector2(619, 74)
-event_name = "CliffsBlock2ButtonAndBlock"
 rule = "DirectionalBlocks"
 
 [node name="ToGladeWestCliffsOutlook" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1052465471]
@@ -259,7 +262,6 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CliffsBirdButton" parent="CliffsBird" unique_id=1473447068 instance=ExtResource("2_708md")]
 position = Vector2(911, 17)
-event_name = "CliffsBirdButton"
 rule = "DirectionalBlocks & AbilityProgressiveRoll*2"
 
 [node name="AmuletRelic" type="Sprite2D" parent="CliffsBird" unique_id=1139712764]
@@ -301,6 +303,7 @@ texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
 location_name = "Cliffs Telescope"
 location_id = 6003
+rule = "CliffsBlock1ButtonAndBlock & CliffsBlock2ToPower & CliffsBlock3ToPower & CliffsBlocks45ToPower"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToCliffsBlockShuffle" type="Sprite2D" parent="CliffsObservatory" unique_id=1903681490]
@@ -334,7 +337,7 @@ bidirectional = true
 rule = "DirectionalBlocks & Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CliffsTelescope2" type="Sprite2D" parent="CliffsObservatory" unique_id=1231730555]
+[node name="CliffsBlueOrb" type="Sprite2D" parent="CliffsObservatory" unique_id=1231730555]
 position = Vector2(53, 146)
 texture = ExtResource("12_kyvoy")
 region_enabled = true
@@ -347,7 +350,6 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CliffsPainting" parent="CliffsObservatory" unique_id=807299379 instance=ExtResource("2_708md")]
 position = Vector2(176, 173)
-event_name = "CliffsPainting"
 rule = "True"
 
 [node name="CliffsBlockShuffle" type="Polygon2D" parent="." unique_id=917755072 groups=["Regions"]]
@@ -366,12 +368,10 @@ text = "blocks 2/3 need to go through this frame"
 
 [node name="CliffsBlock2ToPower" parent="CliffsBlockShuffle" unique_id=1711192251 instance=ExtResource("2_708md")]
 position = Vector2(464, 113)
-event_name = "CliffsBlock2ToPower"
 rule = "CliffsBlock2ButtonAndBlock"
 
 [node name="CliffsBlock3ToPower" parent="CliffsBlockShuffle" unique_id=1629602147 instance=ExtResource("2_708md")]
 position = Vector2(440, 83)
-event_name = "CliffsBlock3ToPower"
 rule = "CliffsBlock3"
 
 [node name="ToCliffsAboveObservatory" type="Sprite2D" parent="CliffsBlockShuffle" unique_id=314202263]
@@ -428,7 +428,6 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CliffsBlocks45ToPower" parent="CliffsSouthwestPuzzles" unique_id=853182714 instance=ExtResource("2_708md")]
 position = Vector2(242, 253)
-event_name = "CliffsBlocks45ToPower"
 rule = "DirectionalBlocks"
 
 [node name="CliffsAboveObservatory" type="Polygon2D" parent="." unique_id=914386432 groups=["Regions"]]
@@ -450,7 +449,6 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsBlock3" parent="CliffsAboveObservatory" unique_id=236244980 instance=ExtResource("2_708md")]
 position = Vector2(387, 51)
-event_name = "CliffsBlock3"
 rule = "DirectionalBlocks"
 
 [node name="CheckpointCliffsNorthWest" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=811190452]
@@ -494,3 +492,7 @@ location_name = "Cliffs Checkpoint (1,18)"
 location_id = 10105
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CliffsFountain" parent="CliffsFountain" unique_id=855498198 instance=ExtResource("2_708md")]
+position = Vector2(148, 49)
+rule = "Lyre"

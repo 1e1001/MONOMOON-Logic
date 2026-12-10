@@ -1,6 +1,7 @@
 class_name Main extends Control
 
 const Item = preload("res://_items.gd").Item
+const DEBUG = false
 
 var used_rule_ids: Dictionary[int, Node] = {}
 static var parser := Parser.new()
@@ -20,6 +21,10 @@ func compress_rule(rule: String) -> Array[String]:
 	var ast = parser.parse_ast(rule)
 	return _parse_rule(ast)
 
+func debug(...msg: Array):
+	if DEBUG:
+		print(" ".join(msg))
+
 func verify() -> bool:
 	var _verified := true
 	
@@ -31,25 +36,48 @@ func verify() -> bool:
 		else:
 			subregions.append(node.name)
 	
+	debug("Detected", subregions.size(), "regions")
+	
 	var events = []
 	for node: Event in get_tree().get_nodes_in_group(&"Events"):
-		var n = node.event_name if node.event_name else node.name
+		var n = node.name
 		if n in events:
 			push_error("Duplicate event name '%s'" % n)
 			_verified = false
 		else:
 			events.append(n)
 	
+	var locations = {}
+	var location_names = {}
+	for region in get_tree().get_nodes_in_group(&"Regions"):
+		for child in region.get_children():
+			if child is Location:
+				if child.location_name == "":
+					push_error("%s: location_name is blank" % child.get_path())
+					_verified = false
+					continue
+				
+				if child.location_id in locations:
+					push_error("%s shares a location ID '%s' with %s" % [child.get_path(), child.location_id, locations[child.location_id].get_path()])
+					_verified = false
+				else:
+					locations[child.location_id] = child
+				if child.location_name in location_names:
+					push_error("%s shares a location name '%s' with %s" % [child.get_path(), child.location_name, locations[child.location_id].get_path()])
+					_verified = false
+				else:
+					location_names[child.location_name] = child
+	
+	debug("Detected", events.size(), "events")
+	
 	var connections = []
 	
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
-			# artificial slowdown, because apparently it's running too fast
-			await get_tree().process_frame
-			
 			if child is LogicalBase:
 				if child.todo:
 					push_error("TODO: %s" % child.get_path())
+					continue
 				
 				if child.rule.strip_edges().is_empty():
 					push_error("Invalid rule syntax: %s" % child.get_path())
@@ -58,16 +86,20 @@ func verify() -> bool:
 				
 				parser.current_node = child
 				var items = compress_rule(child.rule)
+				debug(child.get_path(), "Rule:", items)
 				if not items.is_empty():
 					for i in items:
 						if i in Item: continue
 						if i in events: continue
 						push_error("%s: Unknown item or event '%s'" % [child.get_path(), i])
 						_verified = false
+				if child.rule.strip_edges().is_empty():
+					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
+					child.rule = "False"
+				if child.rule.strip_edges() == "False" and not child.todo:
+					push_error("%s: False rule" % child.get_path())
+					_verified = false
 			if child is Connection:
-				if child.skip_verify:
-					push_warning("%s: Skipping verification" % child.get_path())
-					continue
 				if child.connects_to == null or child.connects_to == '':
 					push_error("%s: Connection is null" % child.get_path())
 					_verified = false
@@ -111,12 +143,6 @@ func verify() -> bool:
 					sibling.connects_to = child.get_parent().name
 					parent.add_child(sibling)
 					prints("Created bidirectional connection %s -> %s" % [parent.name, sibling.connects_to])
-				if child.rule.strip_edges().is_empty():
-					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
-					child.rule = "False"
-				if child.rule.strip_edges() == "False" and not child.todo:
-					push_error("%s: False rule" % child.get_path())
-					_verified = false
 	
 	return _verified
 
@@ -124,7 +150,7 @@ func _ready() -> void:
 	await get_tree().process_frame
 	await get_tree().process_frame
 	
-	if not await verify():
+	if not verify():
 		prints("Verification failed, not outputting")
 		return
 	
