@@ -55,10 +55,13 @@ func verify() -> bool:
 				if child.location_name == "":
 					push_error("%s: location_name is blank" % child.get_path())
 					_verified = false
-					continue
+				
+				if child.location_id < 1000:
+					push_error("%s: location_id must be greater or equal to 1000, not '%d'" % [child.get_path(), child.location_id])
+					_verified = false
 				
 				if child.location_id in locations:
-					push_error("%s shares a location ID '%s' with %s" % [child.get_path(), child.location_id, locations[child.location_id].get_path()])
+					push_error("%s shares a location ID '%d' with %s" % [child.get_path(), child.location_id, locations[child.location_id].get_path()])
 					_verified = false
 				else:
 					locations[child.location_id] = child
