@@ -111,7 +111,6 @@ func verify() -> bool:
 					push_error("%s: False rule" % child.get_path())
 					_verified = false
 			if child is Connection:
-				connected_regions.erase(String(region.name))
 				connected_regions.erase(child.connects_to)
 				if child.connects_to == null or child.connects_to == '':
 					push_error("%s: Connection is null" % child.get_path())
@@ -156,9 +155,10 @@ func verify() -> bool:
 					sibling.connects_to = child.get_parent().name
 					parent.add_child(sibling)
 					prints("Created bidirectional connection %s -> %s" % [parent.name, sibling.connects_to])
+					connected_regions.erase(sibling.connects_to)
 	
 	if not connected_regions.is_empty():
-		prints("NOTICE: Detected %d regions with seemingly no connections: %s" % [connected_regions.size(), ", ".join(connected_regions)])
+		prints("NOTICE: Detected", connected_regions.size(), "regions with seemingly no incoming connections:", ", ".join(connected_regions))
 	
 	return _verified
 
