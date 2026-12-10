@@ -11,12 +11,6 @@
 [ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="7_w4fq1"]
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="8_ec2un"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_75p5a"]
-line_spacing = 0.1
-font_size = 5
-outline_size = 1
-outline_color = Color(0, 0, 0, 1)
-
 [node name="Den" type="Node2D" unique_id=994604743]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=74109518]
@@ -434,14 +428,17 @@ connects_to = "DenCentralRailsEast"
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Label" type="Label" parent="DenCavernsEntrance" unique_id=570071997]
-offset_left = 2869.0
-offset_top = 519.0
-offset_right = 2931.0
-offset_bottom = 535.0
-text = "TODO: Bi-directional True
-into Caverns Entrance"
-label_settings = SubResource("LabelSettings_75p5a")
+[node name="ToCavernsEntrance" type="Sprite2D" parent="DenCavernsEntrance" unique_id=643638324]
+self_modulate = Color(0.25, 0, 1, 1)
+z_index = 1
+position = Vector2(2871.0002, 537)
+rotation = -3.1356387
+texture = ExtResource("7_okvs3")
+script = ExtResource("6_75p5a")
+connects_to = "CavernsEntrance"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="DenCentralRailsEast" type="Polygon2D" parent="." unique_id=223351547 groups=["Regions"]]
 color = Color(0, 0.20000005, 1, 0.3529412)
