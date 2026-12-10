@@ -53,13 +53,14 @@ color = Color(0, 1, 0, 0.41960785)
 polygon = PackedVector2Array(583, 679, 583, 671, 596, 671, 607, 661, 607, 654, 613, 648, 613, 641, 620, 641, 625, 636, 625, 631, 608, 631, 602, 637, 596, 637, 590, 644, 566, 643, 553, 631, 535, 631, 535, 625, 530, 625, 518, 637, 463, 637, 463, 625, 445, 625, 445, 605, 543, 606, 543, 623, 554, 611, 567, 624, 584, 624, 589, 617, 596, 617, 602, 612, 627, 612, 638, 623, 655, 606, 668, 605, 675, 611, 675, 618, 680, 618, 667, 631, 662, 625, 651, 625, 651, 637, 644, 637, 602, 679)
 
 [node name="ToTundraLeftIceWallBreakable" parent="TundraUpperJunction" unique_id=971838427 instance=ExtResource("3_3ut71")]
+modulate = Color(1, 0, 1, 1)
 position = Vector2(596, 687)
 rotation = 1.5707964
 connects_to = "TundraLeftIceWallBreakable"
 rule = "AbilityProgressiveRoll*3"
 
 [node name="ToTundraEntry" parent="TundraUpperJunction" unique_id=1368056621 instance=ExtResource("3_3ut71")]
-position = Vector2(576, 682)
+position = Vector2(615, 678)
 rotation = 1.5707964
 texture = ExtResource("5_xubqm")
 connects_to = "TundraEntry"
@@ -171,6 +172,7 @@ position = Vector2(739, 685)
 rule = "(SwingingHammers & (LowGravityWands | AbilitySelfInfusion)) | (TundraLeftIceWall & AbilitySelfInfusion & AbilityDizzy & AbilityProgressiveRoll*3)"
 
 [node name="ToTundraLeftIceWallBreakable" parent="TundraEntry" unique_id=1021651370 instance=ExtResource("3_3ut71")]
+modulate = Color(1, 0, 1, 1)
 position = Vector2(597, 723)
 rotation = 1.5707964
 connects_to = "TundraLeftIceWallBreakable"
@@ -198,7 +200,7 @@ rule = "True"
 
 [node name="TundraLeftIceWallBreakable" parent="." unique_id=15062628 instance=ExtResource("2_o0sfe")]
 position = Vector2(0, 1)
-color = Color(0, 1, 1, 0.41960785)
+color = Color(1, 0, 1, 0.41960785)
 polygon = PackedVector2Array(396, 453, 396, 479, 374, 479, 374, 453)
 
 [node name="TundraLeftIceWall" parent="TundraLeftIceWallBreakable" unique_id=734568874 instance=ExtResource("4_g0ecf")]
@@ -349,6 +351,7 @@ location_id = 2024
 rule = "Goats & TundraQuillIceWall"
 
 [node name="ToTundraLeftIceWallBreakable" parent="TundraGoatPuzzles" unique_id=2041378601 instance=ExtResource("3_3ut71")]
+modulate = Color(1, 0, 1, 1)
 position = Vector2(361, 456)
 rotation = 1.5707964
 connects_to = "TundraLeftIceWallBreakable"
