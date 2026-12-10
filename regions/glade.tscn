@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="9_7prgb"]
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="10_w36q6"]
 [ext_resource type="Texture2D" uid="uid://22lhgnaquhfe" path="res://monomoon-mapmarker.png" id="13_40df2"]
+[ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="13_gn456"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="15_1fnyu"]
 [ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="16_64rho"]
 
@@ -1113,7 +1114,9 @@ connects_to = "GladeWestBreakableWallByDragon"
 rule = "AbilityDizzy & AbilityProgressiveRoll*3"
 
 [node name="GladeToCliffsInfusedRoll" parent="GladeWestBeforeBrazier" unique_id=1144898502 instance=ExtResource("5_wxaf2")]
-position = Vector2(32, -231)
+position = Vector2(39, -236)
+scale = Vector2(-1, 1)
+texture = ExtResource("13_gn456")
 rule = "AbilitySelfInfusion & AbilityProgressiveRoll*3"
 
 [node name="GladeWestBrazier" parent="." unique_id=1926090929 instance=ExtResource("1_4b1yi")]
@@ -1187,6 +1190,12 @@ position = Vector2(-144, -311)
 rotation = 3.1415927
 connects_to = "GladeWestFruit"
 rule = "AbilitySelfInfusion | (AbilityFrameLocking & AbilityProgressiveRoll*2)"
+
+[node name="GladeFruitToCliffsRoll" parent="GladeWestBeforeFruit" unique_id=1846811993 instance=ExtResource("5_wxaf2")]
+position = Vector2(-87, -327)
+scale = Vector2(-1, 1)
+texture = ExtResource("13_gn456")
+rule = "AbilityProgressiveRoll*3"
 
 [node name="GladeWestFruit" parent="." unique_id=1788518637 instance=ExtResource("1_4b1yi")]
 color = Color(0, 1, 1, 0.41960785)

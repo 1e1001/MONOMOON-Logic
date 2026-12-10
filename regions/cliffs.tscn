@@ -251,7 +251,7 @@ texture = ExtResource("7_wmnnp")
 script = ExtResource("8_gr5p3")
 connects_to = "GladeWestCliffsOutlook"
 bidirectional = true
-rule = "CliffsSkyDragonBlockMoved | GladeToCliffsInfusedRoll"
+rule = "CliffsSkyDragonBlockMoved | GladeToCliffsInfusedRoll | GladeFruitToCliffsRoll"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsBird" type="Polygon2D" parent="." unique_id=1732520456 groups=["Regions"]]
