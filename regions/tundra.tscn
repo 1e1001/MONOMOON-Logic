@@ -383,7 +383,7 @@ rule = "True"
 [node name="ToTundraDizzyRollWest" parent="TundraLeftGoatJump" unique_id=1873369530 instance=ExtResource("3_3ut71")]
 position = Vector2(135, 345)
 connects_to = "TundraDizzyRollWest"
-rule = "Goats"
+rule = "Goats | (Pulleys & TundraDizzyRollButton)"
 
 [node name="TundraUpperBlueOrb" parent="TundraLeftGoatJump" unique_id=1809332610 instance=ExtResource("5_8dl3e")]
 position = Vector2(202, 279)
@@ -392,7 +392,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 18, 18)
 location_name = "Tundra Blue Orb (2,14)"
 location_id = 3001
-rule = "Goats & LowGravityWands & SwingingHammers"
+rule = "Goats & LowGravityWands & SwingingHammers & RepelStones"
 
 [node name="TundraBossfight" parent="." unique_id=1473959153 instance=ExtResource("2_o0sfe")]
 color = Color(0, 1, 0, 0.41960785)
