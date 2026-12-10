@@ -57,12 +57,11 @@ editor_description = "flower is trivially skippable."
 position = Vector2(110, -117)
 texture = SubResource("AtlasTexture_ef8bs")
 location_name = "Glade Yellow Orb (13,15)"
-location_id = 3301
+location_id = 3300
 rule = "AbilityProgressiveRoll*2"
 
 [node name="GladeMapButton" parent="START" unique_id=660489408 instance=ExtResource("5_wxaf2")]
 position = Vector2(-35, -25)
-event_name = "GladeMapButton"
 rule = "True"
 
 [node name="ToGladeAboveStartButton" parent="START" unique_id=1619153403 instance=ExtResource("6_iuwuh")]
@@ -109,7 +108,6 @@ rule = "True"
 
 [node name="CastleOpenDoor" parent="GladeCastleEntrance" unique_id=316983656 instance=ExtResource("5_wxaf2")]
 position = Vector2(1860, 342)
-event_name = "CastleOpenDoor"
 rule = "True"
 
 [node name="ToGladeEast" parent="GladeCastleEntrance" unique_id=109627215 instance=ExtResource("6_iuwuh")]
@@ -154,7 +152,6 @@ polygon = PackedVector2Array(1836, 195, 1836, 231, 1887, 231, 1887, 195)
 
 [node name="CastleDrawbridge" parent="GladeCastleEast" unique_id=18610113 instance=ExtResource("5_wxaf2")]
 position = Vector2(1877, 200)
-event_name = "CastleDrawbridge"
 rule = "True"
 
 [node name="ToGladeEast" parent="GladeCastleEast" unique_id=940227958 instance=ExtResource("6_iuwuh")]
@@ -332,7 +329,6 @@ rule = "True"
 
 [node name="ButtonPulleyAboveDen" parent="GladeEastAboveDen" unique_id=1721478000 instance=ExtResource("5_wxaf2")]
 position = Vector2(-150, -16)
-event_name = "ButtonPulleyAboveDen"
 rule = "True"
 
 [node name="ToGladeEast" parent="GladeEastAboveDen" unique_id=971331422 instance=ExtResource("6_iuwuh")]
@@ -494,7 +490,6 @@ polygon = PackedVector2Array(1339, 282, 1346, 282, 1351, 277, 1375, 277, 1381, 2
 
 [node name="ButtonPulleyAboveStart" parent="GladeAboveStartButton" unique_id=2084623513 instance=ExtResource("5_wxaf2")]
 position = Vector2(1361, 273)
-event_name = "ButtonPulleyAboveStart"
 rule = "True"
 
 [node name="ToGladeWestBirdBench" parent="GladeAboveStartButton" unique_id=1473133035 instance=ExtResource("6_iuwuh")]
@@ -609,7 +604,6 @@ rule = "True"
 
 [node name="GladeHorizontalPulleyButton" parent="GladeWestBelowRailing" unique_id=811610646 instance=ExtResource("5_wxaf2")]
 position = Vector2(1119, 291)
-event_name = "GladeHorizontalPulleyButton"
 rule = "True"
 
 [node name="ToGladeWestAboveTopMiddleElevator" parent="GladeWestBelowRailing" unique_id=48062732 instance=ExtResource("6_iuwuh")]
@@ -794,7 +788,6 @@ polygon = PackedVector2Array(-79, 99, -79, 113, -71, 113, -71, 107, -18, 107, -1
 
 [node name="GladeBelowStartButton" parent="GladeWestBelowStartLeft" unique_id=693153934 instance=ExtResource("5_wxaf2")]
 position = Vector2(-71, 106)
-event_name = "GladeBelowStartButton"
 rule = "True"
 
 [node name="ToGladeWestLake" parent="GladeWestBelowStartLeft" unique_id=282036002 instance=ExtResource("6_iuwuh")]
@@ -866,7 +859,6 @@ rule = "( AbilityProgressiveRoll*2 & BoxCrabs) | (GladeWarehouseButton & Pulleys
 
 [node name="GladeWarehouseButton" parent="GladeWestWarehouse" unique_id=1312583356 instance=ExtResource("5_wxaf2")]
 position = Vector2(323, 99)
-event_name = "GladeWarehouseButton"
 rule = "True"
 
 [node name="ToGladeCastleEntrance" parent="GladeWestWarehouse" unique_id=488476934 instance=ExtResource("6_iuwuh")]
@@ -888,7 +880,6 @@ polygon = PackedVector2Array(-247, 82, -198, 82, -209, 70, -234, 70, -240, 64, -
 
 [node name="GladeWestBenchButton" parent="GladeWestAboveLake" unique_id=1995446014 instance=ExtResource("5_wxaf2")]
 position = Vector2(-407, 26)
-event_name = "GladeWestBenchButton"
 rule = "True"
 
 [node name="ToGladeWestNearBlueOrb" parent="GladeWestAboveLake" unique_id=1949312581 instance=ExtResource("6_iuwuh")]
