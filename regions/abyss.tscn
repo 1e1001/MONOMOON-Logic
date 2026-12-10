@@ -64,7 +64,8 @@ polygon = PackedVector2Array(2047, 1128, 2047, 1141, 2053, 1141, 2053, 1182, 207
 [node name="Checkpoint19;1" parent="AbyssEntrance" unique_id=2082136584 instance=ExtResource("3_awx2g")]
 position = Vector2(2201, 1157)
 texture = ExtResource("5_645rk")
-location_name = "Checkpoint (19,1)"
+location_name = "Abyss Checkpoint (19,1)"
+location_id = 10094
 rule = "True"
 
 [node name="AbyssHornetButton" parent="AbyssEntrance" unique_id=660489408 instance=ExtResource("6_gqft3")]
@@ -120,7 +121,8 @@ polygon = PackedVector2Array(-187, 26, -187, 33, -151, 33, -145, 40, -139, 40, -
 [node name="Checkpoint18;2" parent="AbyssMid" unique_id=1969289119 instance=ExtResource("3_awx2g")]
 position = Vector2(132, 6)
 texture = ExtResource("5_645rk")
-location_name = "Checkpoint (18,2)"
+location_name = "Abyss Checkpoint (18,2)"
+location_id = 10095
 rule = "True"
 
 [node name="Abyss Red Orb" parent="AbyssMid" unique_id=1996223608 instance=ExtResource("3_awx2g")]
@@ -248,7 +250,7 @@ polygon = PackedVector2Array(316, -69, 316, -56, 328, -56, 346, -37, 364, -37, 3
 [node name="Checkpoint20;3" parent="AbyssPaintingCheckpoint" unique_id=1455022095 instance=ExtResource("3_awx2g")]
 position = Vector2(352, -50)
 texture = ExtResource("5_645rk")
-location_name = "Checkpoint (20,3)"
+location_name = "Abyss Checkpoint (20,3)"
 location_id = 10098
 rule = "True"
 
@@ -317,7 +319,7 @@ polygon = PackedVector2Array(-176, -38, -176, -50, -170, -56, -145, -56, -134, -
 [node name="Checkpoint17;2" parent="AbyssLoneGrabberPuzzle" unique_id=1533332615 instance=ExtResource("3_awx2g")]
 position = Vector2(23, -15)
 texture = ExtResource("5_645rk")
-location_name = "Checkpoint (17,2)"
+location_name = "Abyss Checkpoint (17,2)"
 location_id = 10099
 rule = "True"
 
@@ -349,7 +351,7 @@ polygon = PackedVector2Array(-248, -85, -248, -61, -242, -61, -237, -56, -248, -
 [node name="Checkpoint15;3" parent="AbyssPreReflection" unique_id=1732747895 instance=ExtResource("3_awx2g")]
 position = Vector2(-213, -60)
 texture = ExtResource("5_645rk")
-location_name = "Checkpoint (15,3)"
+location_name = "Abyss Checkpoint (15,3)"
 location_id = 10100
 rule = "True"
 
@@ -436,7 +438,7 @@ rule = "True"
 [node name="Checkpoint12;3" parent="AbyssEnd" unique_id=200143661 instance=ExtResource("3_awx2g")]
 position = Vector2(-563, -70)
 texture = ExtResource("5_645rk")
-location_name = "Checkpoint (12,3)"
+location_name = "Abyss Checkpoint (12,3)"
 location_id = 10108
 rule = "True"
 

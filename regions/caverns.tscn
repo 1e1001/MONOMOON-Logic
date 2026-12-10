@@ -59,7 +59,6 @@ position = Vector2(-102.99999, 96.99999)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
-event_name = "DenFountain"
 rule = "Lyre"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -128,7 +127,6 @@ position = Vector2(-43.999996, -9.999999)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
-event_name = "CavernsMBPulleyButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -268,7 +266,6 @@ position = Vector2(-4, -22)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
-event_name = "CavernsWormLiftButton"
 rule = "Worms & Pulleys"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -297,7 +294,6 @@ position = Vector2(-14.999999, -1.0000019)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
-event_name = "CrossroadsPulleyButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -324,7 +320,6 @@ position = Vector2(70.99999, -7.000001)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
-event_name = "ActivateTowerPulley"
 rule = "RailPlatforms & Pulleys"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -403,7 +398,6 @@ position = Vector2(30.999996, 12.999997)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
-event_name = "CavernsWormJumpButton"
 rule = "Worms | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -432,6 +426,5 @@ position = Vector2(-35.999996, -8.000001)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
-event_name = "CavernsFountain"
 rule = "Lyre"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"

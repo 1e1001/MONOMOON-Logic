@@ -52,6 +52,14 @@ func verify() -> bool:
 	for region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
 			if child is Location:
+				if not child.location_name.begins_with(region.get_parent().name):
+					debug("Unmatched: %s/%s" % [region.get_parent().name, child.location_name])
+					
+				if child.location_name.begins_with("Checkpoint"):
+					var new_name = region.get_parent().name + " " + child.location_name
+					push_warning("Appended region name to checkpoint location %s -> %s. This is not intended behaviour and should be rectified manually!" % [child.location_name, new_name])
+					child.location_name = new_name
+				
 				if child.location_name == "":
 					push_error("%s: location_name is blank" % child.get_path())
 					_verified = false

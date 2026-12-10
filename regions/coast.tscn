@@ -631,7 +631,7 @@ polygon = PackedVector2Array(-385, 546, -390, 551, -416, 551, -416, 545, -422, 5
 [node name="Checkpoint7;2" parent="SeaCaveMain" unique_id=1013968171 instance=ExtResource("4_r1g21")]
 position = Vector2(-357, 535)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (7,2)"
+location_name = "Sea Cave Checkpoint (7,2)"
 location_id = 10087
 rule = "True"
 
@@ -704,7 +704,7 @@ polygon = PackedVector2Array(-110, 532, -110, 545, -104, 545, -104, 551, 17, 551
 [node name="Checkpoint10;2" parent="SeaCaveElevator" unique_id=1660801539 instance=ExtResource("4_r1g21")]
 position = Vector2(-26, 541)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (10,2)"
+location_name = "Sea Cave Checkpoint (10,2)"
 location_id = 10045
 rule = "True"
 
@@ -781,7 +781,7 @@ polygon = PackedVector2Array(-236, 435, -236, 449, -229, 449, -224, 455, -205, 4
 [node name="Checkpoint9;3" parent="SeaCaveLake" unique_id=1564840064 instance=ExtResource("4_r1g21")]
 position = Vector2(-183, 445)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (9,3)"
+location_name = "Sea Cave Checkpoint (9,3)"
 location_id = 10101
 rule = "True"
 
@@ -945,7 +945,7 @@ polygon = PackedVector2Array(-204, 615, -204, 595, -198, 591, -198, 577, -186, 5
 [node name="Checkpoint10;1" parent="BambooGrove" unique_id=1306848274 instance=ExtResource("4_r1g21")]
 position = Vector2(-62, 589)
 texture = ExtResource("6_g0x4p")
-location_name = "Checkpoint (10,1)"
+location_name = "Bamboo Grove Checkpoint (10,1)"
 location_id = 10102
 rule = "True"
 
