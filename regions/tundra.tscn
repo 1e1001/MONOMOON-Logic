@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="3_3ut71"]
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="4_g0ecf"]
 [ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="5_8dl3e"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="5_xubqm"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="6_lc8o7"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="7_lc8o7"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="8_o651e"]
@@ -40,12 +41,10 @@ rule = "LowGravityWands | (RepelStones & AbilitySelfInfusion & (Map | (AbilityPr
 
 [node name="TundraPillar" parent="TundraPainting" unique_id=660489408 instance=ExtResource("4_g0ecf")]
 position = Vector2(896, 620)
-event_name = "TundraPillar"
-rule = "TundraBlock & DirectionalBlocks & AbilityFrameLocking"
+rule = "TundraBlock & DirectionalBlocks & AbilityFrameLocking & Map"
 
 [node name="TundraPainting" parent="TundraPainting" unique_id=118260714 instance=ExtResource("4_g0ecf")]
 position = Vector2(837, 647)
-event_name = "TundraPainting"
 rule = "True"
 
 [node name="TundraUpperJunction" parent="." unique_id=703345572 instance=ExtResource("2_o0sfe")]
@@ -54,15 +53,16 @@ color = Color(0, 1, 0, 0.41960785)
 polygon = PackedVector2Array(583, 679, 583, 671, 596, 671, 607, 661, 607, 654, 613, 648, 613, 641, 620, 641, 625, 636, 625, 631, 608, 631, 602, 637, 596, 637, 590, 644, 566, 643, 553, 631, 535, 631, 535, 625, 530, 625, 518, 637, 463, 637, 463, 625, 445, 625, 445, 605, 543, 606, 543, 623, 554, 611, 567, 624, 584, 624, 589, 617, 596, 617, 602, 612, 627, 612, 638, 623, 655, 606, 668, 605, 675, 611, 675, 618, 680, 618, 667, 631, 662, 625, 651, 625, 651, 637, 644, 637, 602, 679)
 
 [node name="ToTundraLeftIceWallBreakable" parent="TundraUpperJunction" unique_id=971838427 instance=ExtResource("3_3ut71")]
+modulate = Color(1, 0, 1, 1)
 position = Vector2(596, 687)
 rotation = 1.5707964
 connects_to = "TundraLeftIceWallBreakable"
 rule = "AbilityProgressiveRoll*3"
 
 [node name="ToTundraEntry" parent="TundraUpperJunction" unique_id=1368056621 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
-position = Vector2(576, 682)
+position = Vector2(615, 678)
 rotation = 1.5707964
+texture = ExtResource("5_xubqm")
 connects_to = "TundraEntry"
 bidirectional = true
 rule = "Pulleys & TundraLeftIceWall"
@@ -80,7 +80,6 @@ rule = "LowGravityWands"
 
 [node name="TundraQuillIceWall" parent="TundraUpperJunction" unique_id=2073960013 instance=ExtResource("4_g0ecf")]
 position = Vector2(447, 609)
-event_name = "TundraQuillIceWall"
 rule = "Goats & LowGravityWands"
 
 [node name="TundraDizzyRollEast" parent="." unique_id=965433768 instance=ExtResource("2_o0sfe")]
@@ -102,17 +101,14 @@ rule = "TundraPillarWall"
 
 [node name="TundraPillarIceWall" parent="TundraDizzyRollEast" unique_id=1640669886 instance=ExtResource("4_g0ecf")]
 position = Vector2(581, 554)
-event_name = "TundraPillarIceWall"
 rule = "AbilityDizzy & AbilityProgressiveRoll*3 & ((TundraPillarButton & Pulleys) | (LowGravityWands & AbilitySelfInfusion))"
 
 [node name="TundraPillarWall" parent="TundraDizzyRollEast" unique_id=1573952137 instance=ExtResource("4_g0ecf")]
 position = Vector2(683, 567)
-event_name = "TundraPillarWall"
 rule = "TundraPillarIceWall | TundraDizzyRollIceWall"
 
 [node name="TundraBlock" parent="TundraDizzyRollEast" unique_id=1331847794 instance=ExtResource("4_g0ecf")]
 position = Vector2(777, 550)
-event_name = "TundraBlock"
 rule = "TundraPillarWall & RepelStones"
 
 [node name="CheckpointTundraNorthOfStones" parent="TundraDizzyRollEast" unique_id=1991404265 instance=ExtResource("5_8dl3e")]
@@ -124,7 +120,6 @@ rule = "True"
 
 [node name="TundraPillarButton" parent="TundraDizzyRollEast" unique_id=1133048419 instance=ExtResource("4_g0ecf")]
 position = Vector2(656, 567)
-event_name = "TundraPillarButton"
 rule = "TundraPillarIceWall | TundraDizzyRollIceWall"
 
 [node name="TundraDizzyRollWest" parent="." unique_id=831240186 instance=ExtResource("2_o0sfe")]
@@ -139,15 +134,14 @@ connects_to = "TundraLeftGoatJump"
 rule = "True"
 
 [node name="ToTundraDizzyRollEast" parent="TundraDizzyRollWest" unique_id=2107416585 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(563, 583)
+texture = ExtResource("5_xubqm")
 connects_to = "TundraDizzyRollEast"
 bidirectional = true
 rule = "TundraDizzyRollIceWall"
 
 [node name="TundraDizzyRollIceWall" parent="TundraDizzyRollWest" unique_id=814892375 instance=ExtResource("4_g0ecf")]
 position = Vector2(539, 583)
-event_name = "TundraDizzyRollIceWall"
 rule = "AbilityDizzy & AbilityProgressiveRoll*3 & RepelStones"
 
 [node name="CheckpointTundraWest" parent="TundraDizzyRollWest" unique_id=416253228 instance=ExtResource("5_8dl3e")]
@@ -159,7 +153,6 @@ rule = "True"
 
 [node name="TundraDizzyRollButton" parent="TundraDizzyRollWest" unique_id=873154866 instance=ExtResource("4_g0ecf")]
 position = Vector2(381, 625)
-event_name = "TundraDizzyRollButton"
 rule = "True"
 
 [node name="TundraEntry" parent="." unique_id=1661553040 instance=ExtResource("2_o0sfe")]
@@ -168,27 +161,27 @@ color = Color(1, 0, 0, 0.41960785)
 polygon = PackedVector2Array(586, 721, 586, 690, 602, 690, 638, 654, 651, 654, 656, 660, 675, 660, 692, 678, 728, 678, 736, 685, 745, 685, 745, 721, 721, 721, 716, 727, 692, 727, 686, 721, 661, 721, 655, 715, 643, 715, 638, 709, 607, 709, 596, 721)
 
 [node name="ToTundraShortcutJunction" parent="TundraEntry" unique_id=372873797 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(762, 721)
+texture = ExtResource("5_xubqm")
 connects_to = "TundraShortcutJunction"
 bidirectional = true
 rule = "TundraRightIceWall"
 
 [node name="TundraRightIceWall" parent="TundraEntry" unique_id=1804652651 instance=ExtResource("4_g0ecf")]
 position = Vector2(739, 685)
-event_name = "TundraRightIceWall"
 rule = "(SwingingHammers & (LowGravityWands | AbilitySelfInfusion)) | (TundraLeftIceWall & AbilitySelfInfusion & AbilityDizzy & AbilityProgressiveRoll*3)"
 
 [node name="ToTundraLeftIceWallBreakable" parent="TundraEntry" unique_id=1021651370 instance=ExtResource("3_3ut71")]
+modulate = Color(1, 0, 1, 1)
 position = Vector2(597, 723)
 rotation = 1.5707964
 connects_to = "TundraLeftIceWallBreakable"
 rule = "AbilityDizzy & AbilityProgressiveRoll*3 & (LowGravityWands | AbilitySelfInfusion)"
 
 [node name="ToTundraGoatPuzzles" parent="TundraEntry" unique_id=186436773 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(578, 705)
 rotation = 3.1415927
+texture = ExtResource("5_xubqm")
 connects_to = "TundraGoatPuzzles"
 bidirectional = true
 rule = "TundraLeftIceWall"
@@ -207,12 +200,11 @@ rule = "True"
 
 [node name="TundraLeftIceWallBreakable" parent="." unique_id=15062628 instance=ExtResource("2_o0sfe")]
 position = Vector2(0, 1)
-color = Color(0, 1, 1, 0.41960785)
+color = Color(1, 0, 1, 0.41960785)
 polygon = PackedVector2Array(396, 453, 396, 479, 374, 479, 374, 453)
 
 [node name="TundraLeftIceWall" parent="TundraLeftIceWallBreakable" unique_id=734568874 instance=ExtResource("4_g0ecf")]
 position = Vector2(385, 466)
-event_name = "TundraLeftIceWall"
 rule = "True"
 
 [node name="TundraRightGoatJump" parent="." unique_id=1482085781 instance=ExtResource("2_o0sfe")]
@@ -236,7 +228,6 @@ polygon = PackedVector2Array(698, 427, 714, 427, 721, 433, 738, 433, 744, 438, 7
 
 [node name="TundraRightButton" parent="TundraWandGoat" unique_id=1244550344 instance=ExtResource("4_g0ecf")]
 position = Vector2(709, 424)
-event_name = "TundraRightButton"
 rule = "True"
 
 [node name="ToTundraRightGoatJump" parent="TundraWandGoat" unique_id=1098525576 instance=ExtResource("3_3ut71")]
@@ -269,16 +260,15 @@ connects_to = "TundraWandGoat"
 rule = "True"
 
 [node name="ToTundraPainting" parent="TundraRollTutorial" unique_id=195776591 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(723, 391)
 rotation = -3.1415927
+texture = ExtResource("5_xubqm")
 connects_to = "TundraPainting"
 bidirectional = true
 rule = "TundraRollTutorialIceWall"
 
 [node name="TundraRollTutorialIceWall" parent="TundraRollTutorial" unique_id=1831349072 instance=ExtResource("4_g0ecf")]
 position = Vector2(727, 362)
-event_name = "TundraRollTutorialIceWall"
 rule = "AbilityProgressiveRoll*3"
 
 [node name="TundraShortcutJunction" parent="." unique_id=839830541 instance=ExtResource("2_o0sfe")]
@@ -292,16 +282,15 @@ connects_to = "TundraShortcutDoor"
 rule = "SwingingHammers & LowGravityWands"
 
 [node name="ToTundraShortcutGoat" parent="TundraShortcutJunction" unique_id=1301082272 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(628, 505)
 rotation = 3.1415927
+texture = ExtResource("5_xubqm")
 connects_to = "TundraShortcutGoat"
 bidirectional = true
 rule = "TundraShortcutIceWall"
 
 [node name="TundraShortcutIceWall" parent="TundraShortcutJunction" unique_id=1111937803 instance=ExtResource("4_g0ecf")]
 position = Vector2(649, 500)
-event_name = "TundraShortcutIceWall"
 rule = "SwingingHammers & LowGravityWands"
 
 [node name="TundraShortcutGoat" parent="." unique_id=1626284323 instance=ExtResource("2_o0sfe")]
@@ -323,7 +312,6 @@ polygon = PackedVector2Array(802, 468, 802, 475, 679, 475, 686, 468)
 
 [node name="TundraShortcutButton" parent="TundraShortcutDoor" unique_id=251529686 instance=ExtResource("4_g0ecf")]
 position = Vector2(788, 471)
-event_name = "TundraShortcutButton"
 rule = "True"
 
 [node name="ToTundraShortcutJunction" parent="TundraShortcutDoor" unique_id=1142600098 instance=ExtResource("3_3ut71")]
@@ -333,8 +321,8 @@ connects_to = "TundraShortcutJunction"
 rule = "LowGravityWands"
 
 [node name="ToGladeWestSwampTunnel" parent="TundraShortcutDoor" unique_id=1787395827 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(807, 471)
+texture = ExtResource("5_xubqm")
 connects_to = "GladeWestSwampTunnel"
 bidirectional = true
 rule = "TundraShortcutButton"
@@ -345,13 +333,12 @@ polygon = PackedVector2Array(375, 451, 348, 451, 308, 493, 308, 478, 312, 475, 3
 
 [node name="TundraLeftButton" parent="TundraGoatPuzzles" unique_id=479634052 instance=ExtResource("4_g0ecf")]
 position = Vector2(130, 411)
-event_name = "TundraLeftButton"
 rule = "Goats & LowGravityWands"
 
 [node name="ToTundraWandJunction" parent="TundraGoatPuzzles" unique_id=784513979 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(144, 436)
 rotation = -3.1415927
+texture = ExtResource("5_xubqm")
 connects_to = "TundraWandJunction"
 bidirectional = true
 rule = "TundraLeftButton"
@@ -364,6 +351,7 @@ location_id = 2024
 rule = "Goats & TundraQuillIceWall"
 
 [node name="ToTundraLeftIceWallBreakable" parent="TundraGoatPuzzles" unique_id=2041378601 instance=ExtResource("3_3ut71")]
+modulate = Color(1, 0, 1, 1)
 position = Vector2(361, 456)
 rotation = 1.5707964
 connects_to = "TundraLeftIceWallBreakable"
@@ -380,9 +368,9 @@ connects_to = "TundraLeftGoatJump"
 rule = "LowGravityWands"
 
 [node name="ToTundraBossfight" parent="TundraWandJunction" unique_id=141842526 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(24, 482)
 rotation = 1.5707964
+texture = ExtResource("5_xubqm")
 connects_to = "TundraBossfight"
 bidirectional = true
 rule = "Pulleys"
@@ -399,7 +387,7 @@ rule = "True"
 [node name="ToTundraDizzyRollWest" parent="TundraLeftGoatJump" unique_id=1873369530 instance=ExtResource("3_3ut71")]
 position = Vector2(135, 345)
 connects_to = "TundraDizzyRollWest"
-rule = "Goats"
+rule = "Goats | (Pulleys & TundraDizzyRollButton)"
 
 [node name="TundraUpperBlueOrb" parent="TundraLeftGoatJump" unique_id=1809332610 instance=ExtResource("5_8dl3e")]
 position = Vector2(202, 279)
@@ -408,15 +396,15 @@ region_enabled = true
 region_rect = Rect2(0, 0, 18, 18)
 location_name = "Tundra Blue Orb (2,14)"
 location_id = 3001
-rule = "Goats & LowGravityWands & SwingingHammers"
+rule = "Goats & LowGravityWands & SwingingHammers & RepelStones"
 
 [node name="TundraBossfight" parent="." unique_id=1473959153 instance=ExtResource("2_o0sfe")]
 color = Color(0, 1, 0, 0.41960785)
 polygon = PackedVector2Array(19, 480, 32, 480, 32, 486, 37, 492, 49, 492, 54, 486, 61, 486, 72, 473, 86, 474, 92, 480, 92, 487, 98, 493, 98, 498, 103, 504, 110, 504, 115, 510, 211, 510, 211, 517, 42, 517, 37, 511, 18, 511)
 
 [node name="ToTundraVase" parent="TundraBossfight" unique_id=1568614182 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(212, 514)
+texture = ExtResource("5_xubqm")
 connects_to = "TundraVase"
 bidirectional = true
 rule = "Goats"
@@ -433,18 +421,16 @@ color = Color(1, 0, 0, 0.41960785)
 polygon = PackedVector2Array(221, 510, 221, 517, 283, 517, 284, 510, 289, 504, 296, 504, 296, 498, 302, 493, 302, 480, 294, 480, 290, 474, 276, 474, 258, 492, 258, 505, 253, 510)
 
 [node name="ToTundraGoatPuzzles" parent="TundraVase" unique_id=1665055491 instance=ExtResource("3_3ut71")]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(304, 483)
+texture = ExtResource("5_xubqm")
 connects_to = "TundraGoatPuzzles"
 bidirectional = true
 rule = "TundraVaseButton"
 
 [node name="TundraVase" parent="TundraVase" unique_id=526173899 instance=ExtResource("4_g0ecf")]
 position = Vector2(270, 512)
-event_name = "TundraVase"
 rule = "True"
 
 [node name="TundraVaseButton" parent="TundraVase" unique_id=668973851 instance=ExtResource("4_g0ecf")]
 position = Vector2(292, 503)
-event_name = "TundraVaseButton"
 rule = "True"

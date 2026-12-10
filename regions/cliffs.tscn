@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="7_wmnnp"]
 [ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="8_gr5p3"]
 [ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="9_c0hmg"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="10_5k3l3"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="10_kyvoy"]
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="10_latmx"]
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="11_5k3l3"]
@@ -166,10 +167,9 @@ position = Vector2(501, 148)
 rule = "DirectionalBlocks"
 
 [node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsEastHubLower" unique_id=1555321568]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(440, 174)
 rotation = 9.424778
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsObservatory"
 bidirectional = true
@@ -177,10 +177,9 @@ rule = "CliffsBlock1ButtonAndBlock"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCliffsPower" type="Sprite2D" parent="CliffsEastHubLower" unique_id=2021935591]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(430, 213)
 rotation = 7.853982
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsPower"
 bidirectional = true
@@ -245,13 +244,12 @@ position = Vector2(619, 74)
 rule = "DirectionalBlocks"
 
 [node name="ToGladeWestCliffsOutlook" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1052465471]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(963, 108)
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "GladeWestCliffsOutlook"
 bidirectional = true
-rule = "CliffsSkyDragonBlockMoved"
+rule = "CliffsSkyDragonBlockMoved | GladeToCliffsInfusedRoll | GladeFruitToCliffsRoll"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsBird" type="Polygon2D" parent="." unique_id=1732520456 groups=["Regions"]]
@@ -307,10 +305,9 @@ rule = "CliffsBlock1ButtonAndBlock & CliffsBlock2ToPower & CliffsBlock3ToPower &
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToCliffsBlockShuffle" type="Sprite2D" parent="CliffsObservatory" unique_id=1903681490]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(385, 161)
 rotation = 10.995575
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsBlockShuffle"
 bidirectional = true
@@ -327,10 +324,9 @@ rule = "Map"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCliffsSouthwestPuzzles" type="Sprite2D" parent="CliffsObservatory" unique_id=1496043096]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(29, 223)
 rotation = 1.5707964
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsSouthwestPuzzles"
 bidirectional = true
@@ -375,10 +371,9 @@ position = Vector2(440, 83)
 rule = "CliffsBlock3"
 
 [node name="ToCliffsAboveObservatory" type="Sprite2D" parent="CliffsBlockShuffle" unique_id=314202263]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(327, 96)
 rotation = 9.424778
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsAboveObservatory"
 bidirectional = true
@@ -401,10 +396,9 @@ rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToCliffsSouthwestPuzzles" type="Sprite2D" parent="CliffsPower" unique_id=1441512721]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(275, 239)
 rotation = 9.424778
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsSouthwestPuzzles"
 bidirectional = true
@@ -437,10 +431,9 @@ script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="ToCliffsFountain" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=1470637659]
-modulate = Color(1, 0, 1, 1)
 position = Vector2(184, 96)
 rotation = 10.995575
-texture = ExtResource("7_wmnnp")
+texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsFountain"
 bidirectional = true
@@ -466,7 +459,7 @@ texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
 location_name = "Cliffs Dragon Egg Statue (3,19)"
 location_id = 8001
-rule = "DirectionalBlocks & AbilityFrameLocking"
+rule = "DirectionalBlocks & AbilityFrameLocking & Map"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=1336808131]
@@ -479,7 +472,7 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CliffsFountain" type="Polygon2D" parent="." unique_id=1201802747 groups=["Regions"]]
-color = Color(0, 1, 0, 0.41960785)
+color = Color(0, 0, 1, 0.41960785)
 polygon = PackedVector2Array(236, 61, 236, 7, 231, 2, 1, 2, 1, 20, 6, 24, 6, 37, 12, 43, 12, 61, 96, 61, 120, 85, 137, 85, 137, 91, 114, 113, 103, 113, 96, 120, 96, 127, 115, 127, 146, 96, 146, 91, 217, 91, 217, 77, 144, 78, 139, 72, 114, 72, 104, 61)
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
