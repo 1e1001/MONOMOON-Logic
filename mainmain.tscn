@@ -21,6 +21,9 @@ script = ExtResource("2_ssnfm")
 [node name="Map" parent="." index="1" unique_id=930682606]
 visible = false
 
+[node name="Grid" parent="." index="2" unique_id=1398263289]
+visible = false
+
 [node name="Subregions" type="Node2D" parent="." index="3" unique_id=901554257]
 
 [node name="Glade" parent="Subregions" index="0" unique_id=238699749 instance=ExtResource("3_eiqr5")]
