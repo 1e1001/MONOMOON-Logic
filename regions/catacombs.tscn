@@ -1397,6 +1397,13 @@ rule = "True"
 position = Vector2(2456, 812)
 rule = "SlidingTiles"
 
+[node name="ToDeepCatacombsFoyer" parent="DeepCatacombsLaserStart" unique_id=1848712523 instance=ExtResource("12_u61jm")]
+self_modulate = Color(0, 0, 1, 1)
+position = Vector2(2301, 825)
+rotation = 1.5707964
+connects_to = "DeepCatacombsFoyer"
+rule = "True"
+
 [node name="DeepCatacombsLobby" parent="." unique_id=1849130109 instance=ExtResource("15_m42q7")]
 color = Color(0.49803922, 0, 0.7490196, 0.41960785)
 polygon = PackedVector2Array(2167, 948, 2221, 948, 2269, 900, 2293, 900, 2305, 912, 2330, 912, 2341, 900, 2366, 900, 2389, 876, 2396, 876, 2396, 858, 2378, 840, 2342, 840, 2377, 876, 2353, 876, 2341, 864, 2185, 864, 2167, 883)
