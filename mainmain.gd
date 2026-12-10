@@ -52,13 +52,24 @@ func verify() -> bool:
 	for region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
 			if child is Location:
+				if not child.location_name.begins_with(region.get_parent().name):
+					debug("Unmatched: %s/%s" % [region.get_parent().name, child.location_name])
+					
+				if child.location_name.begins_with("Checkpoint"):
+					var new_name = region.get_parent().name + " " + child.location_name
+					push_warning("Appended region name to checkpoint location %s -> %s. This is not intended behaviour and should be rectified manually!" % [child.location_name, new_name])
+					child.location_name = new_name
+				
 				if child.location_name == "":
 					push_error("%s: location_name is blank" % child.get_path())
 					_verified = false
-					continue
+				
+				if child.location_id < 1000:
+					push_error("%s: location_id must be greater or equal to 1000, not '%d'" % [child.get_path(), child.location_id])
+					_verified = false
 				
 				if child.location_id in locations:
-					push_error("%s shares a location ID '%s' with %s" % [child.get_path(), child.location_id, locations[child.location_id].get_path()])
+					push_error("%s shares a location ID '%d' with %s" % [child.get_path(), child.location_id, locations[child.location_id].get_path()])
 					_verified = false
 				else:
 					locations[child.location_id] = child

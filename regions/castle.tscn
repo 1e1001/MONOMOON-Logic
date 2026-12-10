@@ -42,7 +42,7 @@ rule = "True"
 [node name="Checkpoint16;13" parent="CastleInterior" unique_id=326322864 instance=ExtResource("2_qfb7g")]
 position = Vector2(-203.00006, -46)
 texture = ExtResource("4_covp4")
-location_name = "Checkpoint (16,13)"
+location_name = "Castle Interior Checkpoint"
 location_id = 10000
 rule = "True"
 

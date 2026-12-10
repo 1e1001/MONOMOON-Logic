@@ -13,6 +13,8 @@
 [ext_resource type="PackedScene" uid="uid://b0t8iapt3gynv" path="res://regions/lab.tscn" id="11_o4lsl"]
 [ext_resource type="PackedScene" uid="uid://dq71fbkbws6wm" path="res://regions/catacombs.tscn" id="12_ssnfm"]
 [ext_resource type="PackedScene" uid="uid://8vg4as77s7vi" path="res://regions/tundra.tscn" id="13_iaru6"]
+[ext_resource type="PackedScene" uid="uid://bilirwo1024oq" path="res://regions/caverns.tscn" id="14_p1eyy"]
+[ext_resource type="PackedScene" uid="uid://bm237sunmhrcs" path="res://regions/abyss.tscn" id="15_04ivm"]
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
@@ -57,4 +59,11 @@ metadata/_edit_lock_ = true
 metadata/_edit_lock_ = true
 
 [node name="Tundra" parent="Subregions" index="10" unique_id=1341415115 instance=ExtResource("13_iaru6")]
+metadata/_edit_lock_ = true
+
+[node name="Caverns" parent="Subregions" index="11" unique_id=1992554209 instance=ExtResource("14_p1eyy")]
+metadata/_edit_lock_ = true
+
+[node name="Abyss" parent="Subregions" index="12" unique_id=1780954133 instance=ExtResource("15_04ivm")]
+position = Vector2(1959, 1088)
 metadata/_edit_lock_ = true

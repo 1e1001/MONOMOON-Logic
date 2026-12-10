@@ -1,0 +1,456 @@
+[gd_scene format=3 uid="uid://bm237sunmhrcs"]
+
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_lifex"]
+[ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="2_kajaq"]
+[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="3_awx2g"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="4_wewhw"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="5_645rk"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="6_gqft3"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="7_645rk"]
+[ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="8_gqft3"]
+[ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="9_5jf8k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5jf8k"]
+atlas = ExtResource("8_gqft3")
+region = Rect2(55, 0, 15, 0)
+
+[node name="Abyss" type="Node2D" unique_id=1780954133]
+
+[node name="MAP" type="TextureRect" parent="." unique_id=1144323182]
+visible = false
+texture_filter = 1
+offset_left = -2158.0
+offset_top = -1358.0
+offset_right = 3842.0
+offset_bottom = 1070.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_lifex")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="." unique_id=1296065502]
+editor_description = "this label is very useful"
+offset_left = 126.000244
+offset_top = 124.999756
+offset_right = 167.00024
+offset_bottom = 147.99976
+text = "shaw"
+metadata/_edit_use_anchors_ = true
+
+[node name="Cenote" parent="." unique_id=1025167529 instance=ExtResource("2_kajaq")]
+position = Vector2(-1958.9998, -1089.0004)
+color = Color(0.24705882, 0.49803922, 0.24705882, 0.41960785)
+polygon = PackedVector2Array(2635, 1098, 2635, 1105, 2653, 1105, 2659, 1111, 2664, 1111, 2635, 1140, 2623, 1140, 2617, 1134, 2606, 1134, 2600, 1128, 2334, 1128, 2333.9998, 1143.2391, 2334, 1188, 2601, 1188, 2601, 1165, 2606, 1165, 2622, 1147, 2636, 1147, 2665, 1117, 2672, 1117, 2672, 1104, 2666, 1098)
+
+[node name="Conch" parent="Cenote" unique_id=1991404265 instance=ExtResource("3_awx2g")]
+position = Vector2(2462, 1155)
+location_name = "Conch"
+location_id = 1001
+rule = "True"
+
+[node name="ToAbyssEntrance" parent="Cenote" unique_id=1020294716 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(2335, 1157)
+rotation = 3.1415927
+connects_to = "AbyssEntrance"
+rule = "MoonlightPlatforms & AbilityProgressiveRoll*2"
+
+[node name="AbyssEntrance" parent="." unique_id=42205622 instance=ExtResource("2_kajaq")]
+position = Vector2(-1958.9998, -1088.0004)
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(2047, 1128, 2047, 1141, 2053, 1141, 2053, 1182, 2079, 1182, 2089, 1171, 2107, 1171, 2119, 1159, 2126, 1159, 2126, 1152, 2131, 1152, 2138, 1158, 2119, 1177, 2119, 1183, 2179, 1183, 2191, 1171, 2209, 1171, 2216, 1178, 2282, 1178, 2293, 1165, 2306, 1165, 2317, 1152, 2334, 1152, 2334, 1128, 2311, 1128, 2293, 1146, 2281, 1146, 2270, 1158, 2257, 1158, 2251, 1152, 2251, 1128, 2191, 1128, 2167, 1152, 2167, 1158, 2149, 1176, 2132, 1176, 2143, 1165, 2150, 1165, 2150, 1152, 2143, 1152, 2143, 1146, 2137, 1140, 2131, 1140, 2131, 1146, 2125, 1146, 2125, 1134, 2144, 1134, 2144, 1128)
+
+[node name="Checkpoint19;1" parent="AbyssEntrance" unique_id=2082136584 instance=ExtResource("3_awx2g")]
+position = Vector2(2201, 1157)
+texture = ExtResource("5_645rk")
+location_name = "Abyss Checkpoint (19,1)"
+location_id = 10094
+rule = "True"
+
+[node name="AbyssHornetButton" parent="AbyssEntrance" unique_id=660489408 instance=ExtResource("6_gqft3")]
+position = Vector2(2052, 1131)
+rule = "Frogs & ( AbilitySelfInfusion | (Worms & MoonlightPlatforms))"
+
+[node name="ToCenote" parent="AbyssEntrance" unique_id=24367897 instance=ExtResource("4_wewhw")]
+modulate = Color(0.24705882, 0.49803922, 0.24705882, 1)
+position = Vector2(2334, 1144)
+connects_to = "Cenote"
+rule = "MoonlightPlatforms | AbilitySelfInfusion"
+
+[node name="ToAbyssGrabberBoxPuzzle" parent="AbyssEntrance" unique_id=198143719 instance=ExtResource("4_wewhw")]
+modulate = Color(0.24705882, 1, 0.24705882, 1)
+position = Vector2(2049, 1170)
+texture = ExtResource("7_645rk")
+connects_to = "AbyssGrabberBoxPuzzle"
+bidirectional = true
+rule = "AbyssHornetButton"
+
+[node name="ToAbyssBelowPainting" parent="AbyssEntrance" unique_id=670264622 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 1, 0.49803922, 1)
+position = Vector2(2252.9998, 1138.0004)
+connects_to = "AbyssBelowPainting"
+rule = "MoonlightPlatforms"
+
+[node name="AbyssGrabberBoxPuzzle" parent="." unique_id=838263690 instance=ExtResource("2_kajaq")]
+position = Vector2(17.000244, 12.999756)
+color = Color(0.24705882, 1, 0.24705882, 0.41960785)
+polygon = PackedVector2Array(-181, 45, -181, 51, -163, 51, -133, 81, -61, 81, -61, 76, -37, 76, -30, 83, 53, 82, 53, 76, 68, 76, 68, 62, 59, 62, 54, 58, 53.999756, 27.000244, 47, 27, 30, 45, 4, 45, 0, 51, -37, 51, -43, 57, -43, 69, -61, 69, -66, 64, -66, 57, -133, 57, -139, 51, -145, 51, -151, 45)
+
+[node name="ToAbyssMid" parent="AbyssGrabberBoxPuzzle" unique_id=2039692443 instance=ExtResource("4_wewhw")]
+editor_description = "can be done with just a selfinfusion slope jump and grabbers, but you need to time releasing your moon, as otherwise you will freeze the grabber."
+modulate = Color(1, 0, 1, 1)
+position = Vector2(-109.000244, 51.000244)
+rotation = -1.5707964
+connects_to = "AbyssMid"
+rule = "(Grabbers & BoxCrabs & AbilityProgressiveRoll*2) | (AbyssMolePulleyButton & Pulleys)"
+
+[node name="ToAbyssFrogMolePuzzle" parent="AbyssGrabberBoxPuzzle" unique_id=1610869758 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 1, 0, 1)
+position = Vector2(-181.00024, 57.000244)
+texture = ExtResource("7_645rk")
+connects_to = "AbyssFrogMolePuzzle"
+bidirectional = true
+rule = "AbyssBoxGrabberButton"
+
+[node name="AbyssMid" parent="." unique_id=1134014152 instance=ExtResource("2_kajaq")]
+position = Vector2(17.000244, 12.999756)
+color = Color(1, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-187, 26, -187, 33, -151, 33, -145, 40, -139, 40, -133, 34, -127, 34, -127, 45, -121, 45, -121.000244, 40.000244, -67, 40, -67.000244, 46.000244, -43.000244, 46.000244, -43, 39, 11, 39, 11, 34, 24, 34, 53, 4, 72, 4, 77, 10, 114, 10, 119, 17, 234, 16, 234, 10, 257, 10, 257, 17, 294, 17, 294, -16, 287, -16, 282, -21, 282, -26, 294, -26, 294, -33, 287, -40, 209, -40, 202, -33, 202, -20, 198, -15, 198, -2, 208, 9, 161, 9, 137, -15, 131, -15, 125, -21, 41, -21, 29, -9, 29, 10, 11, 26, -7, 26, -23, 10, 11, 10, 11, -9, -26, -9, -37, 3, -37, 33, -49, 32, -67, 15, -79, 15, -79, 26)
+
+[node name="Checkpoint18;2" parent="AbyssMid" unique_id=1969289119 instance=ExtResource("3_awx2g")]
+position = Vector2(132, 6)
+texture = ExtResource("5_645rk")
+location_name = "Abyss Checkpoint (18,2)"
+location_id = 10095
+rule = "True"
+
+[node name="Abyss Red Orb" parent="AbyssMid" unique_id=1996223608 instance=ExtResource("3_awx2g")]
+position = Vector2(5, 4)
+texture = SubResource("AtlasTexture_5jf8k")
+location_name = "Abyss Red Orb (17,2)"
+location_id = 3204
+rule = "Moles & AbilityProgressiveRoll*2"
+
+[node name="AbyssPorcupineFrogButton" parent="AbyssMid" unique_id=339950377 instance=ExtResource("6_gqft3")]
+editor_description = "\"but now we both shall surely die\", said the Frog.
+\"lol\" said the Porcupine, \"lmao\"."
+position = Vector2(289, -38)
+rule = "Pulleys & Porcupines & Frogs & AbilitySoulBond"
+
+[node name="AbyssMolePulleyButton" parent="AbyssMid" unique_id=1486963281 instance=ExtResource("6_gqft3")]
+position = Vector2(-36, 28)
+rule = "True"
+
+[node name="AbyssBoxGrabberButton" parent="AbyssMid" unique_id=2072962577 instance=ExtResource("6_gqft3")]
+position = Vector2(-184.00024, 28.000244)
+scale = Vector2(0.5, 0.5)
+rule = "BoxCrabs"
+
+[node name="ToAbyssGrabberBoxPuzzle" parent="AbyssMid" unique_id=2021653025 instance=ExtResource("4_wewhw")]
+modulate = Color(0.24705882, 1, 0.24705882, 1)
+position = Vector2(-79.000244, 50.000244)
+rotation = 1.5707964
+connects_to = "AbyssGrabberBoxPuzzle"
+rule = "True"
+
+[node name="ToAbyssMoleHell" parent="AbyssMid" unique_id=399187449 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(194.99976, -8.999756)
+rotation = 3.1415927
+connects_to = "AbyssMoleHell"
+rule = "AbyssPorcupineFrogButton"
+
+[node name="AbyssMoleHell" parent="." unique_id=145636316 instance=ExtResource("2_kajaq")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(207, 11, 184, 11, 160, -13, 88, -13, 88, -26, 166, -26, 183, -43, 178, -43, 178, -56, 191, -56, 196, -50, 305, -50, 305, -43, 214, -43, 209, -38, 190, -38, 167, -14, 173, -14, 184, -2, 207, -2)
+
+[node name="AbyssMoleHellButton" parent="AbyssMoleHell" unique_id=1023129233 instance=ExtResource("6_gqft3")]
+position = Vector2(300, -49)
+scale = Vector2(0.5, 0.5)
+rule = "Moles"
+
+[node name="ToAbyssMid" parent="AbyssMoleHell" unique_id=1929478004 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 0, 1, 1)
+position = Vector2(106, -12)
+rotation = 1.5707964
+connects_to = "AbyssMid"
+rule = "True"
+
+[node name="ToAbyssWaitingRoom" parent="AbyssMoleHell" unique_id=1457491654 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(176, -49)
+rotation = 3.1415927
+texture = ExtResource("7_645rk")
+connects_to = "AbyssWaitingRoom"
+bidirectional = true
+rule = "AbyssGrapplerBlowerButton"
+
+[node name="AbyssFrogMolePuzzle" parent="." unique_id=1282471809 instance=ExtResource("2_kajaq")]
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-285, 23, -243, 53, -243, 89, -188, 89, -169, 71, -169, 58, -177, 58, -177, 64, -187, 75, -187, 47, -182, 47, -182, 41, -170, 29, -139, 28, -139, 22, -152, 22, -169, 4, -183, 4, -195, 16, -195, 40, -243, 40, -243, 45, -283, 16, -283, -27, -386, -27, -386, 23)
+
+[node name="Abyss Golden Quill" parent="AbyssFrogMolePuzzle" unique_id=1439851993 instance=ExtResource("3_awx2g")]
+position = Vector2(-322, 15)
+texture = ExtResource("9_5jf8k")
+location_name = "Abyss Golden Quill (14,2)"
+location_id = 4003
+rule = "Frogs & AbilitySelfInfusion"
+
+[node name="AbyssFrogMoleButton" parent="AbyssFrogMolePuzzle" unique_id=1415673024 instance=ExtResource("6_gqft3")]
+position = Vector2(-143, 22)
+scale = Vector2(0.5, 0.5)
+rule = "Frogs & Moles & Pulleys"
+
+[node name="AbyssBelowPainting" parent="." unique_id=268229841 instance=ExtResource("2_kajaq")]
+color = Color(0, 1, 0.49803922, 0.41960785)
+polygon = PackedVector2Array(292, 40, 292, 59, 304, 59, 316, 47, 329, 47, 347, 29, 431, 29, 431, -14, 425, -14, 425, -20, 328, -20, 328, 34, 322, 40)
+
+[node name="ToAbyssEntrance" parent="AbyssBelowPainting" unique_id=836057950 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(294, 62)
+rotation = 3.1415927
+connects_to = "AbyssEntrance"
+rule = "True"
+
+[node name="ToAbyssPainting" parent="AbyssBelowPainting" unique_id=1106590592 instance=ExtResource("4_wewhw")]
+modulate = Color(0.49803922, 0, 1, 1)
+position = Vector2(372, -22)
+rotation = -1.5707964
+connects_to = "AbyssPainting"
+rule = "Frogs & ( MoonlightPlatforms | (Pulleys & AbyssPaintingPulleyButton))"
+
+[node name="AbyssPainting" parent="." unique_id=691394719 instance=ExtResource("2_kajaq")]
+color = Color(0.49803922, 0, 1, 0.41960785)
+polygon = PackedVector2Array(364, -51, 364, -20, 425, -20, 425, -26, 413, -26, 424, -37, 437, -37, 437, -86, 431, -92, 388, -92, 382, -86, 382, -55, 376, -51)
+
+[node name="AbyssPaintingPulleyButton" parent="AbyssPainting" unique_id=1989296312 instance=ExtResource("6_gqft3")]
+position = Vector2(408, -31)
+rule = "True"
+
+[node name="ToAbyssBelowPainting" parent="AbyssPainting" unique_id=971344572 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 1, 0.49803922, 1)
+position = Vector2(390, -21)
+rotation = 1.5707964
+connects_to = "AbyssBelowPainting"
+rule = "True"
+
+[node name="ToAbyssPaintingCheckpoint" parent="AbyssPainting" unique_id=907292690 instance=ExtResource("4_wewhw")]
+editor_description = "AbyssPainting->AbyssPaintingCheckpoint with selfinfusion requires a slide jump. maybe look into this"
+position = Vector2(381, -43)
+texture = ExtResource("7_645rk")
+connects_to = "AbyssPaintingCheckpoint"
+bidirectional = true
+rule = "AbilityFrameLocking | AbilitySelfInfusion"
+
+[node name="AbyssPaintingCheckpoint" parent="." unique_id=527072005 instance=ExtResource("2_kajaq")]
+color = Color(1, 1, 1, 0.41960785)
+polygon = PackedVector2Array(316, -69, 316, -56, 328, -56, 346, -37, 364, -37, 364, -50, 346, -50, 328, -69)
+
+[node name="Checkpoint20;3" parent="AbyssPaintingCheckpoint" unique_id=1455022095 instance=ExtResource("3_awx2g")]
+position = Vector2(352, -50)
+texture = ExtResource("5_645rk")
+location_name = "Abyss Checkpoint (20,3)"
+location_id = 10098
+rule = "True"
+
+[node name="ToAbyssBelowPainting" parent="AbyssPaintingCheckpoint" unique_id=1244447492 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 1, 0.49803922, 1)
+position = Vector2(346, -28)
+rotation = 1.5707964
+connects_to = "AbyssBelowPainting"
+rule = "True"
+
+[node name="ToAbyssGrapplerBlowerPuzzle" parent="AbyssPaintingCheckpoint" unique_id=822385840 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 0.49803922, 0.24705882, 1)
+position = Vector2(313, -65)
+texture = ExtResource("7_645rk")
+connects_to = "AbyssGrapplerBlowerPuzzle"
+bidirectional = true
+rule = "AbyssMoleHellButton"
+
+[node name="AbyssGrapplerBlowerPuzzle" parent="." unique_id=1706498356 instance=ExtResource("2_kajaq")]
+color = Color(1, 0.49803922, 0.24705882, 0.41960785)
+polygon = PackedVector2Array(167, -92, 167, -67, 209, -67, 215, -61, 275, -61, 280, -55, 311, -55, 311, -93, 214, -93, 207, -85, 207, -75, 184, -75, 179, -80, 179, -87, 172, -92)
+
+[node name="AbyssGrapplerBlowerButton" parent="AbyssGrapplerBlowerPuzzle" unique_id=1133675316 instance=ExtResource("6_gqft3")]
+position = Vector2(191, -80)
+rule = "Lyre & Grapplers"
+
+[node name="ToAbyssWaitingRoom" parent="AbyssGrapplerBlowerPuzzle" unique_id=1110650856 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(163, -78)
+rotation = 3.1415927
+connects_to = "AbyssWaitingRoom"
+rule = "Lyre & Grapplers"
+
+[node name="AbyssWaitingRoom" parent="." unique_id=1575873177 instance=ExtResource("2_kajaq")]
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(70, -50, 70, -37, 100, -37, 106, -43, 173, -43, 173, -57, 167, -62, 167, -92, 106, -92, 100, -86, 100, -61, 88, -50)
+
+[node name="ToAbyssMickeysArmadilloSmasher" parent="AbyssWaitingRoom" unique_id=1502192664 instance=ExtResource("4_wewhw")]
+modulate = Color(0.24705882, 0, 1, 1)
+position = Vector2(78, -57)
+rotation = -1.5707964
+connects_to = "AbyssMickeysArmadilloSmasher"
+rule = "True"
+
+[node name="ToAbyssLoneGrabberPuzzle" parent="AbyssWaitingRoom" unique_id=1542437421 instance=ExtResource("4_wewhw")]
+modulate = Color(0.49803922, 1, 0.24705882, 1)
+position = Vector2(70, -42)
+rotation = 3.1415927
+texture = ExtResource("7_645rk")
+connects_to = "AbyssLoneGrabberPuzzle"
+bidirectional = true
+rule = "AbyssMickeysArmadilloSmasherButton"
+
+[node name="AbyssMickeysArmadilloSmasher" parent="." unique_id=1807675670 instance=ExtResource("2_kajaq")]
+color = Color(0.24705882, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-32, -74, -27, -74, 9, -38, 16, -38, 22, -44, 28, -37, 34, -37, 70, -73, 76, -73, 76, -86, 71, -92, 64, -92, 64, -80, 46, -80, 34, -93, 10, -93, -2, -80, -20, -80, -20, -92, -26, -92, -32, -86)
+
+[node name="AbyssMickeysArmadilloSmasherButton" parent="AbyssMickeysArmadilloSmasher" unique_id=1113243643 instance=ExtResource("6_gqft3")]
+position = Vector2(21, -67)
+rule = "Armadillos"
+
+[node name="AbyssLoneGrabberPuzzle" parent="." unique_id=125425534 instance=ExtResource("2_kajaq")]
+color = Color(0.49803922, 1, 0.24705882, 0.41960785)
+polygon = PackedVector2Array(-176, -38, -176, -50, -170, -56, -145, -56, -134, -68, -134, -92, -56, -92, -49, -86, -50, -56, -44, -50, -20, -50, 4, -26, 16, -26, 22, -20, 28, -26, 40, -26, 64, -49, 64, -36, 34, -7, -15, -7, -26, 5, -56, 5, -56, -8, -27, -8, -21, -15, 2, -15, -20, -38)
+
+[node name="Checkpoint17;2" parent="AbyssLoneGrabberPuzzle" unique_id=1533332615 instance=ExtResource("3_awx2g")]
+position = Vector2(23, -15)
+texture = ExtResource("5_645rk")
+location_name = "Abyss Checkpoint (17,2)"
+location_id = 10099
+rule = "True"
+
+[node name="ToAbyssMickeysArmadilloSmasher" parent="AbyssLoneGrabberPuzzle" unique_id=1597185984 instance=ExtResource("4_wewhw")]
+modulate = Color(0.24705882, 0, 1, 1)
+position = Vector2(-30, -55)
+rotation = -1.5707964
+connects_to = "AbyssMickeysArmadilloSmasher"
+rule = "True"
+
+[node name="ToAbyssLilybadLedge" parent="AbyssLoneGrabberPuzzle" unique_id=1083544831 instance=ExtResource("4_wewhw")]
+position = Vector2(-56, -3)
+texture = ExtResource("7_645rk")
+connects_to = "AbyssLilybadLedge"
+bidirectional = true
+rule = "AbyssFrogMoleButton"
+
+[node name="ToAbyssPreReflection" parent="AbyssLoneGrabberPuzzle" unique_id=911029795 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 1, 1, 1)
+position = Vector2(-120, -71)
+rotation = 3.1415927
+connects_to = "AbyssPreReflection"
+rule = "Grabbers & AbilityFrameLocking"
+
+[node name="AbyssPreReflection" parent="." unique_id=1666722248 instance=ExtResource("2_kajaq")]
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-248, -85, -248, -61, -242, -61, -237, -56, -248, -56, -248, -43, -236, -43, -212, -19, -206, -19, -206, -27, -230, -50, -200, -50, -176, -74, -134, -74, -134, -92, -242, -92)
+
+[node name="Checkpoint15;3" parent="AbyssPreReflection" unique_id=1732747895 instance=ExtResource("3_awx2g")]
+position = Vector2(-213, -60)
+texture = ExtResource("5_645rk")
+location_name = "Abyss Checkpoint (15,3)"
+location_id = 10100
+rule = "True"
+
+[node name="AbyssPreReflectionButton" parent="AbyssPreReflection" unique_id=1272227307 instance=ExtResource("6_gqft3")]
+position = Vector2(-207, -30)
+rule = "True"
+
+[node name="ToAbyssLoneGrabberPuzzle" parent="AbyssPreReflection" unique_id=81446167 instance=ExtResource("4_wewhw")]
+modulate = Color(0.49803922, 1, 0.24705882, 1)
+position = Vector2(-132, -81)
+connects_to = "AbyssLoneGrabberPuzzle"
+rule = "True"
+
+[node name="ToAbyssReflection" parent="AbyssPreReflection" unique_id=1021268269 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 0, 0.24705882, 1)
+position = Vector2(-251, -67)
+rotation = 3.1415927
+texture = ExtResource("7_645rk")
+connects_to = "AbyssReflection"
+bidirectional = true
+rule = "AbyssReflectionButton"
+
+[node name="AbyssLilybadLedge" parent="." unique_id=336959638 instance=ExtResource("2_kajaq")]
+color = Color(1, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-92, -14, -92, -2, -74, -2, -74, 5, -61, 5, -61, -8, -67, -14)
+
+[node name="ToAbyssPostLilybad" parent="AbyssLilybadLedge" unique_id=1057195134 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-98, -5)
+rotation = 3.1415927
+connects_to = "AbyssPostLilybad"
+rule = "LilyBads & AbilityProgressiveRoll*1"
+
+[node name="AbyssPostLilybad" parent="." unique_id=1062465256 instance=ExtResource("2_kajaq")]
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-206, -9, -206, -1, -200, -1, -182, -19, -176, -19, -146, 11, -128, 11, -128, -26, -194, -26, -194, -20)
+
+[node name="ToAbyssLilybadLedge" parent="AbyssPostLilybad" unique_id=1771439842 instance=ExtResource("4_wewhw")]
+position = Vector2(-127, -1)
+connects_to = "AbyssLilybadLedge"
+rule = "LilyBads & AbilityProgressiveRoll*2"
+
+[node name="ToAbyssReflection" parent="AbyssPostLilybad" unique_id=331794695 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 0, 0.24705882, 1)
+position = Vector2(-209.99998, -5.855171)
+rotation = 3.9269907
+scale = Vector2(1.0085341, 1.0085341)
+connects_to = "AbyssReflection"
+rule = "Pulleys & AbilitySoulBond & AbyssPreReflectionButton & AbyssFrogMoleButton"
+
+[node name="AbyssReflection" parent="." unique_id=1124258335 instance=ExtResource("2_kajaq")]
+color = Color(1, 0, 0.24705882, 0.41960785)
+polygon = PackedVector2Array(-374, -68, -374, -55, -266, -55, -266, -62, -254, -62, -254, -74, -261, -74, -266, -68)
+
+[node name="AbyssReflectionButton" parent="AbyssReflection" unique_id=696951794 instance=ExtResource("6_gqft3")]
+position = Vector2(-260, -67)
+scale = Vector2(0.5, 0.5)
+rule = "True"
+
+[node name="ToAbyssPostLilybad" parent="AbyssReflection" unique_id=1796050346 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(-264, -50)
+rotation = 0.7853982
+connects_to = "AbyssPostLilybad"
+rule = "Pulleys & AbyssPreReflectionButton"
+
+[node name="ToAbyssEnd" parent="AbyssReflection" unique_id=1779319975 instance=ExtResource("4_wewhw")]
+modulate = Color(0, 0.7490196, 0.7490196, 1)
+position = Vector2(-376, -72)
+rotation = 3.1415927
+connects_to = "AbyssEnd"
+rule = "AbilitySleep | AbilityDizzy | AbilitySelfInfusion"
+
+[node name="AbyssEnd" parent="." unique_id=416932208 instance=ExtResource("2_kajaq")]
+color = Color(0, 0.7490196, 0.7490196, 0.41960785)
+polygon = PackedVector2Array(-644, -93, -644, -86, -614, -86, -590, -61, -476, -61, -470, -67, -446, -67, -440, -61, -374, -61, -374, -68, -398, -68, -404, -74, -404, -86, -513, -86, -513, -74, -519, -68, -554, -68, -560, -74, -572, -74, -577, -80, -577, -93)
+
+[node name="Mirror Relic" parent="AbyssEnd" unique_id=2043916661 instance=ExtResource("3_awx2g")]
+position = Vector2(-459, -77)
+location_name = "Mirror Relic"
+location_id = 5003
+rule = "True"
+
+[node name="Checkpoint12;3" parent="AbyssEnd" unique_id=200143661 instance=ExtResource("3_awx2g")]
+position = Vector2(-563, -70)
+texture = ExtResource("5_645rk")
+location_name = "Abyss Checkpoint (12,3)"
+location_id = 10108
+rule = "True"
+
+[node name="ToAbyssReflection" parent="AbyssEnd" unique_id=1201948855 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 0, 0.24705882, 1)
+position = Vector2(-375, -66)
+connects_to = "AbyssReflection"
+rule = "True"
+
+[node name="ToSeaCaveAbyssLedge" parent="AbyssEnd" unique_id=1419541604 instance=ExtResource("4_wewhw")]
+modulate = Color(1, 0.24705882, 0, 1)
+position = Vector2(-645, -95)
+rotation = 3.1415927
+connects_to = "SeaCaveAbyssLedge"
+rule = "True"
