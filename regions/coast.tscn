@@ -721,7 +721,7 @@ rule = "SeaCaveBottomPillarWall"
 
 [node name="SeaCaveTop" parent="." unique_id=88575614 instance=ExtResource("2_j6dh7")]
 color = Color(0, 0, 1, 0.41960785)
-polygon = PackedVector2Array(-73, 479, -79, 473, -86, 473, -86, 460, -79, 460, -74, 455, -42, 455, -37, 449, -31, 449, -25, 442, 18, 442, 23, 448, 30, 448, 40, 459, 47, 459, 51, 465, 66, 465, 70, 461, 70, 454, 82, 441, 103, 441, 108, 447, 113, 447, 119, 441, 120, 479, 22, 479, 17, 485, -13, 485, -24, 473, -42, 473, -48, 467, -77, 467, -73, 471)
+polygon = PackedVector2Array(-73, 479, -79, 473, -86, 473, -86, 460, -79, 460, -74, 455, -42, 455, -37, 449, -31, 449, -25, 442, 18, 442, 23, 448, 30, 448, 40, 459, 47, 459, 51, 465, 66, 465, 70, 461, 70, 454, 82, 441, 103, 441, 108, 447, 113, 447, 120, 442, 120, 479, 22, 479, 17, 485, -13, 485, -24, 473, -42, 473, -48, 467, -77, 467, -73, 471)
 
 [node name="SeaCaveSlope" parent="." unique_id=620044879 instance=ExtResource("2_j6dh7")]
 editor_description = "does this need to be its own region? probably not"
@@ -843,6 +843,28 @@ rotation = 0.7853982
 connects_to = "SeaCavePrePillars"
 rule = "SeaCaveElevatorButton & Bumpers & RailPlatforms & AbilityProgressiveRoll*3"
 
+[node name="SeaCaveAbyssLedge" parent="." unique_id=1637364104 instance=ExtResource("2_j6dh7")]
+color = Color(1, 0.24705882, 0, 0.41960785)
+polygon = PackedVector2Array(120, 442, 120, 461, 126, 461, 143, 443, 143, 436, 131, 436, 125, 442)
+
+[node name="SeaCaveTopPillarWall" parent="SeaCaveAbyssLedge" unique_id=165428948 instance=ExtResource("3_hpt3t")]
+position = Vector2(124, 455)
+scale = Vector2(0.5, 0.5)
+rule = "Bumpers & RailPlatforms & AbilityDizzy & AbilityProgressiveRoll*3"
+
+[node name="ToSeaCaveTop" parent="SeaCaveAbyssLedge" unique_id=1930765490 instance=ExtResource("7_gqd0c")]
+modulate = Color(0, 0, 1, 1)
+position = Vector2(118, 444)
+rotation = 3.1415927
+connects_to = "SeaCaveTop"
+rule = "True"
+
+[node name="ToAbyssEnd" parent="SeaCaveAbyssLedge" unique_id=1613651927 instance=ExtResource("7_gqd0c")]
+modulate = Color(0, 0.7490196, 0.7490196, 1)
+position = Vector2(145, 446)
+connects_to = "AbyssEnd"
+rule = "True"
+
 [node name="SeaCavePrePillars" parent="." unique_id=1077329956 instance=ExtResource("2_j6dh7")]
 color = Color(0.24705882, 0.24705882, 0.24705882, 0.41960785)
 polygon = PackedVector2Array(96, 530, 106, 530, 125, 544, 145, 544, 145, 513, 135, 513, 135, 536, 117, 520, 96, 520)
@@ -855,8 +877,7 @@ rule = "True"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(150, 514)
 connects_to = "SeaCavePillars"
-rule = "False & SeaCaveBottomPillarWall & Pulleys & SeaCaveElevatorButton & AbilitySoulBond"
-todo = true
+rule = "SeaCaveTopPillarWall & SeaCaveBottomPillarWall & Pulleys & SeaCaveElevatorButton & AbilitySoulBond"
 
 [node name="ToSeaCaveElevator" parent="SeaCavePrePillars" unique_id=1229129397 instance=ExtResource("7_gqd0c")]
 position = Vector2(93, 528)
