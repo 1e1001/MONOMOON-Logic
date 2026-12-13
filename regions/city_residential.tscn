@@ -1,0 +1,1345 @@
+[gd_scene format=3 uid="uid://d18gqkumrwghn"]
+
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_n4o36"]
+[ext_resource type="Texture2D" uid="uid://c3slvnj6x24ap" path="res://update_city.png" id="2_gs58u"]
+[ext_resource type="Script" uid="uid://byfgifvau4wpi" path="res://subregion.gd" id="2_qkp1m"]
+[ext_resource type="Texture2D" uid="uid://cxux74aobbdl5" path="res://crystal_sea_tile.png" id="2_yw8yc"]
+[ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="3_8wfmw"]
+[ext_resource type="Texture2D" uid="uid://d3jtxvwqqhgy6" path="res://crystal_earth_tile.png" id="3_gs58u"]
+[ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="4_ofpae"]
+[ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="5_amggv"]
+[ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="6_wor10"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="7_2tn0d"]
+[ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="8_she80"]
+[ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="9_uk4yd"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="10_m4ljj"]
+[ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="11_otf5x"]
+[ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="13_0oxcg"]
+[ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="14_0oxcg"]
+
+[node name="CityResidential" type="Node2D" unique_id=994604743]
+
+[node name="MAP" type="TextureRect" parent="." unique_id=74109518]
+visible = false
+texture_filter = 1
+offset_left = -199.00002
+offset_top = -270.0
+offset_right = 5801.0
+offset_bottom = 2158.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_n4o36")
+expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="UpdateCity" type="Sprite2D" parent="MAP" unique_id=1461277572]
+position = Vector2(5667.2026, 1519.2927)
+scale = Vector2(0.32688543, 0.32688537)
+texture = ExtResource("2_gs58u")
+metadata/_edit_lock_ = true
+
+[node name="CityCatacombsEntrance" type="Polygon2D" parent="." unique_id=723195089 groups=["Regions"]]
+position = Vector2(-20, 214)
+color = Color(0.34440094, 0.32041562, 0.63178957, 0.28235295)
+polygon = PackedVector2Array(2901, 524, 2901, 555, 2931, 555, 2931, 524)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CityCatacombsEntrance" unique_id=1925984170]
+z_index = 1
+position = Vector2(2900, 545.00006)
+rotation = 3.1370394
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CatacombsCityEntranceAndRitualRoom"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection" type="Sprite2D" parent="CityCatacombsEntrance" unique_id=2089775457]
+z_index = 1
+position = Vector2(2931.0002, 550.00006)
+rotation = -0.009655554
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorTop"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityRailPulleyRoom" type="Polygon2D" parent="." unique_id=1236436951 groups=["Regions"]]
+position = Vector2(154, 280)
+color = Color(0.34440094, 0.32041562, 0.63178957, 0.28235295)
+polygon = PackedVector2Array(2901, 524, 2901, 566, 2901, 612, 2913, 612, 2913, 566, 2925, 566, 2925, 572, 2932, 572, 2932, 566, 2944, 566, 2944, 554, 2938, 554, 2938, 530, 2931, 524)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1113192680]
+z_index = 1
+position = Vector2(2901, 527.00006)
+rotation = -3.157162
+scale = Vector2(0.4033368, 0.34221599)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityDiamondGrid"
+bidirectional = true
+rule = "RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1386528336]
+z_index = 1
+position = Vector2(2946.0002, 560)
+rotation = -3.157162
+scale = Vector2(0.4033368, 0.34221599)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityHourglassDoor"
+bidirectional = true
+rule = "CityRailPulleyRoomButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1290892712]
+z_index = 1
+position = Vector2(2906, 617)
+rotation = -4.734727
+scale = Vector2(0.48463172, 0.38818175)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorBottom"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityRailPulleyRoomButton" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=475729650 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2929, 568)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityBelowHourglassCheckpoint" type="Polygon2D" parent="." unique_id=1934866318 groups=["Regions"]]
+position = Vector2(208, 336)
+color = Color(0.6117647, 0.23921569, 0, 0.40392157)
+polygon = PackedVector2Array(2872, 547, 2872, 565, 2919, 565, 2919, 558, 3004, 558, 3004, 546, 2997, 546, 2980, 528, 2955, 528, 2955, 547)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1465550485]
+z_index = 1
+position = Vector2(2955.9998, 531)
+rotation = 3.1261454
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityHourglassDoor"
+rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=649784986]
+z_index = 1
+position = Vector2(2873, 565)
+rotation = 1.571591
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorBottom"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1222172208]
+z_index = 1
+position = Vector2(3003.9998, 548)
+rotation = 0.017162442
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityBelowHourglass"
+rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityHourglassDoor" type="Polygon2D" parent="." unique_id=1307407293 groups=["Regions"]]
+position = Vector2(217, 273)
+color = Color(0.6776023, 9.62615e-08, 0.3533351, 0.28235295)
+polygon = PackedVector2Array(3001, 555, 2916, 555, 2911, 561, 2886, 561, 2886, 574, 2911, 574, 2916, 580, 2922, 580, 2940, 598, 2946, 598, 2946, 591, 2929, 573, 3001, 573, 3001.0002, 563.7677)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="checkpoint" type="Sprite2D" parent="CityHourglassDoor" unique_id=152556025]
+position = Vector2(2951, 567.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (27,6)"
+location_id = 10079
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection2" type="Sprite2D" parent="CityHourglassDoor" unique_id=425791699]
+z_index = 1
+position = Vector2(2941.9998, 603.00006)
+rotation = 1.5651413
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityBelowHourglassCheckpoint"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CityHourglassDoor" unique_id=706420728]
+editor_description = "Need to map to here from the jungle switch while  holding moon down"
+modulate = Color(1, 0.14901961, 0.24313726, 1)
+z_index = 1
+position = Vector2(3006, 564.00006)
+rotation = 0.019586444
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityHourglassRoom"
+bidirectional = true
+todo = true
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="CityHourglassDoor/connection3" unique_id=1773524580]
+offset_left = -20.797068
+offset_top = -29.912672
+offset_right = 25.202932
+offset_bottom = -6.912672
+text = "TODO"
+
+[node name="CityBelowHourglass" type="Polygon2D" parent="." unique_id=1379287901 groups=["Regions"]]
+position = Vector2(327, 323)
+color = Color(0.22352941, 0.43529412, 0, 0.35686275)
+polygon = PackedVector2Array(2938, 541, 2933, 547, 2933, 553, 2927, 559, 2885, 559, 2885, 571, 2911, 571, 2921, 571, 2925, 566, 2938, 566, 2950, 566, 2950, 541)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityBelowHourglass" unique_id=1698425669]
+z_index = 1
+position = Vector2(2937, 567)
+rotation = 1.5651413
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEastDistrict"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityTrackMiddle" type="Polygon2D" parent="." unique_id=1144394208 groups=["Regions"]]
+position = Vector2(224, 468)
+color = Color(0.30955175, 0.001560784, 1, 0.35686275)
+polygon = PackedVector2Array(2927, 559, 2885, 559, 2885, 571, 2904, 571, 2916, 583, 2927, 583, 2927, 567)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection3" type="Sprite2D" parent="CityTrackMiddle" unique_id=1713656299]
+z_index = 1
+position = Vector2(2930, 558)
+rotation = 0.02101624
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTrackEast"
+rule = "CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="CityTrackMiddle" unique_id=219302393]
+z_index = 1
+position = Vector2(2882, 567)
+rotation = -3.101894
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEastDistrict"
+rule = "CrystalTiles | YellowCrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CitySouthDistrict" type="Polygon2D" parent="." unique_id=2051205963 groups=["Regions"]]
+position = Vector2(195, 533)
+color = Color(0.7029804, 0, 0.13556334, 0.35686275)
+polygon = PackedVector2Array(2919, 524, 2885, 559, 2885, 572, 2927, 572, 3020, 572, 2998, 595, 2992, 595, 2992, 608, 2998, 602, 3004, 602, 3034, 572, 3065, 572, 3083, 572, 3100, 572, 3131, 572, 3131, 566, 3137, 566, 3143, 560, 3143, 547, 3130, 547, 3095, 547, 3095, 541, 3083, 541, 3083, 553, 3130, 553, 3136, 559, 3130, 559, 3125, 565, 3101, 565, 3083, 565, 3083, 553, 3040, 553, 3035, 548, 3036, 524)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CitySouthDistrictGear" type="Sprite2D" parent="CitySouthDistrict" unique_id=1885953637 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3071.4375, 561.875)
+scale = Vector2(0.45312765, 0.48958355)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "RailPlatforms"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection3" type="Sprite2D" parent="CitySouthDistrict" unique_id=1966991511]
+z_index = 1
+position = Vector2(3106, 543)
+rotation = -1.5709679
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityClimbToUndergroundDrop"
+rule = "CrystalTiles | GreenCrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="CitySouthDistrict" unique_id=1432444779]
+z_index = 1
+position = Vector2(3086.0002, 539)
+rotation = 4.694829
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CitySouthDistrictElevator"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityTrackEast" type="Polygon2D" parent="." unique_id=1526698038 groups=["Regions"]]
+position = Vector2(272, 467)
+color = Color(0.4809608, 0.34530538, 0, 0.35686275)
+polygon = PackedVector2Array(2927, 559, 2885, 559, 2885, 565, 2922, 565, 2939, 584, 2964, 584, 2994, 584, 2994, 572, 2994, 559, 2988, 553, 2988, 542, 2981, 542, 2981, 572, 2975, 578, 2964, 578, 2964, 559)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection3" type="Sprite2D" parent="CityTrackEast" unique_id=467897587]
+z_index = 1
+position = Vector2(2882, 567)
+rotation = -3.101894
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTrackMiddle"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="CityTrackEast" unique_id=1355174412]
+z_index = 1
+position = Vector2(2951.0005, 558)
+rotation = -1.5892369
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTrackAlcove"
+rule = "(CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles)) & RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection5" type="Sprite2D" parent="CityTrackEast" unique_id=699086508]
+z_index = 1
+position = Vector2(2990.0002, 545.00006)
+rotation = -1.5892369
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEastDistrict"
+rule = "(CrystalTiles | BlueCrystalTiles) & Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityTrackAlcove" type="Polygon2D" parent="." unique_id=225063725 groups=["Regions"]]
+position = Vector2(275, 433)
+color = Color(0, 0.4509804, 0.12941177, 0.4862745)
+polygon = PackedVector2Array(2900, 563, 2894, 569, 2894, 576, 2912.4863, 576.00006, 2918, 570, 2936, 570, 2936, 593, 2943, 593, 2954, 593, 2949, 588, 2949, 576, 2943, 576, 2943, 569, 2937, 563)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection5" type="Sprite2D" parent="CityTrackAlcove" unique_id=1823418970]
+z_index = 1
+position = Vector2(2940, 592)
+rotation = -4.715841
+scale = Vector2(0.49481815, 0.49481815)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTrackEast"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="location" type="Sprite2D" parent="CityTrackAlcove" unique_id=1203066297]
+position = Vector2(2902.0002, 571.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("11_otf5x")
+script = ExtResource("6_wor10")
+location_name = "City Quill (27,3)"
+location_id = 2017
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CityClimbToUndergroundDrop" type="Polygon2D" parent="." unique_id=1907335485 groups=["Regions"]]
+position = Vector2(392, 489)
+color = Color(0, 0.4509804, 0.12941177, 0.4862745)
+polygon = PackedVector2Array(2934, 561, 2916, 579, 2909, 579, 2909, 586, 2916, 586, 2922, 586, 2938, 569, 2946, 561, 2946, 549, 2927, 549, 2922, 543, 2915, 543, 2909, 543, 2909, 549, 2915, 549, 2915, 555, 2933, 555, 2938, 561)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection3" type="Sprite2D" parent="CityClimbToUndergroundDrop" unique_id=2054409732]
+z_index = 1
+position = Vector2(2916, 588)
+rotation = 1.558538
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CitySouthDistrict"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="CityClimbToUndergroundDrop" unique_id=1637236635]
+z_index = 1
+position = Vector2(2918.9998, 540)
+rotation = -1.5709679
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityUndergroundDropEntrance"
+rule = "(CrystalTiles | GreenCrystalTiles) & CitySouthDistrictGear"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityUndergroundDropEntrance" type="Polygon2D" parent="." unique_id=807566479 groups=["Regions"]]
+position = Vector2(389, 459)
+color = Color(0.31874275, 0.4109833, 9.62615e-08, 0.4862745)
+polygon = PackedVector2Array(2918, 562, 2913, 567, 2918, 567, 2925, 567, 2930, 562, 2955, 562, 2955, 549, 2949, 543, 2915, 543, 2915, 549, 2925, 549, 2930, 555, 2924, 555)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CityUndergroundDropEntranceButton" type="Sprite2D" parent="CityUndergroundDropEntrance" unique_id=1282080249 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2943, 557)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection4" type="Sprite2D" parent="CityUndergroundDropEntrance" unique_id=1272674726]
+z_index = 1
+position = Vector2(2958, 556)
+rotation = 0.013263226
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityUndergroundDrop"
+rule = "CityUndergroundDropEntranceButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityUndergroundDrop" type="Polygon2D" parent="." unique_id=1928274581 groups=["Regions"]]
+position = Vector2(435, 465)
+color = Color(4.3317675e-07, 0.40806574, 0.5366071, 0.4862745)
+polygon = PackedVector2Array(2915, 562, 2915, 599, 2915, 718, 2921, 718, 2921, 543, 2915, 543)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CitySouthDistrictElevator" type="Polygon2D" parent="." unique_id=1490228957 groups=["Regions"]]
+position = Vector2(354, 459)
+color = Color(0.48250103, 0.0028387518, 0.8340048, 0.4862745)
+polygon = PackedVector2Array(2924, 567, 2924, 613, 2936, 613, 2935.693, 591.9567, 2942, 586, 2942, 550, 2945, 550, 2945, 543, 2920, 543, 2920, 549, 2924, 549)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection4" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=667688160]
+z_index = 1
+position = Vector2(2947.0002, 546.00006)
+rotation = -0.010350347
+scale = Vector2(0.33800796, 0.33800793)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityUndergroundDropEntrance"
+bidirectional = true
+rule = "CityUndergroundDropEntranceButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection5" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=743140314]
+z_index = 1
+position = Vector2(2917.9998, 546)
+rotation = -0.010350347
+scale = Vector2(0.33800796, 0.33800793)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityEastDistrict"
+bidirectional = true
+rule = "CityUndergroundDropEntranceButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityOrbTower" type="Polygon2D" parent="." unique_id=1316382919 groups=["Regions"]]
+position = Vector2(393, 377)
+color = Color(0.22352941, 0.43529412, 0, 0.35686275)
+polygon = PackedVector2Array(2903, 565, 2896, 565, 2891, 559, 2885, 559, 2885, 572, 2891, 572, 2896, 577, 2896, 583, 2903, 583, 2909, 589, 2909, 595, 2915, 595, 2921, 601, 2921, 607, 2932, 607, 2950, 607, 2950, 604, 2950, 548, 2956, 542, 2956, 523, 2950, 517, 2932, 517, 2926, 523, 2926, 541, 2932, 547, 2932, 601, 2927, 601, 2927, 596, 2915, 584, 2915, 577, 2908, 577, 2903, 572)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityOrbTower" unique_id=1312254973]
+z_index = 1
+position = Vector2(2886, 568)
+rotation = 3.1365137
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEastDistrict"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="location" type="Sprite2D" parent="CityOrbTower" unique_id=418648562]
+position = Vector2(2941, 525.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "City Red Orb (28,5)"
+location_id = 3201
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CityConstellationSlab" type="Polygon2D" parent="." unique_id=672601622 groups=["Regions"]]
+position = Vector2(106, 521)
+color = Color(0.22352941, 0.43529412, 0, 0.35686275)
+polygon = PackedVector2Array(2925, 547, 2765, 547, 2710, 547, 2663, 547, 2663, 560, 2715, 559, 2745, 589, 2728, 589, 2705, 613, 2697, 613, 2697, 620, 2710, 620, 2733, 595, 2896, 595, 2901, 589, 2920, 589, 2925, 584, 2962, 584, 2962, 560, 2950, 560, 2950, 547)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection4" type="Sprite2D" parent="CityConstellationSlab" unique_id=411094884]
+z_index = 1
+position = Vector2(2956, 561)
+rotation = -1.555517
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEastDistrict"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="checkpoint" type="Sprite2D" parent="CityConstellationSlab" unique_id=491656953]
+position = Vector2(2939.0002, 576.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (26,2)"
+location_id = 10026
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection5" type="Sprite2D" parent="CityConstellationSlab" unique_id=2045916045]
+z_index = 1
+position = Vector2(2967.0002, 578)
+rotation = -0.0038764477
+scale = Vector2(0.71177584, 0.71177584)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CitySouthDistrict"
+rule = "AbilityProgressiveRoll*3"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Sprite2D" type="Sprite2D" parent="CityConstellationSlab/connection5" unique_id=622316885]
+position = Vector2(-0.000726223, 9.10759e-05)
+scale = Vector2(0.47521034, 0.47521034)
+texture = ExtResource("13_0oxcg")
+metadata/_edit_lock_ = true
+
+[node name="CityHourglassRoomEscape" type="Polygon2D" parent="." unique_id=176667880 groups=["Regions"]]
+position = Vector2(394, 318)
+color = Color(0.2852242, 0.06700609, 0.99999994, 0.35686275)
+polygon = PackedVector2Array(2883, 546, 2883, 559, 2883, 571, 2911, 571, 2919, 571, 2925, 565, 2962, 565, 2962, 546)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityHourglassRoomEscape" unique_id=967974390]
+z_index = 1
+position = Vector2(2902, 571)
+rotation = 1.5651413
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEastDistrict"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CityHourglassRoomEscape" unique_id=463270781]
+z_index = 1
+position = Vector2(2883.0002, 555.00006)
+rotation = 3.140596
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityBelowHourglass"
+bidirectional = true
+rule = "AbilitySelfInfusion"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityEastDistrict" type="Polygon2D" parent="." unique_id=1881858035 groups=["Regions"]]
+position = Vector2(382, 343)
+color = Color(1, 1, 1, 0.2901961)
+polygon = PackedVector2Array(2883, 546, 2883, 559, 2883, 563, 2877, 569, 2869, 569, 2835, 569, 2817, 587, 2811, 587, 2799, 600, 2788, 599, 2788, 587, 2685, 587, 2667, 587, 2667, 611, 2679, 611, 2680, 606, 2685, 600, 2721, 600, 2726, 606, 2806, 606, 2811, 600, 2817, 600, 2817, 606, 2833.9922, 606, 2824, 617, 2763, 617, 2763, 629, 2763, 642, 2752, 653, 2710, 653, 2703, 659, 2644, 659, 2661, 642, 2662, 636, 2662, 623, 2631, 623, 2631, 636, 2654, 636, 2638, 653, 2590, 653, 2590, 695, 2595, 690, 2602, 690, 2602, 684, 2632, 684, 2643, 695, 2650, 695, 2656, 702, 2680, 702, 2680, 696, 2704, 696, 2709, 702, 2691, 720, 2674, 720, 2674, 738, 2685, 738, 2685, 731, 2692, 731, 2716, 707, 2722, 707, 2722, 702, 2722, 677, 2614, 677, 2614, 672, 2625, 660, 2631, 660, 2631, 666, 2710, 666, 2715, 660, 2759, 660, 2781, 636, 2799, 635, 2800, 630, 2817, 630, 2817, 635, 2823, 642, 2830, 642, 2847, 659, 2871, 659, 2871, 666, 2887, 666, 2887, 659, 2878, 659, 2878, 653, 2853, 653, 2836, 635, 2829, 635, 2824, 629, 2824, 624, 2829, 624, 2846.7622, 606, 2860, 606, 2877, 623, 2896, 623, 2896, 605, 2896, 593, 2872, 593, 2866, 599, 2824, 599, 2824, 593, 2841, 576, 2883, 576, 2925, 576, 2925, 546)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection3" type="Sprite2D" parent="CityEastDistrict" unique_id=226300196]
+z_index = 1
+position = Vector2(2890, 546)
+rotation = 4.7326307
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityBelowHourglass"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection5" type="Sprite2D" parent="CityEastDistrict" unique_id=524611920]
+z_index = 1
+position = Vector2(2872, 668)
+rotation = -4.7226777
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTrackEast"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="checkpoint" type="Sprite2D" parent="CityEastDistrict" unique_id=1891735198]
+position = Vector2(2642.0002, 629)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (26,4)"
+location_id = 10034
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection2" type="Sprite2D" parent="CityEastDistrict" unique_id=1342041145]
+z_index = 1
+position = Vector2(2898, 595)
+rotation = 0.02101624
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityOrbTower"
+rule = "CrystalTiles | YellowCrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="CityEastDistrict" unique_id=880338876]
+z_index = 1
+position = Vector2(2724.0002, 686)
+rotation = 0.02101624
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTrackMiddle"
+rule = "CrystalTiles | YellowCrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection6" type="Sprite2D" parent="CityEastDistrict" unique_id=618278968]
+z_index = 1
+position = Vector2(2673, 729)
+rotation = -3.158144
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityConstellationSlab"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityHourglassRoom" type="Polygon2D" parent="." unique_id=1408152759 groups=["Regions"]]
+position = Vector2(333, 276)
+color = Color(0.8352941, 0.8862745, 0, 0.34509805)
+polygon = PackedVector2Array(2938, 541, 2933, 541, 2933, 552, 2895, 552, 2895, 559, 2895, 571, 2911, 571, 2921, 571, 2933, 571, 2938, 566, 2987, 565, 2987, 558, 2992, 553, 3005, 553, 3015, 564, 3004, 564, 3004, 588, 3011, 588, 3011, 571, 3023, 571, 3023, 558, 3011, 546, 2993, 546, 2993, 541, 2950, 541)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityHourglassRoom" unique_id=470399397]
+z_index = 1
+position = Vector2(3007, 588)
+rotation = 1.5651413
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityHourglassRoomEscape"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="location" type="Sprite2D" parent="CityHourglassRoom" unique_id=490636576]
+position = Vector2(2962, 558.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "Hourglass Relic"
+location_id = 5004
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CityCrystalGenerators" type="Polygon2D" parent="." unique_id=1055859848 groups=["Regions"]]
+position = Vector2(-67, 364)
+color = Color(0.34440094, 0.32041562, 0.63178957, 0.28235295)
+polygon = PackedVector2Array(2846, 526, 2846, 555, 2935, 555, 2924, 566, 2918, 566, 2912, 572, 2864, 572, 2858, 566, 2852, 566, 2842, 555, 2846, 555, 2846, 537, 2840, 537, 2840, 543, 2834, 548, 2834, 555, 2852, 572, 2852, 579, 2864, 579, 2876, 591, 2883, 591, 2883, 596, 2895, 596, 2895, 591, 2901, 591, 2912, 579, 2925, 579, 2925, 572, 2942, 555, 2942, 548, 2937, 543, 2936, 537, 2931, 537, 2931, 526)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityCrystalGenerators" unique_id=405618479]
+z_index = 1
+position = Vector2(2934, 539)
+rotation = -1.5905987
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorBottom"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CityCrystalGenerators" unique_id=166262820]
+z_index = 1
+position = Vector2(2842, 539)
+rotation = -1.5905987
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityWestOfGenerators"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityWestOfGenerators" type="Polygon2D" parent="." unique_id=409662274 groups=["Regions"]]
+position = Vector2(-67, 364)
+color = Color(0.6523259, 0.020776361, 0.45707345, 0.28235295)
+polygon = PackedVector2Array(2713, 526, 2713, 537, 2708, 541, 2697, 542, 2697, 548, 2732, 548, 2737, 554, 2792.0415, 554.2781, 2803, 542, 2817, 542, 2822, 536, 2846, 536, 2846, 526)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="CityWestOfGenerators" unique_id=372085496]
+z_index = 1
+position = Vector2(2844, 529)
+rotation = -0.004583597
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityCrystalGenerators"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityElevatorTop" type="Polygon2D" parent="." unique_id=24203715 groups=["Regions"]]
+position = Vector2(10, 214)
+color = Color(0.6907036, 0, 0.26447588, 0.28235295)
+polygon = PackedVector2Array(2901, 524, 2901, 548, 2901, 565.85284, 2889, 566, 2872, 584, 2835, 584, 2835, 591, 2878, 591, 2895, 573, 2901, 573, 2956, 573, 2985, 543, 2998, 543, 3003, 537, 3040, 537, 3045, 543, 3057, 543, 3088, 543, 3099, 531, 3118, 531, 3141, 507, 3154, 507, 3154, 500, 3135, 500, 3111, 524, 2985, 524)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="CityElevatorTop" unique_id=1465377231]
+z_index = 1
+position = Vector2(2901, 539)
+rotation = -3.1286514
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityCatacombsEntrance"
+rule = "(AbilityProgressiveRoll*2 & (YellowCrystalTiles | CrystalTiles)) | AbilitySelfInfusion"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection2" type="Sprite2D" parent="CityElevatorTop" unique_id=907382179]
+z_index = 1
+position = Vector2(2928.0002, 572.99994)
+rotation = -1.5717951
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorBottom"
+bidirectional = true
+rule = "RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="AboveCrystalGeneratorsEastButton" type="Sprite2D" parent="CityElevatorTop" unique_id=1259783498 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2842, 587)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityElevatorBottom" type="Polygon2D" parent="." unique_id=242853166 groups=["Regions"]]
+position = Vector2(10, 214)
+color = Color(0.33602476, 0.40602988, 0, 0.28235295)
+polygon = PackedVector2Array(2938, 693, 2920, 693, 2920, 687, 2854, 687, 2854, 676, 2860, 676, 2860, 656, 2919, 656, 2919, 573, 2938, 573, 2938, 656, 3009, 656, 3015, 650, 3033, 650, 3039, 656, 3039, 687, 3094, 687, 3094, 705, 3014, 704, 3009, 699, 3009, 693, 2967, 693, 2962, 687, 2938, 687)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="checkpoint" type="Sprite2D" parent="CityElevatorBottom" unique_id=1236522692]
+position = Vector2(2901.0002, 680.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (25,5)"
+location_id = 10042
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection" type="Sprite2D" parent="CityElevatorBottom" unique_id=1395174844]
+z_index = 1
+position = Vector2(2852, 680.99994)
+rotation = -3.1286514
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityCrystalGenerators"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection2" type="Sprite2D" parent="CityElevatorBottom" unique_id=1665975662]
+z_index = 1
+position = Vector2(3086.9998, 688)
+rotation = 4.715846
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityBelowHourglassCheckpoint"
+rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityEastOfElevator" type="Polygon2D" parent="." unique_id=592961502 groups=["Regions"]]
+position = Vector2(148, 168)
+color = Color(0.11372549, 0.43529412, 0.31764707, 0.44705883)
+polygon = PackedVector2Array(3015, 540, 3015, 546, 3052, 546, 3052, 534, 3046, 528, 3046, 522, 3003, 522, 2998, 517, 2991, 517, 2991, 517, 2991, 522, 3009, 540)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityEastOfElevator" unique_id=1731557263]
+z_index = 1
+position = Vector2(3015, 547.0001)
+rotation = -3.656973
+scale = Vector2(0.37537792, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorTop"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityEntranceLedge" type="Polygon2D" parent="." unique_id=501655086 groups=["Regions"]]
+position = Vector2(166, 97)
+color = Color(0.11372549, 0.43529412, 0.31764707, 0.44705883)
+polygon = PackedVector2Array(3015, 540, 3051, 540, 3051, 533, 3046, 528, 3046, 522, 3003, 522, 2998, 517, 2991, 517, 2991, 517, 2991.0002, 523.51416, 2991, 540)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="CityEntranceLedge" unique_id=1413293289]
+z_index = 1
+position = Vector2(2991.9998, 536)
+rotation = -3.1608129
+scale = Vector2(0.35107672, 0.3372421)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEntrance"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityEastOfEntranceCorridorLower" type="Polygon2D" parent="." unique_id=891811052 groups=["Regions"]]
+position = Vector2(226, 113)
+color = Color(0.7008593, 0, 0.1889821, 0.44705883)
+polygon = PackedVector2Array(3069, 529, 3069, 524, 3063, 523, 3063, 517, 3051, 517, 2998, 517, 2991, 517, 2991, 517, 2991, 530)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityEastOfEntranceCorridorLower" unique_id=1723690272]
+z_index = 1
+position = Vector2(2991, 523.00006)
+rotation = -5.385186
+scale = Vector2(0.37537792, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityEntranceLedge"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityEastOfEntranceCorridorUpper" type="Polygon2D" parent="." unique_id=1619998307 groups=["Regions"]]
+position = Vector2(173, 102)
+color = Color(0.37917483, 0.28260627, 0.7001537, 0.44705883)
+polygon = PackedVector2Array(3098, 517, 3098, 511, 3104, 511, 3104, 506, 3110, 505, 3110, 499, 3056, 499, 3044, 499, 3044, 504, 3032, 504, 3032, 517, 3037.8647, 517)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=1504771835]
+z_index = 1
+position = Vector2(3038.0002, 515)
+rotation = 1.581097
+scale = Vector2(0.37537792, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEntranceLedge"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection2" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=231445939]
+z_index = 1
+position = Vector2(3051.0002, 497.99994)
+rotation = 4.44877
+scale = Vector2(0.37537792, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerOutside"
+rule = "BlueCrystalTiles | CrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Quill" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=2108865445]
+position = Vector2(3058, 510.24997)
+scale = Vector2(0.3333342, 0.35416645)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "City Quill (27,9)"
+location_id = 2018
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="EngineerTowerOutside" type="Polygon2D" parent="." unique_id=1967292652 groups=["Regions"]]
+position = Vector2(144, 72)
+color = Color(0.6303837, 0.22149783, 0, 0.44705883)
+polygon = PackedVector2Array(3212, 516, 3212, 491, 3110, 490, 3043, 490, 2996, 490, 2996, 517, 3062, 517, 3073, 529, 3080.652, 529, 3085, 529, 3074, 516)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="EngineerTowerOutside" unique_id=270921782]
+z_index = 1
+position = Vector2(3075.0002, 529)
+rotation = 1.182285
+scale = Vector2(0.35468903, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEastOfEntranceCorridorUpper"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Label" type="Label" parent="EngineerTowerOutside" unique_id=320034533]
+offset_left = 3132.0
+offset_top = 496.0
+offset_right = 3178.0
+offset_bottom = 519.0
+text = "TODO"
+
+[node name="connection2" type="Sprite2D" parent="EngineerTowerOutside" unique_id=504572873]
+z_index = 1
+position = Vector2(3029.264, 489.00375)
+rotation = -4.717385
+scale = Vector2(0.48629645, 0.48097563)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerOutside"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="EngineerTowerOutsideLedge" type="Polygon2D" parent="." unique_id=458018703 groups=["Regions"]]
+position = Vector2(144, 72)
+color = Color(0.9771692, 2.0599962e-05, 0.6702017, 0.44705883)
+polygon = PackedVector2Array(2997, 468, 2997, 488, 3048, 488, 3048, 468)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="EngineerTowerOutsideLedge" unique_id=1006053186]
+z_index = 1
+position = Vector2(3013, 488.99997)
+rotation = -1.5892429
+scale = Vector2(0.48629645, 0.48097563)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerOutsideLedge"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="UnlockCityPainting" type="Sprite2D" parent="EngineerTowerOutsideLedge" unique_id=1067228654 groups=["Events"]]
+position = Vector2(3040, 476.00006)
+scale = Vector2(1.0000038, 1.0499986)
+texture = ExtResource("14_0oxcg")
+script = ExtResource("4_ofpae")
+rule = "True
+"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CitySidePathCorner" type="Polygon2D" parent="." unique_id=1410447552 groups=["Regions"]]
+position = Vector2(256, 137)
+color = Color(0.121523805, 0.3691817, 0.6702284, 0.44705883)
+polygon = PackedVector2Array(3073, 528, 3088, 528, 3088, 518, 3088, 508, 3070, 508, 3070, 487, 3064, 487, 3064, 494, 3058, 494, 3058, 500, 3051, 500, 3051, 505, 3057, 511, 3063, 517)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection4" type="Sprite2D" parent="CitySidePathCorner" unique_id=607202759]
+z_index = 1
+position = Vector2(3042.0002, 484.0001)
+rotation = -5.5630884
+scale = Vector2(1.254761, 0.6145823)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityEastOfEntranceCorridorUpper"
+bidirectional = true
+rule = "(GreenCrystalTiles | CrystalTiles) & Pulleys & CityPulleyButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityTopCorridor" type="Polygon2D" parent="." unique_id=1055790301 groups=["Regions"]]
+position = Vector2(199, 174)
+color = Color(0, 0.43481445, 0.36998346, 0.44705883)
+polygon = PackedVector2Array(3119, 504, 3125, 498, 3132, 498, 3132, 491, 3118, 491, 3112, 497, 3012, 498, 3006, 504, 3006, 528, 3012, 528, 3012, 510, 3018, 510, 3019, 516, 3025, 516, 3025, 505)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="CityTopCorridor" unique_id=1980874717]
+z_index = 1
+position = Vector2(3008.9998, 526.00006)
+rotation = -4.717385
+scale = Vector2(0.35107672, 0.3372421)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityPit"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection2" type="Sprite2D" parent="CityTopCorridor" unique_id=2058233588]
+z_index = 1
+position = Vector2(3022, 514)
+rotation = -4.717385
+scale = Vector2(0.3407109, 0.3372421)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityCheckpointSlide"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityPulleyButton" type="Sprite2D" parent="CityTopCorridor" unique_id=1987326664 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3128, 495)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityPit" type="Polygon2D" parent="." unique_id=1446093442 groups=["Regions"]]
+position = Vector2(199, 174)
+color = Color(0.3067434, 0.009925524, 0.99999994, 0.44705883)
+polygon = PackedVector2Array(3025, 541, 3006, 541, 3006, 528, 3025, 528)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection3" type="Sprite2D" parent="CityPit" unique_id=451302367]
+z_index = 1
+position = Vector2(3017.0002, 525.00006)
+rotation = -1.5512985
+scale = Vector2(0.34071094, 0.33724207)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityCheckpointSlide"
+rule = "BlueCrystalTiles | CrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection5" type="Sprite2D" parent="CityPit" unique_id=1832627351]
+z_index = 1
+position = Vector2(3004, 537.00006)
+rotation = -6.2866654
+scale = Vector2(0.37537792, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityEastOfElevator"
+bidirectional = true
+rule = "CityPitButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityCheckpointSlide" type="Polygon2D" parent="." unique_id=216117928 groups=["Regions"]]
+position = Vector2(218, 180)
+color = Color(0.62203807, 0.00015199691, 0.5733004, 0.44705883)
+polygon = PackedVector2Array(2995, 516, 2995, 510, 3013, 510, 3031, 510, 3096, 510, 3109, 564, 3089, 564, 3065, 541, 3053, 541, 3030, 517)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CityPitButton" type="Sprite2D" parent="CityCheckpointSlide" unique_id=1349757037 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3011.125, 514)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="checkpoint" type="Sprite2D" parent="CityCheckpointSlide" unique_id=2024576332]
+position = Vector2(3059, 534)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (28,8)"
+location_id = 10025
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection" type="Sprite2D" parent="CityCheckpointSlide" unique_id=984790420]
+z_index = 1
+position = Vector2(3003, 520.00006)
+rotation = -4.717385
+scale = Vector2(0.35107672, 0.3372421)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityPit"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CityCheckpointSlide" unique_id=1378624870]
+z_index = 1
+position = Vector2(2998.0002, 508)
+rotation = -1.5512985
+scale = Vector2(0.34071094, 0.33724207)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTopCorridor"
+rule = "(BlueCrystalTiles & GreenCrystalTiles) | CrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection5" type="Sprite2D" parent="CityCheckpointSlide" unique_id=427716971]
+z_index = 1
+position = Vector2(3104.9998, 569)
+rotation = -4.698279
+scale = Vector2(0.7002609, 0.4016987)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityDiamondGrid"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="PullDownCityPulley" type="Sprite2D" parent="CityCheckpointSlide" unique_id=1266178174 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3093, 528)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "CityPulleyButton"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityDiamondGrid" type="Polygon2D" parent="." unique_id=773199796 groups=["Regions"]]
+position = Vector2(173, 181)
+color = Color(0.17523572, 0.4386871, 0.10639318, 0.44705883)
+polygon = PackedVector2Array(3154, 575, 2961, 575, 2948, 587, 2924, 587, 2918, 593, 2913, 593, 2888, 593, 2883, 587, 2858, 587, 2858, 600, 2875, 600, 2858, 617, 2858, 629, 2882, 629, 2882, 623, 2866, 623, 2882, 606, 2913, 606, 2952, 606, 3095, 606, 3140, 606)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CityDiamondGridShortcutButton" type="Sprite2D" parent="CityDiamondGrid" unique_id=745736811 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2864, 595)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection5" type="Sprite2D" parent="CityDiamondGrid" unique_id=337675766]
+z_index = 1
+position = Vector2(2903.0078, 584.44476)
+rotation = -4.698279
+scale = Vector2(0.4768989, 0.4016987)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorTop"
+bidirectional = true
+rule = "CityDiamondGridShortcutButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection6" type="Sprite2D" parent="CityDiamondGrid" unique_id=1209535862]
+z_index = 1
+position = Vector2(3139.9998, 568)
+rotation = -1.5697036
+scale = Vector2(0.7002609, 0.4016987)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityCheckpointSlide"
+rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles) | ((Pulleys & PullDownCityPulley) & BlueCrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection7" type="Sprite2D" parent="CityDiamondGrid" unique_id=297240354]
+modulate = Color(0.12156863, 0.36862746, 0.67058825, 1)
+z_index = 1
+position = Vector2(3142.0002, 509)
+rotation = -0.86789036
+scale = Vector2(0.7377284, 0.32348382)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CitySidePathCorner"
+rule = "Pulleys & CityPulleyButton & (CrystalTiles | BlueCrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="DiamondGridChest" type="Sprite2D" parent="CityDiamondGrid" unique_id=491556596 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3023, 588)
+scale = Vector2(0.8697888, 0.9062506)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="checkpoint" type="Sprite2D" parent="CityDiamondGrid" unique_id=2030429252]
+position = Vector2(2930.0002, 599)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (26,7)"
+location_id = 10080
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CityEntrance" type="Polygon2D" parent="." unique_id=1312053342 groups=["Regions"]]
+position = Vector2(148, 168)
+color = Color(0.06152959, 0.39130017, 0.60834867, 0.44705883)
+polygon = PackedVector2Array(2979, 510, 2986, 510, 2998, 498, 3027, 498, 3010, 480, 3003, 480, 3003, 474, 2972, 474, 2972, 446, 3009, 446, 3009, 469, 3040, 469, 3040, 505, 3009, 504, 3004, 511, 2997, 511, 2997, 517, 2991, 517, 2991, 517, 2979, 517)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection" type="Sprite2D" parent="CityEntrance" unique_id=1313780736]
+z_index = 1
+position = Vector2(3010.0002, 454)
+rotation = -6.280514
+scale = Vector2(0.37537792, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityEntranceLedge"
+rule = "BlueCrystalTiles | CrystalTiles"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection2" type="Sprite2D" parent="CityEntrance" unique_id=1762776378]
+z_index = 1
+position = Vector2(3000, 514.99994)
+rotation = -4.701433
+scale = Vector2(0.37537792, 0.27021807)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityEastOfElevator"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CityEntrance" unique_id=2024502052]
+z_index = 1
+position = Vector2(2971, 460)
+rotation = 3.1302385
+scale = Vector2(0.38590184, 0.3587954)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityGates"
+bidirectional = true
+rule = "CityGatesOpen"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityGates" type="Polygon2D" parent="." unique_id=1103263359 groups=["Regions"]]
+position = Vector2(148, 168)
+color = Color(0.7036569, 0, 0.1655727, 0.44705883)
+polygon = PackedVector2Array(2972, 474, 2972, 446, 2836, 446, 2836, 463, 2866, 463, 2877, 474)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CityGatesOpen" type="Sprite2D" parent="CityGates" unique_id=1452992517 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2937, 466)
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "Map & MapMarkers"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="checkpoint" type="Sprite2D" parent="CityGates" unique_id=1397816541]
+position = Vector2(2898, 467)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (26,9)"
+location_id = 10023
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection" type="Sprite2D" parent="CityGates" unique_id=726932273]
+z_index = 1
+position = Vector2(2836, 456)
+rotation = 3.1302385
+scale = Vector2(0.38590184, 0.3587954)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CatacombsSlopeRoom"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CrystalSeaTile" type="Sprite2D" parent="." unique_id=1091761779]
+position = Vector2(3219.9998, 609)
+scale = Vector2(0.21666667, 0.20588277)
+texture = ExtResource("2_yw8yc")
+
+[node name="CrystalSeaTile4" type="Sprite2D" parent="." unique_id=538255690]
+position = Vector2(3220, 615)
+scale = Vector2(0.21666667, 0.20588277)
+texture = ExtResource("2_yw8yc")
+
+[node name="CrystalSeaTile2" type="Sprite2D" parent="." unique_id=848835304]
+position = Vector2(3220, 633.5)
+scale = Vector2(0.21666667, 0.2058815)
+texture = ExtResource("2_yw8yc")
+metadata/_edit_lock_ = true
+
+[node name="CrystalSeaTile3" type="Sprite2D" parent="." unique_id=1128896940]
+position = Vector2(3184, 640)
+scale = Vector2(0.26666376, 0.23529372)
+texture = ExtResource("2_yw8yc")
+metadata/_edit_lock_ = true
+
+[node name="SeaTile" type="Sprite2D" parent="." unique_id=1276506844]
+position = Vector2(3142, 686.99994)
+scale = Vector2(0.19999173, 0.1764692)
+texture = ExtResource("2_yw8yc")
+metadata/_edit_lock_ = true
+
+[node name="EarthTile" type="Sprite2D" parent="." unique_id=840289731]
+position = Vector2(3166.316, 717.375)
+scale = Vector2(0.18422748, 0.18749943)
+texture = ExtResource("3_gs58u")
+metadata/_edit_lock_ = true
