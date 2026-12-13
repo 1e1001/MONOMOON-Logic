@@ -127,7 +127,9 @@ rule = "ForestPaintingActivation"
 [node name="PaintingCity" parent="CastlePaintings" unique_id=86574732 instance=ExtResource("8_hdk6o")]
 position = Vector2(232, -39)
 texture = ExtResource("9_t2p8e")
-todo = true
+connects_to = "EngineerTowerOutsideLedge"
+bidirectional = true
+rule = "UnlockCityPainting"
 
 [node name="ToCastleEast" parent="CastlePaintings" unique_id=100572095 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)

@@ -15,11 +15,15 @@
 [ext_resource type="PackedScene" uid="uid://8vg4as77s7vi" path="res://regions/tundra.tscn" id="13_iaru6"]
 [ext_resource type="PackedScene" uid="uid://bilirwo1024oq" path="res://regions/caverns.tscn" id="14_p1eyy"]
 [ext_resource type="PackedScene" uid="uid://bm237sunmhrcs" path="res://regions/abyss.tscn" id="15_04ivm"]
+[ext_resource type="PackedScene" uid="uid://d18gqkumrwghn" path="res://regions/city_residential.tscn" id="16_35jlv"]
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
 
 [node name="Map" parent="." index="1" unique_id=930682606]
+visible = false
+
+[node name="Grid" parent="." index="2" unique_id=1398263289]
 visible = false
 
 [node name="Subregions" type="Node2D" parent="." index="3" unique_id=901554257]
@@ -68,3 +72,5 @@ metadata/_edit_lock_ = true
 [node name="Abyss" parent="Subregions" index="12" unique_id=1780954133 instance=ExtResource("15_04ivm")]
 position = Vector2(1959, 1088)
 metadata/_edit_lock_ = true
+
+[node name="CityResidential" parent="Subregions" index="13" unique_id=221949522 instance=ExtResource("16_35jlv")]
