@@ -120,6 +120,9 @@ rule = "UnlockCatacombsPainting"
 [node name="PaintingForest" parent="CastlePaintings" unique_id=548818520 instance=ExtResource("8_hdk6o")]
 position = Vector2(195, -39)
 texture = ExtResource("9_t2p8e")
+connects_to = "ForestPainting"
+bidirectional = true
+rule = "ForestPaintingActivation"
 
 [node name="PaintingCity" parent="CastlePaintings" unique_id=86574732 instance=ExtResource("8_hdk6o")]
 position = Vector2(232, -39)
