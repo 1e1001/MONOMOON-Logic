@@ -25,6 +25,7 @@ script = ExtResource("2_ssnfm")
 visible = false
 
 [node name="Subregions" type="Node2D" parent="." index="3" unique_id=901554257]
+metadata/_edit_lock_ = true
 
 [node name="Glade" parent="Subregions" index="0" unique_id=238699749 instance=ExtResource("3_eiqr5")]
 position = Vector2(1261, 344)

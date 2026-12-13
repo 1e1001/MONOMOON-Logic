@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="8_awt3r"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="9_vo5eh"]
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="10_awt3r"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="11_hsn7b"]
 
 [node name="Caverns" type="Node2D" unique_id=1992554209]
 
@@ -296,6 +297,13 @@ texture = ExtResource("7_ytoe1")
 script = ExtResource("8_awt3r")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToForestPorcupineHole" parent="CavernsCrossroads" unique_id=1020294716 instance=ExtResource("11_hsn7b")]
+self_modulate = Color(0, 1, 0, 1)
+position = Vector2(-5, 9)
+rotation = 2.3561945
+connects_to = "ForestPorcupineHole"
+rule = "True"
 
 [node name="CavernsHighRailRoom" type="Polygon2D" parent="." unique_id=698777828 groups=["Regions"]]
 position = Vector2(3191, 424)

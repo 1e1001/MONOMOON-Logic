@@ -7,11 +7,12 @@
 [ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="5_dk31j"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="6_nml0i"]
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="7_0afre"]
+[ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="8_e4kie"]
+[ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_7gcnq"]
 
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
-visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -157,7 +158,6 @@ rule = "True"
 
 [node name="Sloth" parent="ForestSlothArea" unique_id=1731390651 instance=ExtResource("3_qa4b8")]
 position = Vector2(-30, -64)
-event_name = "Sloth"
 rule = "PullDownPlatforms"
 
 [node name="ToForestTelescope" parent="ForestSlothArea" unique_id=558279470 instance=ExtResource("3_kt866")]
@@ -183,9 +183,575 @@ polygon = PackedVector2Array(82, -98, 95, -98, 101, -92, 108, -92, 113, -86, 114
 uv = PackedVector2Array(-234.5, -49, -158.5, -48, -164.5, -1, -236.5, 5)
 metadata/_edit_lock_ = true
 
-[node name="ToForestSlothAre" parent="ForestEastOfSloth" unique_id=804660312 instance=ExtResource("3_kt866")]
+[node name="ToForestSlothArea" parent="ForestEastOfSloth" unique_id=804660312 instance=ExtResource("3_kt866")]
 position = Vector2(84.00001, -97)
 rotation = 0.02825427
 scale = Vector2(-0.44859532, -0.38233706)
 connects_to = "ForestSlothArea"
 rule = "PullDownPlatforms"
+
+[node name="ForestArmadilloBonk" parent="." unique_id=1348759346 instance=ExtResource("1_ihd2k")]
+position = Vector2(-165, -47)
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-249, -36, -243, -36, -237, -30, -231, -30, -224, -23, -224, -17, -219, -12, -219, -17, -212, -17, -206, -11, -146, -11, -146, -4, -164, -4, -164, 2, -202, 2, -202, -4, -207, -4, -213, 2, -219, 2, -249, -28)
+uv = PackedVector2Array(-225.5, -48, -135.5, -37, -181.5, 11, -230.5, 5)
+metadata/_edit_lock_ = true
+
+[node name="ToForestVaseClimb" parent="ForestArmadilloBonk" unique_id=1582394193 instance=ExtResource("3_kt866")]
+position = Vector2(-250, -31)
+texture = ExtResource("7_0afre")
+connects_to = "ForestVaseClimb"
+bidirectional = true
+rule = "True"
+
+[node name="ToForestSkyDragon" parent="ForestArmadilloBonk" unique_id=1520173475 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(-184, -11)
+rotation = -1.5707964
+connects_to = "ForestSkyDragon"
+rule = "Armadillos & (AbilityRoll | AbilityProgressiveRoll)"
+
+[node name="ForestSkyDragon" parent="." unique_id=1851862309 instance=ExtResource("1_ihd2k")]
+position = Vector2(-171, -50)
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-205, -44, -199, -38, -199, -32, -189, -22, -189, -27, -183, -27, -177, -33, -171, -27, -171, -33, -163, -33, -163, -26, -157, -20, -157, -16, -154, -19, -154, -27, -152, -27, -145, -20, -145, -13, -140, -8, -183, -8, -178, -13, -196, -13, -196, -19, -202, -19, -202, -26, -225, -49, -244, -49, -244, -68, -238, -73, -238, -80, -232, -86, -232, -92, -225, -99, -20, -99, -17, -102, 120, -102, 120, -63, 124, -63, 128, -67, 128, -74, 134, -79, 134, -86, 141, -93, 148, -93, 153, -99, 196, -99, 209, -85, 209, -72, 171, -72, 160, -61, 142, -61, 136, -55, 124, -55, 90, -55, 90, -49, 70, -49, 28, -49, 22, -43, -39, -43, -45, -49, -57, -49, -63, -55, -86, -55, -93, -48, -105, -48, -111, -43, -165, -43, -171, -49, -201, -49)
+uv = PackedVector2Array(-204.5, -47, -106.5, -38, -118.5, -11, -205.5, -8)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint22;18" parent="ForestSkyDragon" unique_id=49951932 instance=ExtResource("5_dk31j")]
+position = Vector2(-234, -56)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (22,18)"
+location_id = 10063
+rule = "True"
+
+[node name="EarthDragon" parent="ForestSkyDragon" unique_id=571273398 instance=ExtResource("5_dk31j")]
+position = Vector2(56, -58)
+location_name = "Earth Dragon"
+location_id = 7000
+rule = "True"
+
+[node name="YellowOrb" parent="ForestSkyDragon" unique_id=961741307 instance=ExtResource("5_dk31j")]
+position = Vector2(191, -78)
+texture = ExtResource("8_e4kie")
+hframes = 4
+frame = 1
+location_name = "Forest Yellow Orb (25,18)"
+location_id = 3304
+rule = "True"
+
+[node name="ForestSkyDragonBrazier" parent="ForestSkyDragon" unique_id=1025529416 instance=ExtResource("3_qa4b8")]
+position = Vector2(-73, -61)
+rule = "Braziers"
+
+[node name="ToForestArmadilloBonk" parent="ForestSkyDragon" unique_id=1142489529 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-161, -9)
+rotation = 1.5707964
+connects_to = "ForestArmadilloBonk"
+rule = "True"
+
+[node name="ForestPainting" parent="." unique_id=930144173 instance=ExtResource("1_ihd2k")]
+position = Vector2(22, 174)
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(-316, -47, -309, -47, -304, -41, -285, -41, -274, -52, -220, -52, -213, -59, -117, -59, -111, -53, -69, -53, -63, -47, -46, -47, -33, -47, -33, -41, -21, -41, -21, -29, -10, -29, 8, -47, 16, -47, 16, -15, -9, -15, -15, -9, -28, -9, -34, -15, -45, -15, -50, -10, -33, 7, -17, 7, -17, 15, -40, 15, -70, -15, -94, -15, -99, -9, -111, -9, -117, -3, -190, -3, -196, -9, -202, -9, -208, -15, -220, -15, -226, -21, -286, -21, -298, -33, -316, -33)
+uv = PackedVector2Array(-251.5, -59, -188.5, -56, -198.5, -17, -271.5, -15)
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="ForestPainting" unique_id=952120768]
+offset_left = -244.0
+offset_top = -50.0
+offset_right = -153.0
+offset_bottom = -23.0
+theme_override_font_sizes/font_size = 8
+text = "painting is bidirectional
+set on the castle"
+
+[node name="Checkpoint25;14" parent="ForestPainting" unique_id=1672476955 instance=ExtResource("5_dk31j")]
+position = Vector2(-74, -22)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (25,14)"
+location_id = 10017
+rule = "True"
+
+[node name="ForestPaintingActivation" parent="ForestPainting" unique_id=1454843129 instance=ExtResource("3_qa4b8")]
+position = Vector2(-256, -35)
+rule = "True"
+
+[node name="ToGladeEastBouncyFlowers" parent="ForestPainting" unique_id=1262666301 instance=ExtResource("3_kt866")]
+position = Vector2(-335, -43)
+texture = ExtResource("7_0afre")
+connects_to = "GladeEastBouncyFlowers"
+bidirectional = true
+todo = true
+
+[node name="ToForestLibrary" parent="ForestPainting" unique_id=873345190 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(-280, -51)
+rotation = -1.5707964
+connects_to = "ForestLibrary"
+rule = "ProgressiveAcornsSquirrels & AbilitySoulBond"
+
+[node name="ToCavernsCrossroads" parent="ForestPainting" unique_id=2134381213 instance=ExtResource("3_kt866")]
+position = Vector2(-10, 2)
+texture = ExtResource("7_0afre")
+connects_to = "CavernsCrossroads"
+bidirectional = true
+rule = "(CrossroadsPulleyButton & Pulleys) | AbilitySelfInfusion"
+
+[node name="ToForestPorcupineHole" parent="ForestPainting" unique_id=195344792 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 0, 1)
+position = Vector2(-28.000004, 15)
+rotation = 0.7853982
+connects_to = "ForestPorcupineHole"
+rule = "True"
+
+[node name="ToForestSquirrelBySign" parent="ForestPainting" unique_id=193477230 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-43, -46)
+rotation = -1.5707964
+connects_to = "ForestSquirrelBySign"
+rule = "PullDownPlatforms | ProgressiveAcornsSquirrels"
+
+[node name="ForestLibrary" parent="." unique_id=1493309018 instance=ExtResource("1_ihd2k")]
+position = Vector2(3, 116)
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-285, -55, -279, -55, -267, -67, -212, -67, -206, -61, -200, -61, -194, -55, -194, -11, -281, -11, -272, -1, -242, -1, -236, 6, -255, 6, -256, 7, -279, 7, -297, -11, -304, -11, -304, -36)
+uv = PackedVector2Array(-297.5, -56, -207.5, -52, -208.5, -11, -276.5, -4)
+metadata/_edit_lock_ = true
+
+[node name="ForestQuill" parent="ForestLibrary" unique_id=2107404047 instance=ExtResource("5_dk31j")]
+position = Vector2(-284, -303)
+location_name = "Forest Library Quill"
+location_id = 2028
+rule = "True"
+
+[node name="Label" type="Label" parent="ForestLibrary/ForestQuill" unique_id=142984644]
+offset_left = -62.0
+offset_top = -33.0
+offset_right = 60.0
+offset_bottom = -21.0
+theme_override_font_sizes/font_size = 8
+text = "could use page for requirement"
+
+[node name="Connection" parent="ForestLibrary" unique_id=1357399731 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-244, 6)
+rotation = 1.5707964
+connects_to = "ForestPainting"
+rule = "True"
+
+[node name="ForestPorcupineHole" parent="." unique_id=784611367 instance=ExtResource("1_ihd2k")]
+position = Vector2(249, 245)
+color = Color(0, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-352, -52, -326, -52, -320, -58, -303, -58, -297, -64, -290, -64, -272, -46, -244, -46, -244, -56, -229, -56, -229, -46, -218, -46, -211, -39, -211, -20, -279, -20, -285, -26, -340, -26, -340, -38, -352, -38)
+uv = PackedVector2Array(-333.5, -51, -269.5, -48, -282.5, -12, -326.5, -9)
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="ForestPorcupineHole" unique_id=755306278]
+z_index = 3
+offset_left = -262.0
+offset_top = -35.0
+offset_right = -161.0
+offset_bottom = -7.0
+theme_override_font_sizes/font_size = 8
+text = "pulley should be
+passthrough"
+autowrap_mode = 3
+
+[node name="ToCavernsCrossroads" parent="ForestPorcupineHole" unique_id=1150661373 instance=ExtResource("3_kt866")]
+position = Vector2(-218.00003, -43.000015)
+rotation = -0.7853982
+connects_to = "CavernsCrossroads"
+rule = "CrossroadsPulleyButton & Pulleys"
+
+[node name="ToForestPainting" parent="ForestPorcupineHole" unique_id=1065565312 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-244, -45)
+rotation = -2.3561945
+connects_to = "ForestPainting"
+rule = "CrossroadsPulleyButton & Pulleys"
+
+[node name="ForestTripleButton" parent="." unique_id=557412356 instance=ExtResource("1_ihd2k")]
+position = Vector2(312, 155)
+color = Color(1, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-252, -28, -247, -32, -247, -40, -149, -40, -142, -33, -142, -26, -150, -26, -150, -32, -160, -32, -160, -16, -144, -16, -144, -2, -151, -2, -151, -8, -155, -8, -155, 3, -152, 6, -175, 6, -175, -21, -180, -26, -202, -26, -202, -4, -187, -4, -187, -9, -192, -14, -199, -14, -199, -22, -185, -22, -178, -15, -178, -3, -185, 4, -190, 4, -190, 6, -217, 6, -217, -2, -240, -2, -245, 3, -245, 10, -253, 10, -253, -9, -246, -16, -241, -16, -241, -20, -270, -20, -274, -16, -274, -28)
+uv = PackedVector2Array(-267.5, -56, -193.5, -55, -208.5, -16, -273.5, -15)
+metadata/_edit_lock_ = true
+
+[node name="ForestThreeButtons" parent="ForestTripleButton" unique_id=1526769946 instance=ExtResource("3_qa4b8")]
+position = Vector2(-192, -13)
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ToForestPaintings" parent="ForestTripleButton" unique_id=1912486528 instance=ExtResource("3_kt866")]
+position = Vector2(-272, -23)
+scale = Vector2(-1, -1)
+texture = ExtResource("7_0afre")
+connects_to = "ForestPainting"
+bidirectional = true
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ForestCheckpointRoom" parent="." unique_id=341570744 instance=ExtResource("1_ihd2k")]
+position = Vector2(320, 159)
+color = Color(1, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-152, -20, -139, -20, -134, -25, -73, -25, -73, -18, -79, -18, -85, -12, -91, -12, -96, -7, -91, -7, -86, -2, -86, 12, -116, -18, -122, -18, -127, -13, -127, -6, -152, -6)
+uv = PackedVector2Array(-145.6218, -18.552334, -120.48564, -18.552334, -122.40079, -6.343342, -152.08539, -5.8645573)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint27;14" parent="ForestCheckpointRoom" unique_id=313671360 instance=ExtResource("5_dk31j")]
+position = Vector2(-133, -12)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (27,14)"
+location_id = 10020
+rule = "True"
+
+[node name="ToForestTripleButton" parent="ForestCheckpointRoom" unique_id=356065593 instance=ExtResource("3_kt866")]
+position = Vector2(-157, -12)
+texture = ExtResource("7_0afre")
+connects_to = "ForestTripleButton"
+bidirectional = true
+rule = "ForestThreeButtons"
+
+[node name="ToForestWindBlower" parent="ForestCheckpointRoom" unique_id=1498821250 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 0, 1, 1)
+position = Vector2(-93, -24)
+rotation = -1.5707964
+connects_to = "ForestWindBlower"
+rule = "PullDownPlatforms"
+
+[node name="ForestConstellationMural" parent="." unique_id=542383273 instance=ExtResource("1_ihd2k")]
+position = Vector2(473, 178)
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-233, -20, -231, -20, -226, -15, -208, -15, -202, -21, -178, -21, -174, -25, -174, -50, -167, -57, -161, -57, -155, -62, -69, -62, -63, -56, -63, -7, -142, -7, -148, -13, -183, -13, -183, -7, -233, -7)
+uv = PackedVector2Array(-222.1318, -24.417984, -182.39273, -26.093727, -195.5593, -4.787842, -232.42566, -7.42115)
+metadata/_edit_lock_ = true
+
+[node name="ForestConstellationMuralDoorButton" parent="ForestConstellationMural" unique_id=406712800 instance=ExtResource("3_qa4b8")]
+position = Vector2(-219, -12)
+rule = "True"
+
+[node name="ToForestCheckpointRoom" parent="ForestConstellationMural" unique_id=1992951404 instance=ExtResource("3_kt866")]
+position = Vector2(-236, -13)
+texture = ExtResource("7_0afre")
+connects_to = "ForestCheckpointRoom"
+bidirectional = true
+rule = "ForestConstellationMuralDoorButton"
+
+[node name="ToForestHiddenWorm" parent="ForestConstellationMural" unique_id=655896717 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-204, -26)
+rotation = -1.5707964
+connects_to = "ForestHiddenWorm"
+rule = "Worms & (AbilityRoll | AbilityProgressiveRoll)"
+
+[node name="ForestHiddenWorm" parent="." unique_id=2027132462 instance=ExtResource("1_ihd2k")]
+position = Vector2(528, 204)
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-253, -52, -258, -57, -258, -70, -265, -77, -265, -87, -230, -122, -218, -122, -214, -118, -214, -111, -228, -111, -257, -82, -245, -82, -245, -75, -250, -75, -245, -70, -245, -63, -250, -63, -245, -58, -245, -47, -253, -47)
+uv = PackedVector2Array(-247.5, -58, -201.5, -62, -224.5, -43, -252.5, -47)
+metadata/_edit_lock_ = true
+
+[node name="GreenOrb" parent="ForestHiddenWorm" unique_id=1360736812 instance=ExtResource("5_dk31j")]
+position = Vector2(-221, -117)
+texture = ExtResource("8_e4kie")
+hframes = 4
+frame = 2
+location_name = "Forest Green Orb (28,15)"
+location_id = 3103
+rule = "True"
+
+[node name="ToForestConstellationMural" parent="ForestHiddenWorm" unique_id=39817344 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(-242, -53)
+rotation = 1.5707964
+connects_to = "ForestConstellationMural"
+rule = "True"
+
+[node name="ForestWindBlower" parent="." unique_id=1017927498 instance=ExtResource("1_ihd2k")]
+position = Vector2(520, 200)
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-309, -84, -267, -84, -267, -77, -280, -77, -285, -72, -279, -72, -273, -66, -298, -66, -293, -71, -293, -77, -316, -77, -364, -125, -380, -125, -380, -145, -363, -145, -350, -132, -350, -126, -333, -109, -317, -109, -317, -119, -322, -119, -328, -125, -334, -125, -334, -137, -340, -137, -340, -151, -315, -151, -315, -143, -326, -143, -326, -139, -321, -139, -315, -133, -303, -133, -297, -127, -291, -127, -284, -120, -284, -109, -279, -109, -275, -113, -275, -131, -254, -131, -254, -101, -321, -101, -326, -96, -321, -96)
+uv = PackedVector2Array(-288.5, -84, -266.5, -84, -268.5, -75, -288.5, -72)
+metadata/_edit_lock_ = true
+
+[node name="ForestWindBlowerPulleyButton" parent="ForestWindBlower" unique_id=810713303 instance=ExtResource("3_qa4b8")]
+position = Vector2(-319, -147)
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ToForestCheckpointRoom" parent="ForestWindBlower" unique_id=543167211 instance=ExtResource("3_kt866")]
+editor_description = "Connection is traversable with crimson moon + needs clarification on roll behaviour with wind blowers"
+position = Vector2(-276, -66)
+rotation = 1.5707964
+connects_to = "ForestCheckpointRoom"
+rule = "AbilityRoll & WindBlowers"
+todo = true
+
+[node name="ToForestSquirrelBySign" parent="ForestWindBlower" unique_id=1124625713 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-379, -129)
+scale = Vector2(-1, -1)
+connects_to = "ForestSquirrelBySign"
+rule = "True"
+
+[node name="ToForestDualSquirrels" parent="ForestWindBlower" unique_id=1958957219 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 0, 1, 1)
+position = Vector2(-274, -130)
+rotation = -1.5707964
+connects_to = "ForestDualSquirrels"
+rule = "Pulleys & ForestWindBlowerPulleyButton"
+
+[node name="ForestSquirrelBySign" parent="." unique_id=381838248 instance=ExtResource("1_ihd2k")]
+position = Vector2(271, 85)
+color = Color(1, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-187, -30, -163, -30, -157, -24, -138, -24, -132, -30, -131, -30, -131, -10, -131, -5, -119, 7, -119, 14, -157, 14, -163, 8, -169, 8, -182, -5, -182, -10, -198, -10, -198, 2, -223, 2, -259, 38, -277, 38, -281, 42, -294, 42, -283, 31, -272, 31, -272, 13, -266, 13, -271, 8, -278, 8, -278, -35, -278, -65, -271, -72, -251, -72, -251, -64, -258, -64, -258, -41, -252, -35, -246, -35, -241, -30, -229, -30, -223, -24, -193, -24)
+uv = PackedVector2Array(-176.5, -30, -130.5, -30, -145.5, 4, -188.5, 0)
+metadata/_edit_lock_ = true
+
+[node name="ForestAcornLiftButton" parent="ForestSquirrelBySign" unique_id=1052820693 instance=ExtResource("3_qa4b8")]
+position = Vector2(-253, -67)
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ToForestWindBlower" parent="ForestSquirrelBySign" unique_id=543603636 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 0, 1, 1)
+position = Vector2(-131, -31)
+connects_to = "ForestWindBlower"
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ToForestPainting" parent="ForestSquirrelBySign" unique_id=756018940 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-275, 42)
+rotation = 1.5707964
+connects_to = "ForestPainting"
+rule = "True"
+
+[node name="ToForestWaterWheel" parent="ForestSquirrelBySign" unique_id=225978300 instance=ExtResource("3_kt866")]
+position = Vector2(-279, 2)
+scale = Vector2(-1, -1)
+connects_to = "ForestWaterWheel"
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ForestWaterWheel" parent="." unique_id=2106247404 instance=ExtResource("1_ihd2k")]
+position = Vector2(221, 112)
+color = Color(1, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-228, -19, -228, -60, -234, -55, -234, -38, -244, -28, -244, -44, -250, -50, -250, -56, -257, -63, -263, -63, -269, -57, -281, -57, -286, -62, -304, -62, -316, -74, -321, -74, -328, -81, -333, -81, -329, -85, -275, -85, -263, -73, -228, -73, -228, -85, -233, -81, -256, -81, -261, -86, -261, -91, -244, -91, -227, -109, -220, -109, -220, -123, -256, -123, -262, -129, -323, -129, -330, -122, -330, -115, -336, -110, -336, -103, -352, -87, -358, -92, -358, -98, -346, -110, -346, -145, -342, -145, -342, -139, -333, -139, -333, -145, -322, -145, -322, -152, -324, -152, -325, -153, -347, -153, -352, -159, -360, -159, -360, -116, -378, -98, -378, -86, -372, -80, -372, -25, -359, -25, -353, -31, -329, -31, -329, -25, -309, -25, -316, -32, -311, -37, -304, -37, -297, -44, -297, -49, -264, -49, -264, -45, -275, -45, -282, -38, -282, -31, -288, -25, -268, -25, -268, -31, -258, -31, -258, -19)
+uv = PackedVector2Array(-255.5, -63, -228.5, -60, -246.5, -33, -259.5, -32)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint24;16" parent="ForestWaterWheel" unique_id=543340 instance=ExtResource("5_dk31j")]
+position = Vector2(-309, -91)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (24,16)"
+location_id = 10022
+rule = "True"
+
+[node name="ForestWaterWheelButton" parent="ForestWaterWheel" unique_id=966104501 instance=ExtResource("3_qa4b8")]
+position = Vector2(-336, -143)
+rule = "True"
+
+[node name="ToForestSquirrelBySign" parent="ForestWaterWheel" unique_id=1280902207 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 1, 0, 1)
+position = Vector2(-228, -78)
+connects_to = "ForestSquirrelBySign"
+rule = "True"
+
+[node name="ToForestEastOfSloth" parent="ForestWaterWheel" unique_id=2137377476 instance=ExtResource("3_kt866")]
+position = Vector2(-351, -161)
+rotation = -1.5707964
+texture = ExtResource("7_0afre")
+connects_to = "ForestEastOfSloth"
+bidirectional = true
+rule = "ForestWaterWheelButton & ForestButtonSquirrelSlingshot"
+
+[node name="ForestSquirrelBelowDragon" parent="." unique_id=227664140 instance=ExtResource("1_ihd2k")]
+position = Vector2(232, 14)
+color = Color(0, 1, 0, 0.41960785)
+polygon = PackedVector2Array(-326, -67, -298, -67, -292, -61, -285, -61, -279, -55, -267, -55, -263, -59, -263, -67, -251, -67, -251, -83, -268, -83, -274, -89, -314, -89, -314, -83, -323, -83, -323, -97, -242, -97, -242, -67, -230, -67, -230, -61, -201, -61, -195, -55, -165, -55, -159, -49, -150, -49, -160, -59, -172, -59, -172, -71, -184, -71, -202, -89, -208, -89, -208, -96, -219, -107, -227, -107, -227, -115, -213, -115, -178, -79, -173, -79, -129, -79, -129, -71, -153, -71, -157, -67, -154, -67, -141, -54, -141, -41, -189, -41, -195, -47, -206, -47, -182, -23, -182, -17, -188, -17, -183, -12, -177, -12, -172, -7, -165, -7, -148, -24, -131, -24, -131, -11, -142, -11, -160, 7, -189, 7, -196, 0, -196, -6, -201, -11, -225, -11, -225, -25, -219, -19, -207, -19, -202, -24, -225, -47, -230, -47, -230, -41, -263, -41, -263, -47, -304, -47, -310, -53, -326, -53)
+uv = PackedVector2Array(-326.5, -67, -279.5, -67, -281.5, -40, -319.5, -32)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint26;17" parent="ForestSquirrelBelowDragon" unique_id=1206606366 instance=ExtResource("5_dk31j")]
+position = Vector2(-165, -65)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (26,17)"
+location_id = 10019
+rule = "True"
+
+[node name="ForestButtonSquirrelSlingshot" parent="ForestSquirrelBelowDragon" unique_id=2081758959 instance=ExtResource("3_qa4b8")]
+position = Vector2(-316, -86)
+rule = "ProgressiveAcornsSquirrels * 2"
+
+[node name="ToForestEastOfSloth" parent="ForestSquirrelBelowDragon" unique_id=687952448 instance=ExtResource("3_kt866")]
+position = Vector2(-330, -63)
+texture = ExtResource("7_0afre")
+connects_to = "ForestEastOfSloth"
+bidirectional = true
+rule = "ForestWaterWheelButton & ForestButtonSquirrelSlingshot"
+
+[node name="ToForestWaterWheel" parent="ForestSquirrelBelowDragon" unique_id=1339209059 instance=ExtResource("3_kt866")]
+position = Vector2(-250, -34)
+rotation = 1.5707964
+texture = ExtResource("7_0afre")
+connects_to = "ForestWaterWheel"
+bidirectional = true
+rule = "(ForestWaterWheelButton & ForestButtonSquirrelSlingshot) | ForestAcornLiftButton"
+
+[node name="ToForestCampfireYuri" parent="ForestSquirrelBelowDragon" unique_id=1956506246 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-131, -27)
+connects_to = "ForestCampfireYuri"
+rule = "ProgressiveAcornsSquirrels | AbilitySelfInfusion"
+
+[node name="ForestCampfireYuri" parent="." unique_id=1304340888 instance=ExtResource("1_ihd2k")]
+position = Vector2(361, 52)
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(-260, -62, -258, -62, -247, -51, -241, -57, -151, -57, -139, -69, -126, -69, -120, -63, -120, -50, -115, -45, -108, -45, -102, -39, -96, -39, -90, -33, -49, -33, -49, -19, -115, -19, -121, -25, -169, -25, -187, -43, -199, -43, -199, -49, -210, -49, -210, -38, -229, -38, -224, -43, -224, -49, -235, -49, -240, -44, -240, -38, -260, -38)
+uv = PackedVector2Array(-257.5, -62, -209.5, -55, -234.5, -24, -261.5, -23)
+metadata/_edit_lock_ = true
+
+[node name="ToForestSquirrelBelowDragon" parent="ForestCampfireYuri" unique_id=835071166 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 0, 1)
+position = Vector2(-259, -48)
+scale = Vector2(-1, -1)
+connects_to = "ForestSquirrelBelowDragon"
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="Connection" parent="ForestCampfireYuri" unique_id=569843805 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(-114, -60)
+connects_to = "ForestCheckpointAboveCampfire"
+rule = "ForestAcornForCampfire"
+
+[node name="ForestDualSquirrels" parent="." unique_id=1671736363 instance=ExtResource("1_ihd2k")]
+position = Vector2(646, 108)
+color = Color(1, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-328, -89, -304, -113, -292, -113, -286, -119, -261, -119, -256, -125, -236, -125, -236, -69, -268, -69, -268, -75, -278, -75, -278, -58, -273, -53, -255, -53, -249, -47, -243, -47, -236, -40, -236, -20, -257, -20, -257, -33, -267, -33, -279, -21, -286, -21, -304, -39, -309, -39, -309, -20, -323, -20, -323, -27, -328, -27, -334, -33, -345, -33, -351, -39, -401, -39, -401, -46, -394, -53, -381, -53, -375, -47, -333, -47, -321, -35, -316, -35, -316, -46, -309, -53, -292, -53, -287, -58, -287, -75, -298, -75, -304, -81, -315, -81, -315, -77, -308, -77, -308, -69, -322, -69, -328, -75)
+uv = PackedVector2Array(-328.5, -88, -303.5, -85, -315.5, -68, -324.5, -68)
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="ForestDualSquirrels" unique_id=291047496]
+editor_description = "the events and connection all require squirrels as they are not reachable at all via the connection, since the button is on the pink side. it looks funky, but it does work"
+offset_left = -301.0
+offset_top = -121.0
+offset_right = -233.0
+offset_bottom = -94.0
+theme_override_font_sizes/font_size = 8
+text = "check editor desc
+on label"
+
+[node name="Checkpoint28;15" parent="ForestDualSquirrels" unique_id=891238512 instance=ExtResource("5_dk31j")]
+position = Vector2(-338, -39)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (28,15)"
+location_id = 10057
+rule = "True"
+
+[node name="ForestAcornForCampfire" parent="ForestDualSquirrels" unique_id=521888301 instance=ExtResource("3_qa4b8")]
+position = Vector2(-258, -96)
+rule = "ProgressiveAcornsSquirrels * 2"
+
+[node name="ForestDualSquirrelDoorButton" parent="ForestDualSquirrels" unique_id=789484407 instance=ExtResource("3_qa4b8")]
+position = Vector2(-311, -73)
+rule = "ProgressiveAcornsSquirrels * 2"
+
+[node name="ToForestWindBlower" parent="ForestDualSquirrels" unique_id=1548907316 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 0, 1, 1)
+position = Vector2(-383, -39)
+rotation = 1.5707964
+connects_to = "ForestWindBlower"
+rule = "True"
+
+[node name="ToForestCampfireYuri" parent="ForestDualSquirrels" unique_id=1900943493 instance=ExtResource("3_kt866")]
+position = Vector2(-333, -85)
+texture = ExtResource("7_0afre")
+connects_to = "ForestCampfireYuri"
+bidirectional = true
+rule = "ForestDualSquirrelDoorButton & ProgressiveAcornsSquirrels * 2"
+
+[node name="ForestCheckpointAboveCampfire" parent="." unique_id=821075387 instance=ExtResource("1_ihd2k")]
+position = Vector2(599, 58)
+color = Color(0, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-358, -69, -286, -69, -268, -87, -265, -87, -275, -97, -281, -97, -281, -110, -275, -110, -270, -115, -270, -121, -264, -127, -264, -135, -232, -135, -225, -128, -225, -115, -255, -115, -255, -110, -262, -103, -268, -103, -268, -99, -256, -99, -249, -92, -249, -85, -256, -85, -286, -55, -335, -55, -341, -61, -358, -61)
+uv = PackedVector2Array(-354.5, -68, -334.5, -65, -340.5, -49, -357.5, -48)
+metadata/_edit_lock_ = true
+
+[node name="Checkpoint27;16" parent="ForestCheckpointAboveCampfire" unique_id=115416915 instance=ExtResource("5_dk31j")]
+position = Vector2(-323, -61)
+texture = ExtResource("6_nml0i")
+location_name = "Forest Checkpoint (27,16)"
+location_id = 10048
+rule = "True"
+
+[node name="ToForestCampfireYuri" parent="ForestCheckpointAboveCampfire" unique_id=180762978 instance=ExtResource("3_kt866")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-352, -61)
+rotation = 1.5707964
+connects_to = "ForestCampfireYuri"
+rule = "True"
+
+[node name="ToForestPillarRegion" parent="ForestCheckpointAboveCampfire" unique_id=481241924 instance=ExtResource("3_kt866")]
+position = Vector2(-257, -135)
+rotation = -1.5707964
+connects_to = "ForestPillarRegion"
+rule = "ProgressiveAcornsSquirrels"
+
+[node name="ForestPillarRegion" parent="." unique_id=347323882 instance=ExtResource("1_ihd2k")]
+position = Vector2(679, -35)
+color = Color(1, 1, 1, 0.41960785)
+polygon = PackedVector2Array(-349, -66, -336, -66, -317, -47, -317, -42, -327, -42, -343, -58, -355, -58, -367, -70, -408, -70, -414, -64, -427, -64, -433, -70, -450, -70, -463, -83, -463, -88, -473, -88, -473, -72, -492, -72, -488, -76, -488, -88, -488, -100, -497, -100, -497, -94, -541, -94, -547, -88, -571, -88, -577, -94, -589, -94, -599, -84, -599, -52, -596, -49, -596, -59, -583, -72, -576, -72, -564, -84, -541, -84, -535, -90, -504, -90, -497, -83, -497, -77, -493, -72, -512, -72, -512, -76, -528, -76, -528, -70, -558, -70, -558, -65, -565, -58, -577, -58, -582, -53, -582, -42, -569, -42, -569, -34, -581, -34, -577, -30, -619, -30, -619, -41, -608, -52, -608, -88, -594, -102, -571, -102, -565, -96, -552, -96, -547, -101, -505, -101, -498, -108, -492, -108, -486, -114, -469, -114, -463, -108, -444, -108, -439, -113, -402, -113, -397, -108, -367, -108, -361, -114, -330, -114, -324, -108, -312, -108, -306, -102, -296, -102, -296, -108, -281, -108, -281, -53, -275, -47, -275, -23, -270, -17, -290, -17, -290, -35, -296, -41, -296, -70, -319, -70, -338, -89, -338, -95, -343, -100, -354, -100, -359, -95, -359, -76)
+uv = PackedVector2Array(-341.5, -71, -314.5, -67, -321.5, -52, -338.5, -46)
+metadata/_edit_lock_ = true
+
+[node name="ForestPillar" parent="ForestPillarRegion" unique_id=240592176 instance=ExtResource("3_qa4b8")]
+editor_description = "Unsure about brazier pathing, might be fine but I should ask"
+position = Vector2(-421, -70)
+todo = true
+
+[node name="ForestButtonSoloAcorn" parent="ForestPillarRegion" unique_id=1713179883 instance=ExtResource("3_qa4b8")]
+position = Vector2(-572, -37)
+rule = "True"
+
+[node name="ToForestCheckpointAboveCampfire" parent="ForestPillarRegion" unique_id=481811341 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 1, 1)
+position = Vector2(-320, -43)
+rotation = 1.5707964
+connects_to = "ForestCheckpointAboveCampfire"
+rule = "True"
+
+[node name="ToForestSquirrelBelowDragon" parent="ForestPillarRegion" unique_id=1159112525 instance=ExtResource("3_kt866")]
+self_modulate = Color(0, 1, 0, 1)
+position = Vector2(-592, -30)
+rotation = 1.5707964
+connects_to = "ForestSquirrelBelowDragon"
+rule = "True"
+
+[node name="ForestLoneQuill" parent="." unique_id=840653245 instance=ExtResource("1_ihd2k")]
+position = Vector2(469, -7)
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-337, -75, -324, -75, -318, -69, -318, -62, -337, -62, -341, -58, -336, -58, -324, -46, -312, -46, -306, -52, -272, -52, -272, -56, -277, -56, -277, -63, -270, -70, -258, -70, -252, -64, -242, -64, -242, -69, -235, -76, -186, -76, -179, -69, -179, -57, -174, -52, -162, -52, -157, -47, -157, -32, -163, -38, -168, -38, -168, -32, -181, -32, -187, -26, -217, -26, -223, -32, -229, -32, -247, -50, -257, -50, -257, -39, -362, -39, -362, -45, -366, -49, -366, -58, -354, -58)
+uv = PackedVector2Array(-336.5, -67, -314.5, -64, -329.5, -48, -346.5, -52)
+metadata/_edit_lock_ = true
+
+[node name="ForestQuill" parent="ForestLoneQuill" unique_id=1546146673 instance=ExtResource("5_dk31j")]
+position = Vector2(-201, -31)
+texture = ExtResource("9_7gcnq")
+location_name = "Forest Quill (27,17)"
+location_id = 2010
+rule = "True"
+
+[node name="ForestLoneQuillButton" parent="ForestLoneQuill" unique_id=1812789099 instance=ExtResource("3_qa4b8")]
+position = Vector2(-166, -41)
+rule = "True"
+
+[node name="ToForestSquirrelBelowDragon" parent="ForestLoneQuill" unique_id=1475715172 instance=ExtResource("3_kt866")]
+position = Vector2(-362, -53)
+texture = ExtResource("7_0afre")
+connects_to = "ForestSquirrelBelowDragon"
+bidirectional = true
+rule = "ProgressiveAcornsSquirrels & ForestButtonSoloAcorn"
+
+[node name="ToForestCheckpointAboveCampfire" parent="ForestLoneQuill" unique_id=2086168151 instance=ExtResource("3_kt866")]
+position = Vector2(-154, -39)
+texture = ExtResource("7_0afre")
+connects_to = "ForestCheckpointAboveCampfire"
+bidirectional = true
+rule = "ForestLoneQuillButton"

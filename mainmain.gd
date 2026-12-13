@@ -2,6 +2,7 @@ class_name Main extends Control
 
 const Item = preload("res://_items.gd").Item
 const DEBUG = false
+const OUTPUT_LOCATION_NAMES = false
 
 var used_rule_ids: Dictionary[int, Node] = {}
 static var parser := Parser.new()
@@ -87,7 +88,7 @@ func verify() -> bool:
 		for child in region.get_children():
 			if child is LogicalBase:
 				if child.todo:
-					push_error("TODO: %s" % child.get_path())
+					push_error("%s: TODO '%s'" % [child.get_path(), child.editor_description if child.editor_description else "No reason provided."])
 					continue
 				
 				if child.rule.strip_edges().is_empty():
@@ -172,8 +173,18 @@ func _ready() -> void:
 	
 	var data: Dictionary = {}
 	
+	var location_names: PackedStringArray = []
+	
 	for subregion: Region in get_tree().get_nodes_in_group(&"Regions"):
 		data[subregion.name] = subregion.to_json()
+		for child in subregion.get_children():
+			if child is Location:
+				if child.location_name in location_names:
+					push_error("DUPLICATE LOCATION NAME, THIS SHOULD NOT BE POSSIBLE")
+					await get_tree().process_frame
+					get_tree().quit(1)
+				else:
+					location_names.append(child.location_name)
 	
 	if FileAccess.file_exists("res://output.json.bak"):
 		DirAccess.remove_absolute("res://output.json.bak")
@@ -184,5 +195,12 @@ func _ready() -> void:
 	var file := FileAccess.open("res://output.json", FileAccess.WRITE)
 	file.store_string(JSON.stringify(data, "    ", false))
 	file.close()
+	
+	if OUTPUT_LOCATION_NAMES:
+		file = FileAccess.open("res://location_names.json", FileAccess.WRITE)
+		file.store_string(JSON.stringify(location_names))
+		file.close()
+	
 	prints("Done.")
+	await get_tree().process_frame
 	get_tree().quit(0)
