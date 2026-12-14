@@ -1007,7 +1007,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityEastOfEntranceCorridorUpper"
 bidirectional = true
-rule = "(GreenCrystalTiles | CrystalTiles) & Pulleys & CityPulleyButton"
+rule = "(GreenCrystalTiles | CrystalTiles) & Pulleys & CityPulleyButton & AbilitySoulBond"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityTopCorridor" type="Polygon2D" parent="." unique_id=1055790301 groups=["Regions"]]
@@ -1150,7 +1150,7 @@ position = Vector2(3093, 528)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "CityPulleyButton"
+rule = "CityPulleyButton & Pulleys"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="CityDiamondGrid" type="Polygon2D" parent="." unique_id=773199796 groups=["Regions"]]
@@ -1191,7 +1191,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityCheckpointSlide"
-rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles) | ((Pulleys & PullDownCityPulley) & BlueCrystalTiles)"
+rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles) | ((PullDownCityPulley & AbilitySoulBond) & BlueCrystalTiles)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection7" type="Sprite2D" parent="CityDiamondGrid" unique_id=297240354]
