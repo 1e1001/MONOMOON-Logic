@@ -17,7 +17,12 @@
 [ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="13_0oxcg"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="14_0oxcg"]
 
-[node name="CityResidential" type="Node2D" unique_id=994604743]
+[sub_resource type="LabelSettings" id="LabelSettings_0wuof"]
+line_spacing = 1.0
+font_size = 8
+shadow_size = 3
+
+[node name="City" type="Node2D" unique_id=994604743]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=74109518]
 visible = false
@@ -445,6 +450,708 @@ polygon = PackedVector2Array(2915, 562, 2915, 599, 2915, 718, 2921, 718, 2921, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
+[node name="connection4" type="Sprite2D" parent="CityUndergroundDrop" unique_id=220620220]
+z_index = 1
+position = Vector2(2914.0002, 711.99994)
+rotation = 3.1564822
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityUndergoundEast"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityUndergoundEast" type="Polygon2D" parent="." unique_id=1857745387 groups=["Regions"]]
+position = Vector2(435, 465)
+color = Color(0.5712899, 0.00091304036, 0.68925965, 0.4862745)
+polygon = PackedVector2Array(2861, 718, 2915, 718, 2915, 710.5644, 2915, 705, 2908, 705, 2903, 700, 2903, 669, 2896, 663, 2848, 663, 2848, 683, 2836, 683, 2836, 712, 2847, 712, 2855, 712)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="checkpoint" type="Sprite2D" parent="CityUndergoundEast" unique_id=1043475399]
+position = Vector2(2870, 710.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (28,1)"
+location_id = 10109
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection4" type="Sprite2D" parent="CityUndergoundEast" unique_id=748140333]
+z_index = 1
+position = Vector2(2842.0002, 682.99994)
+rotation = 4.7187805
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityUndergroundEastCorridor"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityUndergroundEastCorridor" type="Polygon2D" parent="." unique_id=146987370 groups=["Regions"]]
+position = Vector2(357, 460)
+color = Color(0.5137255, 0.5529412, 0, 0.59607846)
+polygon = PackedVector2Array(2903, 668, 2896, 668, 2890, 674, 2890, 680, 2848, 680, 2831, 680, 2830, 681, 2830, 687, 2848, 687, 2848, 693, 2855, 693, 2855, 687, 2874, 687, 2926, 687, 2926, 668)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CityUndergroundEastButton" type="Sprite2D" parent="CityUndergroundEastCorridor" unique_id=1222721714 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2851.0002, 691)
+scale = Vector2(0.35156298, 0.32812715)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection4" type="Sprite2D" parent="CityUndergroundEastCorridor" unique_id=55868445]
+z_index = 1
+position = Vector2(2926.0002, 675.99994)
+rotation = 0.017189264
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityUndergoundEast"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityUndergoundMain" type="Polygon2D" parent="." unique_id=268212849 groups=["Regions"]]
+position = Vector2(256, 460)
+color = Color(1.1551381e-06, 0.6321172, 0.9773933, 0.59607846)
+polygon = PackedVector2Array(2721, 668, 2721, 699, 2889, 699, 2901, 687, 2926, 687, 2926, 668)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection4" type="Sprite2D" parent="CityUndergoundMain" unique_id=279751113]
+z_index = 1
+position = Vector2(2928, 672.0001)
+rotation = 0.017189264
+scale = Vector2(0.4349496, 0.3498418)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CitySouthDistrict"
+bidirectional = true
+rule = "CityUndergroundEastButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection5" type="Sprite2D" parent="CityUndergoundMain" unique_id=749792040]
+z_index = 1
+position = Vector2(2928, 683.0001)
+rotation = 0.017189264
+scale = Vector2(0.4349496, 0.3498418)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityUndergroundEastCorridor"
+bidirectional = true
+rule = "CityUndergroundEastButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection6" type="Sprite2D" parent="CityUndergoundMain" unique_id=1502016372]
+z_index = 1
+position = Vector2(2721, 681.00006)
+rotation = -3.1452796
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityUndergoundWest"
+bidirectional = true
+rule = "RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityUndergoundPlatform" type="Polygon2D" parent="." unique_id=719008369 groups=["Regions"]]
+position = Vector2(90, 462)
+color = Color(0.97661275, 0.38872552, 0.06465769, 0.59607846)
+polygon = PackedVector2Array(2791, 666, 2791, 690, 2887, 690, 2887, 666)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection6" type="Sprite2D" parent="CityUndergoundPlatform" unique_id=752154959]
+z_index = 1
+position = Vector2(2791, 679.00006)
+rotation = -3.1452796
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityUndergoundWest"
+bidirectional = true
+rule = "(CrystalTiles | (BlueCrystalTile & GreenCrystalTile)) & RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechTrialStart" type="Polygon2D" parent="." unique_id=1581718319 groups=["Regions"]]
+position = Vector2(-354, 336)
+color = Color(1, 0.31438565, 0.456536, 0.59607846)
+polygon = PackedVector2Array(2791, 666, 2791, 690, 2804.9067, 690, 2846, 690, 2846, 684, 2851, 679, 2917, 679, 2917, 666)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection8" type="Sprite2D" parent="CityMechTrialStart" unique_id=1436314358]
+z_index = 1
+position = Vector2(2916.9998, 670)
+rotation = -6.2897415
+scale = Vector2(0.5034673, 0.4370026)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialPulleyRoom"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechTrialPulleyRoom" type="Polygon2D" parent="." unique_id=1785019257 groups=["Regions"]]
+position = Vector2(-228, 326)
+color = Color(0.7555771, 0.5663596, 0.086005054, 0.59607846)
+polygon = PackedVector2Array(2791, 653, 2791, 689, 2804, 689, 2822, 689, 2839, 671, 2851, 659, 2864, 659, 2864, 646, 2857, 639, 2845, 640, 2840, 634, 2840, 622, 2767, 622, 2767, 629, 2760, 629, 2760, 647, 2773, 647, 2773, 653)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection8" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=1988356182]
+z_index = 1
+position = Vector2(2798.0002, 692.00006)
+rotation = -4.715474
+scale = Vector2(0.5034673, 0.4370026)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechRoom"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="checkpoint" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=1188211173]
+position = Vector2(2858.0002, 653.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (22,4)"
+location_id = 10074
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection9" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=690840173]
+z_index = 1
+position = Vector2(2769, 622)
+rotation = -3.1473823
+scale = Vector2(0.5034673, 0.4370026)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialMiddle"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechTrialMiddle" type="Polygon2D" parent="." unique_id=1968540355 groups=["Regions"]]
+position = Vector2(-323, 298)
+color = Color(0.67942375, 0.46109712, 1, 0.59607846)
+polygon = PackedVector2Array(2791, 656, 2779, 656, 2779, 675, 2742, 675, 2742, 686, 2761, 686, 2766, 680, 2790, 680, 2790, 687, 2803, 687, 2809, 681, 2827, 681, 2850, 657, 2862, 657, 2862, 645, 2802, 645)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection8" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=432190410]
+z_index = 1
+position = Vector2(2857, 657.99994)
+rotation = -4.715474
+scale = Vector2(0.5034673, 0.4370026)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialPulleyRoom"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection9" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=336906799]
+z_index = 1
+position = Vector2(2779.0002, 665)
+rotation = -3.142219
+scale = Vector2(0.5034673, 0.4370026)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialMiddleAlcove"
+rule = "BringMechThroughPulleyRoom & SpringPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="BringMechThroughPulleyRoom" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=432965995 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2829.9456, 662.6925)
+scale = Vector2(0.7454857, 0.7243775)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "AbilitySoulBond & RideMech & Pulleys & (CrystalTiles | (YellowCrystalTiles & GreenCrystalTiles & BlueCrystalTiles))"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection10" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=1815615204]
+modulate = Color(0.98039216, 0, 0.9254902, 1)
+z_index = 1
+position = Vector2(2835.165, 623.5326)
+rotation = -1.5777415
+scale = Vector2(1.2965682, 1.3967305)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialEnd"
+rule = "BringMechThroughPulleyRoom & SpringPlatforms & RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechTrialMiddleAlcove" type="Polygon2D" parent="." unique_id=136602002 groups=["Regions"]]
+position = Vector2(-378, 291)
+color = Color(0.27614513, 0.6926701, 0.46636766, 0.59607846)
+polygon = PackedVector2Array(2785, 670, 2797, 670, 2797, 682, 2834, 682, 2834, 663, 2834, 651, 2828, 645, 2785, 645)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection8" type="Sprite2D" parent="CityMechTrialMiddleAlcove" unique_id=2128399837]
+z_index = 1
+position = Vector2(2804, 680.99994)
+rotation = -4.715474
+scale = Vector2(0.5034673, 0.4370026)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialMiddle"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechTrialMiddleAlcoveButton" type="Sprite2D" parent="CityMechTrialMiddleAlcove" unique_id=1610227753 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2800, 650)
+scale = Vector2(0.50001633, 0.51604456)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityAboveCrystalMachine" type="Polygon2D" parent="." unique_id=486693096 groups=["Regions"]]
+position = Vector2(-7, 130)
+color = Color(0.97661275, 0.38872552, 0.06465769, 0.59607846)
+polygon = PackedVector2Array(2810, 668, 2810, 675, 2816, 681, 2841, 681, 2847, 675, 2847, 668)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="location" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=410405314]
+position = Vector2(2828.0002, 675.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "City Red Orb (24,6)"
+location_id = 3205
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=369474059]
+z_index = 1
+position = Vector2(2808.0002, 672)
+rotation = 3.1370394
+scale = Vector2(0.28796148, 0.28798202)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialReward"
+bidirectional = true
+rule = "CityMechTrialRewardButton & AboveCrystalGeneratorsEastButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection2" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=505213932]
+z_index = 1
+position = Vector2(2849.0002, 671)
+rotation = 3.1370394
+scale = Vector2(0.28796148, 0.28798202)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityElevatorTop"
+bidirectional = true
+rule = "CityMechTrialRewardButton & AboveCrystalGeneratorsEastButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityAboveCrystalMachine2" type="Polygon2D" parent="." unique_id=807121288 groups=["Regions"]]
+position = Vector2(-276, 131)
+color = Color(2.887845e-06, 0.7263731, 0.17900965, 0.59607846)
+polygon = PackedVector2Array(2810, 668, 2810, 675, 2810, 722, 2894, 722, 2912, 704, 2929, 704, 2929, 697, 2912, 697, 2912, 668, 2847, 668)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="location" type="Sprite2D" parent="CityAboveCrystalMachine2" unique_id=453224445]
+position = Vector2(2819, 710)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "Scales Relic"
+location_id = 5006
+rule = "Fix Moon"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection2" type="Sprite2D" parent="CityAboveCrystalMachine2" unique_id=809637971]
+z_index = 1
+position = Vector2(2935, 703)
+rotation = 3.1370394
+scale = Vector2(0.57594335, 0.44010532)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialReward"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechTrialEnd" type="Polygon2D" parent="." unique_id=1154883059 groups=["Regions"]]
+position = Vector2(-270, 214)
+color = Color(0.97969097, 0.00051172613, 0.92694145, 0.59607846)
+polygon = PackedVector2Array(2827, 669, 2827, 650, 2785, 650, 2785, 669)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection8" type="Sprite2D" parent="CityMechTrialEnd" unique_id=378195250]
+modulate = Color(0.6784314, 0.4627451, 1, 1)
+z_index = 1
+position = Vector2(2796.0754, 678.1259)
+rotation = -4.715474
+scale = Vector2(0.92880565, 1.0153607)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialMiddle"
+rule = "RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="BringMechToEnd" type="Sprite2D" parent="CityMechTrialEnd" unique_id=1445533139 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2816, 659)
+scale = Vector2(0.7454857, 0.7243775)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "BringMechThroughPulleyRoom & SpringPlatforms & RailPlatforms"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection9" type="Sprite2D" parent="CityMechTrialEnd" unique_id=420225862]
+z_index = 1
+position = Vector2(2836.0002, 654)
+rotation = -0.020516157
+scale = Vector2(0.6587932, 0.5376336)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityX"
+rule = "BringMechToEnd"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechTrialReward" type="Polygon2D" parent="." unique_id=457079457 groups=["Regions"]]
+position = Vector2(-209, 214)
+color = Color(5.7756904e-07, 0.64580566, 0.91825557, 0.59607846)
+polygon = PackedVector2Array(2809, 663, 2857, 662, 2904, 614, 2941, 614, 2965, 591, 3008, 591, 3008, 584, 2966, 584, 2868, 584, 2862, 590, 2862, 603, 2862, 614, 2874, 614, 2874, 626, 2851, 650, 2785, 650, 2785, 669, 2809, 669)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="checkpoint" type="Sprite2D" parent="CityMechTrialReward" unique_id=1893885774]
+position = Vector2(2869.0002, 608)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (23,6)"
+location_id = 10103
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="location" type="Sprite2D" parent="CityMechTrialReward" unique_id=1425658131]
+position = Vector2(2922, 608)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "City Quill (23,6)"
+location_id = 2025
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CityMechTrialRewardButton" type="Sprite2D" parent="CityMechTrialReward" unique_id=601429421 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3001, 587)
+scale = Vector2(0.40625522, 0.39583522)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityMechRoom" type="Polygon2D" parent="." unique_id=464494653 groups=["Regions"]]
+position = Vector2(-235, 330)
+color = Color(0, 0.65882355, 0.85490197, 0.4862745)
+polygon = PackedVector2Array(2798, 690, 2792, 696, 2672, 696, 2672, 715, 2697, 715, 2762, 781, 2859, 781, 2859, 768, 2780, 768, 2768, 768, 2715, 715, 2823, 715, 2823, 709, 2829, 709, 2864, 673, 2895, 673, 2895, 666, 2857.9856, 666.00006, 2828, 696, 2816, 696, 2811, 690)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection8" type="Sprite2D" parent="CityMechRoom" unique_id=241094765]
+z_index = 1
+position = Vector2(2891, 679.00006)
+rotation = -4.715474
+scale = Vector2(0.5034673, 0.4370026)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityYellowCrystalGenerator"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection9" type="Sprite2D" parent="CityMechRoom" unique_id=480547649]
+z_index = 1
+position = Vector2(2863.0002, 773.00006)
+scale = Vector2(0.6, 0.6)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "Cenote"
+rule = "ProgressiveRoll*3"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="checkpoint" type="Sprite2D" parent="CityMechRoom" unique_id=980408851]
+position = Vector2(2830.0002, 774.00006)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (22,2)"
+location_id = 10024
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="RideMech" type="Sprite2D" parent="CityMechRoom" unique_id=846259701 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2815.0002, 759)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "Mech"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection10" type="Sprite2D" parent="CityMechRoom" unique_id=1638223702]
+z_index = 1
+position = Vector2(2685, 696.00006)
+rotation = -1.5763531
+scale = Vector2(0.6, 0.6)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechTrialStart"
+rule = "SpringPlatforms & RideMech & (YellowCrystalTiles | CrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityBlueAndGreenCrystalGenerators" type="Polygon2D" parent="." unique_id=349002846 groups=["Regions"]]
+position = Vector2(-144, 295)
+color = Color(0.36663476, 0.68521804, 0.40138844, 0.59607846)
+polygon = PackedVector2Array(2791, 666, 2791, 690, 2857, 690, 2857, 696, 2846, 707, 2840, 707, 2840, 720, 2846, 720, 2876, 690, 2887, 690, 2936, 690, 2942, 684, 2959, 684, 2959, 690, 2971, 690, 2971, 684, 2990, 684, 2996, 690, 3140, 690, 3140, 671, 3012, 671, 2984, 671, 2977, 671, 2972, 666, 2959, 666, 2954, 671, 2947, 671, 2943, 666, 2887, 666)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection7" type="Sprite2D" parent="CityBlueAndGreenCrystalGenerators" unique_id=1872787229]
+z_index = 1
+position = Vector2(2965.0034, 666.9794)
+rotation = -1.5707964
+scale = Vector2(0.48773354, 0.4657263)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityCrystalGenerators"
+bidirectional = true
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ActivateBlueCrystalGenerator" type="Sprite2D" parent="CityBlueAndGreenCrystalGenerators" unique_id=1226203272 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2815.0002, 677)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ActivateGreenCrystalGenerator" type="Sprite2D" parent="CityBlueAndGreenCrystalGenerators" unique_id=569741832 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3114, 679)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityEntranceToIndustrialZone" type="Polygon2D" parent="." unique_id=1409229428 groups=["Regions"]]
+position = Vector2(1222.4271, 694.6)
+scale = Vector2(0.5104167, 0.56)
+color = Color(0.97661275, 0.38872552, 0.06465769, 0.59607846)
+polygon = PackedVector2Array(2790.9998, 656.07153, 2767.4895, 656.07153, 2745.9382, 636.4286, 2720.469, 636.4286, 2755.7346, 666.78577, 2767.4895, 666.78577, 2791, 690, 2826.265, 690.0001, 2838.0203, 698.9286, 2861.5305, 698.9286, 2861.5305, 732.8572, 2896.7957, 732.8572, 2896.7957, 690.0001, 2896.7957, 666.78577, 2802.7546, 666.78577)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection6" type="Sprite2D" parent="CityEntranceToIndustrialZone" unique_id=1710811239]
+z_index = 1
+position = Vector2(2908.551, 709.6429)
+rotation = -3.1452796
+scale = Vector2(0.87546897, 0.7081249)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityConstellationSlab"
+bidirectional = true
+rule = "CityUndergroundWestGear & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityMechPreview" type="Polygon2D" parent="." unique_id=638127705 groups=["Regions"]]
+position = Vector2(1222.4271, 694.6)
+scale = Vector2(0.5104167, 0.56)
+color = Color(0.97661275, 0.38872552, 0.06465769, 0.59607846)
+polygon = PackedVector2Array(2790.9998, 656.07153, 2767.4895, 656.07153, 2745.9382, 636.4286, 2720.469, 636.4286, 2755.7346, 666.78577, 2767.4895, 666.78577, 2791, 690, 2826.265, 690.0001, 2838.0203, 698.9286, 2861.5305, 698.9286, 2861.5305, 732.8572, 2896.7957, 732.8572, 2896.7957, 690.0001, 2896.7957, 666.78577, 2802.7546, 666.78577)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection6" type="Sprite2D" parent="CityMechPreview" unique_id=1244777626]
+z_index = 1
+position = Vector2(2908.551, 709.6429)
+rotation = -3.1452796
+scale = Vector2(0.87546897, 0.7081249)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityConstellationSlab"
+bidirectional = true
+rule = "CityUndergroundWestGear & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection7" type="Sprite2D" parent="CityMechPreview" unique_id=1726641636]
+z_index = 1
+position = Vector2(2908.551, 709.6429)
+rotation = -3.1452796
+scale = Vector2(0.87546897, 0.7081249)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityConstellationSlab"
+bidirectional = true
+rule = "CityUndergroundWestGear & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ActivateMech" type="Sprite2D" parent="CityMechPreview" unique_id=1865245695 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2781.2036, 668.57153)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "Mech"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityYellowCrystalGenerator" type="Polygon2D" parent="." unique_id=2032189592 groups=["Regions"]]
+position = Vector2(1222.4271, 694.6)
+scale = Vector2(0.5104167, 0.56)
+color = Color(0.78538716, 0.38005298, 1, 0.59607846)
+polygon = PackedVector2Array(2745.9382, 634.64294, 2708.714, 634.64294, 2708.714, 613.21436, 2826.265, 613.21436, 2838.0203, 623.9286, 3061.367, 623.9286, 3039.8162, 604.28577, 2875.2444, 604.28577, 2851.7346, 582.8572, 2838.0203, 582.8572, 2802.7546, 582.8572, 2802.7546, 570.3572, 2838.0203, 570.33813, 2838.0203, 538.21436, 2849.7751, 538.21436, 2861.5305, 548.9286, 2877.2039, 548.9286, 2877.2039, 572.14294, 2863.4895, 572.14294, 2885.0403, 591.78577, 2920.306, 591.78577, 2943.8162, 570.3572, 3002.5916, 570.3572, 3014.3464, 581.07153, 3216.1423, 581.07153, 3216.1423, 634.64294)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection6" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=1195102856]
+z_index = 1
+position = Vector2(2738.1023, 634.643)
+rotation = -1.5709634
+scale = Vector2(0.60654217, 0.7081249)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityMechPreview"
+bidirectional = true
+rule = "ActivateMech & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="checkpoint" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=191978592]
+position = Vector2(2983.9795, 590.8928)
+scale = Vector2(0.9796237, 0.8928646)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "City Checkpoint (23,3)"
+location_id = 10083
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="CrystalGeneratorShortcutButton" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=728432286 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2902.673, 597.14294)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection7" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=740093743]
+z_index = 1
+position = Vector2(2883.0815, 557.8572)
+rotation = -3.1452796
+scale = Vector2(0.87546897, 0.7081249)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityBlueAndGreenCrystalGenerators"
+bidirectional = true
+rule = "CrystalGeneratorShortcutButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection8" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=338429229]
+z_index = 1
+position = Vector2(2828.224, 543.5716)
+rotation = -3.1452796
+scale = Vector2(0.9027918, 0.7081249)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityMechRoom"
+rule = "(CrystalTiles | YellowCrystalTiles)"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ActivateYellowCrystalGenerator" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=1849091010 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3194.5913, 608.74994)
+scale = Vector2(1.7959099, 1.5625107)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityUndergoundWest" type="Polygon2D" parent="." unique_id=1929179743 groups=["Regions"]]
+position = Vector2(90, 462)
+color = Color(0.7130438, 0.44802713, 0.98097914, 0.59607846)
+polygon = PackedVector2Array(2791, 666, 2791, 690, 2766, 690, 2761, 685, 2750, 685, 2750, 697, 2743, 697, 2743, 691, 2606, 691, 2606, 672, 2707, 672, 2707, 679, 2701, 685, 2743, 685, 2743, 679, 2755, 666)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="CityUndergroundWestButton" type="Sprite2D" parent="CityUndergoundWest" unique_id=1175381288 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2747.0002, 691)
+scale = Vector2(0.35156298, 0.32812715)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CityUndergroundWestGear" type="Sprite2D" parent="CityUndergoundWest" unique_id=1287076789 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(2621.0002, 677.5156)
+scale = Vector2(0.5091126, 0.5403656)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection6" type="Sprite2D" parent="CityUndergoundWest" unique_id=1374028300]
+z_index = 1
+position = Vector2(2710, 676.00006)
+rotation = -3.1452796
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "CityConstellationSlab"
+bidirectional = true
+rule = "CityUndergroundWestButton"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="CitySouthDistrictElevator" type="Polygon2D" parent="." unique_id=1490228957 groups=["Regions"]]
 position = Vector2(354, 459)
 color = Color(0.48250103, 0.0028387518, 0.8340048, 0.4862745)
@@ -510,7 +1217,7 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 [node name="CityConstellationSlab" type="Polygon2D" parent="." unique_id=672601622 groups=["Regions"]]
 position = Vector2(106, 521)
 color = Color(0.22352941, 0.43529412, 0, 0.35686275)
-polygon = PackedVector2Array(2925, 547, 2765, 547, 2710, 547, 2663, 547, 2663, 560, 2715, 559, 2745, 589, 2728, 589, 2705, 613, 2697, 613, 2697, 620, 2710, 620, 2733, 595, 2896, 595, 2901, 589, 2920, 589, 2925, 584, 2962, 584, 2962, 560, 2950, 560, 2950, 547)
+polygon = PackedVector2Array(2925, 547, 2765, 547, 2710, 547, 2663, 547, 2619, 547, 2619, 554, 2608, 565, 2608, 578, 2614, 578, 2625, 566, 2647, 566, 2654, 560, 2715, 559, 2745, 589, 2728, 589, 2705, 613, 2697, 613, 2697, 620, 2710, 620, 2733, 595, 2896, 595, 2901, 589, 2920, 589, 2925, 584, 2962, 584, 2962, 560, 2950, 560, 2950, 547)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -723,6 +1430,45 @@ connects_to = "CityWestOfGenerators"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
+[node name="Label" type="Label" parent="CityCrystalGenerators" unique_id=447463359]
+modulate = Color(1, 1, 0, 1)
+offset_left = 2845.0
+offset_top = 509.0
+offset_right = 2976.0
+offset_bottom = 532.0
+text = "v0.3: Crystal locations"
+label_settings = SubResource("LabelSettings_0wuof")
+
+[node name="YellowCrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=1216509280 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+modulate = Color(1, 0, 0, 1)
+position = Vector2(2888.0002, 537)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "ActivateYellowCrystalGenerator"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="BlueCrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=437509397 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+modulate = Color(1, 0, 0, 1)
+position = Vector2(2860.0002, 537)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "ActivateBlueCrystalGenerator"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="GreenCrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=61928955 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+modulate = Color(1, 0, 0, 1)
+position = Vector2(2916, 537)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "ActivateGreenCrystalGenerator"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
 [node name="CityWestOfGenerators" type="Polygon2D" parent="." unique_id=409662274 groups=["Regions"]]
 position = Vector2(-67, 364)
 color = Color(0.6523259, 0.020776361, 0.45707345, 0.28235295)
@@ -915,9 +1661,9 @@ rule = "BlueCrystalTiles | CrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="Quill" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=2108865445]
-position = Vector2(3058, 510.24997)
-scale = Vector2(0.3333342, 0.35416645)
-texture = ExtResource("5_amggv")
+position = Vector2(3058, 509.99997)
+scale = Vector2(0.5000013, 0.47916627)
+texture = ExtResource("11_otf5x")
 script = ExtResource("6_wor10")
 location_name = "City Quill (27,9)"
 location_id = 2018
@@ -943,13 +1689,6 @@ connects_to = "CityEastOfEntranceCorridorUpper"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Label" type="Label" parent="EngineerTowerOutside" unique_id=320034533]
-offset_left = 3132.0
-offset_top = 496.0
-offset_right = 3178.0
-offset_bottom = 519.0
-text = "TODO"
-
 [node name="connection2" type="Sprite2D" parent="EngineerTowerOutside" unique_id=504572873]
 z_index = 1
 position = Vector2(3029.264, 489.00375)
@@ -961,6 +1700,242 @@ script = ExtResource("8_she80")
 connects_to = "EngineerTowerOutside"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="EngineerTowerOutside" unique_id=1292917516]
+modulate = Color(0, 0.45472437, 0.14522028, 1)
+z_index = 1
+position = Vector2(3156, 510)
+rotation = 0.7742812
+scale = Vector2(0.4483197, 0.4658227)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerGF"
+bidirectional = true
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityTelescopeArea" type="Polygon2D" parent="." unique_id=1600725378 groups=["Regions"]]
+position = Vector2(134, 6)
+color = Color(2.4065375e-08, 0.4360269, 0.3824557, 0.44705883)
+polygon = PackedVector2Array(3155, 517, 3155, 490, 3120, 490, 3120, 439, 3117.1853, 439, 3113, 439, 3113, 490, 2996, 490, 2996, 517)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection4" type="Sprite2D" parent="CityTelescopeArea" unique_id=830198469]
+modulate = Color(0.56078434, 0, 0.7254902, 1)
+z_index = 1
+position = Vector2(3131.9998, 511.99988)
+rotation = 0.60067916
+scale = Vector2(0.4483197, 0.4658227)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerF1"
+bidirectional = true
+rule = "SolvedTowerPassword"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection5" type="Sprite2D" parent="CityTelescopeArea" unique_id=563609153]
+z_index = 1
+position = Vector2(3154, 504.00003)
+rotation = 0.020551443
+scale = Vector2(0.6193568, 0.55367213)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerPulley"
+rule = "ActivateTowerPulley & AbilitySoulBond & Map & SolvedTowerPassword"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="location" type="Sprite2D" parent="CityTelescopeArea" unique_id=446707804]
+position = Vector2(3079, 506.99997)
+scale = Vector2(0.66667104, 0.6666677)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "City Telescope"
+location_id = 6001
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="connection2" type="Sprite2D" parent="CityTelescopeArea" unique_id=670817452]
+z_index = 1
+position = Vector2(3119.1167, 439.72592)
+rotation = -1.578723
+scale = Vector2(0.35868588, 0.36279768)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTelescopeArea"
+rule = "PulldownCavernsPulley"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="EngineerTowerPulley" type="Polygon2D" parent="." unique_id=1379903461 groups=["Regions"]]
+position = Vector2(250, -58)
+color = Color(0.69108033, 0, 0.29169127, 0.44705883)
+polygon = PackedVector2Array(3070, 620, 3069, 517, 3039, 517, 3039, 620)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection5" type="Sprite2D" parent="EngineerTowerPulley" unique_id=1169607167]
+z_index = 1
+position = Vector2(3051.264, 615.9621)
+rotation = -4.7148914
+scale = Vector2(0.723473, 0.71361065)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerOutside"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection6" type="Sprite2D" parent="EngineerTowerPulley" unique_id=891086422]
+z_index = 1
+position = Vector2(3036.6292, 557.446)
+rotation = -3.1417937
+scale = Vector2(0.62439233, 0.56494766)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTelescopeArea"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="PulldownCavernsPulley" type="Sprite2D" parent="EngineerTowerPulley" unique_id=1154196409 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3064.2188, 523.8125)
+scale = Vector2(0.51823336, 0.5156272)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "Pulleys & AbilitySoulBond"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="CavernsOrbNook" type="Polygon2D" parent="." unique_id=2334795 groups=["Regions"]]
+position = Vector2(250, -58)
+color = Color(0.3737468, 0.0009889907, 0.9566322, 0.44705883)
+polygon = PackedVector2Array(3004, 503, 3004, 496, 3010, 496, 3010, 490, 2997, 490, 2997, 503)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CavernsOrbNook" unique_id=1088488402]
+z_index = 1
+position = Vector2(2997.0508, 503.7781)
+rotation = -4.7015095
+scale = Vector2(0.36314598, 0.34860927)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityTelescopeArea"
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection3" type="Sprite2D" parent="CavernsOrbNook" unique_id=324648740]
+modulate = Color(0.85882354, 0.49411765, 0.101960786, 1)
+z_index = 1
+position = Vector2(3016, 494.00003)
+rotation = -6.28261
+scale = Vector2(0.52131194, 0.45298344)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityStatueArea"
+rule = "Pulleys & AbilityFrameLocking"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="CityStatueArea" type="Polygon2D" parent="." unique_id=1788651560 groups=["Regions"]]
+position = Vector2(365, -46)
+color = Color(0.85882354, 0.49411765, 0.101960786, 0.5372549)
+polygon = PackedVector2Array(3039, 503, 3045, 497, 3081, 497, 3087, 491, 3111, 491, 3111, 466, 3074, 466, 3069, 460, 3056, 460, 2983, 460, 2983, 503)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="CityStatueArea" unique_id=1130992768]
+z_index = 1
+position = Vector2(2986.7969, 504.89594)
+rotation = -4.7015095
+scale = Vector2(0.52131194, 0.45298344)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerOutside"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="location" type="Sprite2D" parent="CityStatueArea" unique_id=181451919]
+position = Vector2(3099.0002, 483)
+scale = Vector2(0.66667104, 0.6666677)
+texture = ExtResource("5_amggv")
+script = ExtResource("6_wor10")
+location_name = "City Dragon Egg Statue (29,12)"
+location_id = 8000
+rule = "RedOrb*7 & YellowOrb*7 & BlueOrb*7 & GreenOrb*7"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="EngineerTowerGF" type="Polygon2D" parent="." unique_id=344149593 groups=["Regions"]]
+position = Vector2(362, 137)
+color = Color(0, 0.45490196, 0.14509805, 0.6745098)
+polygon = PackedVector2Array(3134, 525, 3134.143, 491.00003, 3128, 491, 3128, 495, 3098, 495, 3092, 489, 3069, 489, 3063, 495, 3026, 495, 3026, 525)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="EngineerTowerGF" unique_id=520796037]
+z_index = 1
+position = Vector2(3130, 490.99997)
+rotation = -4.717385
+scale = Vector2(0.48629645, 0.48097563)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerF1"
+bidirectional = true
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="EngineerTowerF1" type="Polygon2D" parent="." unique_id=2085178841 groups=["Regions"]]
+position = Vector2(362, 101)
+color = Color(0.5611365, 0.0013294676, 0.7241399, 0.6745098)
+polygon = PackedVector2Array(3134, 525, 3134, 513, 3122, 513, 3105, 495, 3110, 489, 3134, 489, 3134, 461, 3121, 461, 3117, 465, 3104, 465, 3098, 459, 3050, 459, 3050, 477, 3026, 477, 3026, 501, 3098, 501, 3121.8955, 525)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="connection2" type="Sprite2D" parent="EngineerTowerF1" unique_id=949360869]
+z_index = 1
+position = Vector2(3129, 459.99997)
+rotation = -4.717385
+scale = Vector2(0.48629645, 0.48097563)
+skew = -7.390976e-05
+texture = ExtResource("7_2tn0d")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerF2"
+bidirectional = true
+rule = "Pulleys"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="SolvedTowerPassword" type="Sprite2D" parent="EngineerTowerF1" unique_id=1524985436 groups=["Events"]]
+editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
+position = Vector2(3038.5625, 492.375)
+scale = Vector2(0.7031277, 0.69791806)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "Pulleys & RailPlatforms & PipeLevers & (CrystalTiles | BlueCrystalTiles | YellowCrystalTiles | GreenCrystalTiles) & Map"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="EngineerTowerF2" type="Polygon2D" parent="." unique_id=435757366 groups=["Regions"]]
+position = Vector2(356, 35)
+color = Color(0, 0.35743707, 0.73892874, 0.6745098)
+polygon = PackedVector2Array(3140, 525, 3140, 513, 3116, 513, 3104, 501, 3140, 501, 3140, 466, 3062, 466, 3062, 501, 3098, 501, 3121.8955, 525)
+script = ExtResource("2_qkp1m")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="checkpoint" type="Sprite2D" parent="EngineerTowerF2" unique_id=540935940]
+position = Vector2(3092.0002, 494.00003)
+scale = Vector2(0.53846157, 0.53846157)
+texture = ExtResource("10_m4ljj")
+script = ExtResource("6_wor10")
+location_name = "Engineer Tower Checkpoint"
+location_id = 10078
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="EngineerTowerOutsideLedge" type="Polygon2D" parent="." unique_id=458018703 groups=["Regions"]]
 position = Vector2(144, 72)
