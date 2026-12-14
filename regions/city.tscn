@@ -120,7 +120,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityRailPulleyRoomButton" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=475729650 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2929, 568)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -280,7 +279,6 @@ script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CitySouthDistrictGear" type="Sprite2D" parent="CitySouthDistrict" unique_id=1885953637 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3071.4375, 561.875)
 scale = Vector2(0.45312765, 0.48958355)
 texture = ExtResource("3_8wfmw")
@@ -423,7 +421,6 @@ script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CityUndergroundDropEntranceButton" type="Sprite2D" parent="CityUndergroundDropEntrance" unique_id=1282080249 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2943, 557)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -499,7 +496,6 @@ script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CityUndergroundEastButton" type="Sprite2D" parent="CityUndergroundEastCorridor" unique_id=1222721714 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2851.0002, 691)
 scale = Vector2(0.35156298, 0.32812715)
 texture = ExtResource("3_8wfmw")
@@ -582,7 +578,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityUndergoundWest"
 bidirectional = true
-rule = "(CrystalTiles | (BlueCrystalTile & GreenCrystalTile)) & RailPlatforms"
+rule = "(CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles)) & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityMechTrialStart" type="Polygon2D" parent="." unique_id=1581718319 groups=["Regions"]]
@@ -678,7 +674,6 @@ rule = "BringMechThroughPulleyRoom & SpringPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="BringMechThroughPulleyRoom" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=432965995 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2829.9456, 662.6925)
 scale = Vector2(0.7454857, 0.7243775)
 texture = ExtResource("3_8wfmw")
@@ -719,7 +714,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityMechTrialMiddleAlcoveButton" type="Sprite2D" parent="CityMechTrialMiddleAlcove" unique_id=1610227753 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2800, 650)
 scale = Vector2(0.50001633, 0.51604456)
 texture = ExtResource("3_8wfmw")
@@ -784,7 +778,7 @@ texture = ExtResource("5_amggv")
 script = ExtResource("6_wor10")
 location_name = "Scales Relic"
 location_id = 5006
-rule = "Fix Moon"
+rule = "FixMoon"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="connection2" type="Sprite2D" parent="CityAboveCrystalMachine2" unique_id=809637971]
@@ -821,7 +815,6 @@ rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="BringMechToEnd" type="Sprite2D" parent="CityMechTrialEnd" unique_id=1445533139 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2816, 659)
 scale = Vector2(0.7454857, 0.7243775)
 texture = ExtResource("3_8wfmw")
@@ -837,7 +830,7 @@ scale = Vector2(0.6587932, 0.5376336)
 skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
-connects_to = "CityX"
+connects_to = "CityMechTrialReward"
 rule = "BringMechToEnd"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
@@ -869,7 +862,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CityMechTrialRewardButton" type="Sprite2D" parent="CityMechTrialReward" unique_id=601429421 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3001, 587)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -904,7 +896,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "Cenote"
-rule = "ProgressiveRoll*3"
+rule = "AbilityProgressiveRoll*3"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="checkpoint" type="Sprite2D" parent="CityMechRoom" unique_id=980408851]
@@ -918,7 +910,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="RideMech" type="Sprite2D" parent="CityMechRoom" unique_id=846259701 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2815.0002, 759)
 scale = Vector2(0.9076233, 0.86541826)
 texture = ExtResource("3_8wfmw")
@@ -959,7 +950,6 @@ rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ActivateBlueCrystalGenerator" type="Sprite2D" parent="CityBlueAndGreenCrystalGenerators" unique_id=1226203272 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2815.0002, 677)
 scale = Vector2(0.9076233, 0.86541826)
 texture = ExtResource("3_8wfmw")
@@ -968,7 +958,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="ActivateGreenCrystalGenerator" type="Sprite2D" parent="CityBlueAndGreenCrystalGenerators" unique_id=569741832 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3114, 679)
 scale = Vector2(0.9076233, 0.86541826)
 texture = ExtResource("3_8wfmw")
@@ -1018,21 +1007,7 @@ bidirectional = true
 rule = "CityUndergroundWestGear & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection7" type="Sprite2D" parent="CityMechPreview" unique_id=1726641636]
-z_index = 1
-position = Vector2(2908.551, 709.6429)
-rotation = -3.1452796
-scale = Vector2(0.87546897, 0.7081249)
-skew = -7.390976e-05
-texture = ExtResource("7_2tn0d")
-script = ExtResource("8_she80")
-connects_to = "CityConstellationSlab"
-bidirectional = true
-rule = "CityUndergroundWestGear & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
-metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
 [node name="ActivateMech" type="Sprite2D" parent="CityMechPreview" unique_id=1865245695 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2781.2036, 668.57153)
 scale = Vector2(0.9076233, 0.86541826)
 texture = ExtResource("3_8wfmw")
@@ -1072,7 +1047,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CrystalGeneratorShortcutButton" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=728432286 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2902.673, 597.14294)
 scale = Vector2(0.9076233, 0.86541826)
 texture = ExtResource("3_8wfmw")
@@ -1106,7 +1080,6 @@ rule = "(CrystalTiles | YellowCrystalTiles)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ActivateYellowCrystalGenerator" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=1849091010 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3194.5913, 608.74994)
 scale = Vector2(1.7959099, 1.5625107)
 texture = ExtResource("3_8wfmw")
@@ -1122,7 +1095,6 @@ script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CityUndergroundWestButton" type="Sprite2D" parent="CityUndergoundWest" unique_id=1175381288 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2747.0002, 691)
 scale = Vector2(0.35156298, 0.32812715)
 texture = ExtResource("3_8wfmw")
@@ -1131,7 +1103,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="CityUndergroundWestGear" type="Sprite2D" parent="CityUndergoundWest" unique_id=1287076789 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2621.0002, 677.5156)
 scale = Vector2(0.5091126, 0.5403656)
 texture = ExtResource("3_8wfmw")
@@ -1440,7 +1411,6 @@ text = "v0.3: Crystal locations"
 label_settings = SubResource("LabelSettings_0wuof")
 
 [node name="YellowCrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=1216509280 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(2888.0002, 537)
 scale = Vector2(0.9076233, 0.86541826)
@@ -1450,7 +1420,6 @@ rule = "ActivateYellowCrystalGenerator"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="BlueCrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=437509397 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(2860.0002, 537)
 scale = Vector2(0.9076233, 0.86541826)
@@ -1460,7 +1429,6 @@ rule = "ActivateBlueCrystalGenerator"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="GreenCrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=61928955 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(2916, 537)
 scale = Vector2(0.9076233, 0.86541826)
@@ -1521,7 +1489,6 @@ rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="AboveCrystalGeneratorsEastButton" type="Sprite2D" parent="CityElevatorTop" unique_id=1259783498 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2842, 587)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -1802,7 +1769,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="PulldownCavernsPulley" type="Sprite2D" parent="EngineerTowerPulley" unique_id=1154196409 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3064.2188, 523.8125)
 scale = Vector2(0.51823336, 0.5156272)
 texture = ExtResource("3_8wfmw")
@@ -1868,7 +1834,7 @@ texture = ExtResource("5_amggv")
 script = ExtResource("6_wor10")
 location_name = "City Dragon Egg Statue (29,12)"
 location_id = 8000
-rule = "RedOrb*7 & YellowOrb*7 & BlueOrb*7 & GreenOrb*7"
+rule = "OrbBlue*7 & OrbGreen*7 & OrbYellow*7 & OrbRed*7"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="EngineerTowerGF" type="Polygon2D" parent="." unique_id=344149593 groups=["Regions"]]
@@ -1912,7 +1878,6 @@ rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="SolvedTowerPassword" type="Sprite2D" parent="EngineerTowerF1" unique_id=1524985436 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3038.5625, 492.375)
 scale = Vector2(0.7031277, 0.69791806)
 texture = ExtResource("3_8wfmw")
@@ -2017,7 +1982,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityPulleyButton" type="Sprite2D" parent="CityTopCorridor" unique_id=1987326664 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3128, 495)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -2065,7 +2029,6 @@ script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CityPitButton" type="Sprite2D" parent="CityCheckpointSlide" unique_id=1349757037 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3011.125, 514)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -2120,7 +2083,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="PullDownCityPulley" type="Sprite2D" parent="CityCheckpointSlide" unique_id=1266178174 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3093, 528)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -2136,7 +2098,6 @@ script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CityDiamondGridShortcutButton" type="Sprite2D" parent="CityDiamondGrid" unique_id=745736811 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2864, 595)
 scale = Vector2(0.40625522, 0.39583522)
 texture = ExtResource("3_8wfmw")
@@ -2183,7 +2144,6 @@ rule = "Pulleys & CityPulleyButton & (CrystalTiles | BlueCrystalTiles)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="DiamondGridChest" type="Sprite2D" parent="CityDiamondGrid" unique_id=491556596 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(3023, 588)
 scale = Vector2(0.8697888, 0.9062506)
 texture = ExtResource("3_8wfmw")
@@ -2254,7 +2214,6 @@ script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="CityGatesOpen" type="Sprite2D" parent="CityGates" unique_id=1452992517 groups=["Events"]]
-editor_description = "can be fallen onto from above. don't think its worth putting this in its own region though. maybe revisit if checkpointsanity becomes a thing?"
 position = Vector2(2937, 466)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("3_8wfmw")
