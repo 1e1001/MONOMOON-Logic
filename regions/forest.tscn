@@ -14,7 +14,6 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
-visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -424,16 +423,16 @@ rotation = -1.5707964
 connects_to = "ForestWindBlower"
 rule = "PullDownPlatforms"
 
+[node name="ForestConstellationMuralDoorButton" parent="ForestCheckpointRoom" unique_id=406712800 instance=ExtResource("3_qa4b8")]
+position = Vector2(-66, 7)
+rule = "Worms"
+
 [node name="ForestConstellationMural" parent="." unique_id=542383273 instance=ExtResource("1_ihd2k")]
 position = Vector2(473, 178)
 color = Color(0, 1, 1, 0.41960785)
 polygon = PackedVector2Array(-233, -20, -231, -20, -226, -15, -208, -15, -202, -21, -178, -21, -174, -25, -174, -50, -167, -57, -161, -57, -155, -62, -69, -62, -63, -56, -63, -7, -142, -7, -148, -13, -183, -13, -183, -7, -233, -7)
 uv = PackedVector2Array(-222.1318, -24.417984, -182.39273, -26.093727, -195.5593, -4.787842, -232.42566, -7.42115)
 metadata/_edit_lock_ = true
-
-[node name="ForestConstellationMuralDoorButton" parent="ForestConstellationMural" unique_id=406712800 instance=ExtResource("3_qa4b8")]
-position = Vector2(-219, -12)
-rule = "True"
 
 [node name="ToForestCheckpointRoom" parent="ForestConstellationMural" unique_id=1992951404 instance=ExtResource("3_kt866")]
 position = Vector2(-236, -13)
