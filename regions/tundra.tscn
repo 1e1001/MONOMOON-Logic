@@ -14,6 +14,7 @@
 [node name="Tundra" type="Node2D" unique_id=1341415115]
 
 [node name="Map" type="TextureRect" parent="." unique_id=1747313931]
+visible = false
 texture_filter = 1
 offset_left = -51.0
 offset_top = -75.0
@@ -219,7 +220,7 @@ rule = "True"
 
 [node name="TundraRightGoatJump" parent="." unique_id=1482085781 instance=ExtResource("2_o0sfe")]
 color = Color(0, 1, 0, 0.41960785)
-polygon = PackedVector2Array(578, 427, 642, 427, 642, 433, 654, 445, 654, 452, 673, 452, 679, 457, 698, 457, 698, 402, 558, 402)
+polygon = PackedVector2Array(570, 426, 642, 426, 642, 432, 654, 444, 654, 450, 672, 450, 678, 456, 696, 456, 696, 402, 570, 402)
 
 [node name="ToTundraEntry" parent="TundraRightGoatJump" unique_id=448865483 instance=ExtResource("3_3ut71")]
 position = Vector2(559, 427)
@@ -234,7 +235,7 @@ rule = "Goats | (Pulleys & TundraRightButton)"
 
 [node name="TundraWandGoat" parent="." unique_id=1317644660 instance=ExtResource("2_o0sfe")]
 color = Color(0, 0, 1, 0.41960785)
-polygon = PackedVector2Array(698, 427, 714, 427, 721, 433, 738, 433, 744, 438, 744, 445, 763, 446, 769, 452, 805, 452, 810, 446, 836, 445, 836, 426, 829, 426, 823, 431, 817, 431, 811, 437, 799, 437, 794, 432, 794, 426, 746, 426, 746, 421, 758, 421, 758, 408, 752, 402, 739, 401, 721, 420, 698, 420)
+polygon = PackedVector2Array(696, 426, 714, 426, 720, 432, 738, 432, 744, 438, 744, 444, 762, 444, 768, 450, 804, 450, 810, 444, 834, 444, 834, 426, 828, 426, 822, 432, 816, 432, 810, 438, 798, 438, 792, 432, 792, 426, 744, 426, 744, 420, 756, 420, 756, 408, 750, 402, 738, 402, 720, 420, 708, 420, 702, 414, 702, 408, 696, 402)
 
 [node name="TundraRightButton" parent="TundraWandGoat" unique_id=1244550344 instance=ExtResource("4_g0ecf")]
 position = Vector2(709, 424)
@@ -261,7 +262,7 @@ rule = "(Goats & LowGravityWands) | AbilitySelfInfusion"
 
 [node name="TundraRollTutorial" parent="." unique_id=2077017086 instance=ExtResource("2_o0sfe")]
 color = Color(0, 1, 0, 0.41960785)
-polygon = PackedVector2Array(794, 426, 805, 426, 805, 415, 830, 415, 830, 396, 812, 378, 812, 373, 824, 373, 824, 360, 812, 347, 787, 347, 757, 377, 733, 378, 733, 392, 757, 391, 787, 361, 803, 361, 792, 371, 792, 386, 799, 386, 821, 407, 787, 407)
+polygon = PackedVector2Array(762, 426, 804, 426, 804, 414, 828, 414, 828, 396, 810, 378, 810, 372, 822, 372, 822, 360, 810, 348, 786, 348, 756, 378, 732, 378, 732, 390, 756, 390, 786, 360, 804, 360, 792, 372, 792, 384, 798, 384, 822, 408, 786, 408, 780, 414, 774, 414)
 
 [node name="ToTundraWandGoat" parent="TundraRollTutorial" unique_id=1903359309 instance=ExtResource("3_3ut71")]
 position = Vector2(773, 424)
@@ -283,7 +284,7 @@ rule = "AbilityProgressiveRoll*3"
 
 [node name="TundraShortcutJunction" parent="." unique_id=839830541 instance=ExtResource("2_o0sfe")]
 color = Color(0, 0, 1, 0.41960785)
-polygon = PackedVector2Array(573, 431, 573, 448, 583, 457, 607, 457, 630, 481, 636, 481, 661, 517, 698, 517, 698, 505, 710, 505, 710, 475, 657, 475, 649, 467, 631, 467, 607, 443, 595, 443, 589, 437, 582, 437, 577, 431)
+polygon = PackedVector2Array(570, 432, 570, 444, 582, 456, 606, 456, 630, 480, 636, 480, 636, 510, 654, 510, 660, 516, 696, 516, 696, 504, 708, 504, 708, 474, 654, 474, 648, 468, 630, 468, 606, 444, 594, 444, 588, 438, 582, 438, 576, 432)
 
 [node name="ToTundraShortcutDoor" parent="TundraShortcutJunction" unique_id=649832072 instance=ExtResource("3_3ut71")]
 position = Vector2(708, 478)
@@ -305,7 +306,7 @@ rule = "SwingingHammers & LowGravityWands"
 
 [node name="TundraShortcutGoat" parent="." unique_id=1626284323 instance=ExtResource("2_o0sfe")]
 color = Color(0, 1, 0, 0.41960785)
-polygon = PackedVector2Array(518, 517, 450, 517, 450, 511, 457, 503, 511, 503, 516, 499, 515, 493, 487, 493, 486, 475, 493, 468, 511, 467, 517, 473, 524, 474, 524, 480, 528, 486, 547, 485, 558, 474, 571, 474, 576, 468, 583, 468, 590, 474, 590, 487, 600, 497, 623, 497, 613, 511, 523, 511)
+polygon = PackedVector2Array(518, 517, 468, 516, 468, 522, 480, 534, 510, 534, 510, 546, 480, 546, 456, 522, 450, 522, 450, 510, 456, 504, 510, 504, 516, 498, 516, 492, 486, 492, 486, 474, 492, 468, 510, 468, 516, 474, 522, 474, 522, 480, 528, 486, 546, 486, 558, 474, 570, 474, 576, 468, 582, 468, 588, 474, 588, 486, 600, 498, 624, 498, 624, 510, 523, 511)
 
 [node name="TundraLowerBlueOrb" parent="TundraShortcutGoat" unique_id=1590707500 instance=ExtResource("5_8dl3e")]
 position = Vector2(499, 486)
@@ -316,9 +317,19 @@ location_name = "Tundra Blue Orb (5,11)"
 location_id = 3002
 rule = "Goats & LowGravityWands"
 
+[node name="TundraSwampPulleyButton" parent="TundraShortcutGoat" unique_id=1826363392 instance=ExtResource("4_g0ecf")]
+position = Vector2(500, 539)
+rule = "True"
+
+[node name="ToSwampLongPlatformStart" parent="TundraShortcutGoat" unique_id=1281462710 instance=ExtResource("3_3ut71")]
+position = Vector2(538, 558)
+rotation = 1.5707964
+connects_to = "SwampLongPlatformStart"
+rule = "True"
+
 [node name="TundraShortcutDoor" parent="." unique_id=1083579697 instance=ExtResource("2_o0sfe")]
 color = Color(1, 0, 0, 0.41960785)
-polygon = PackedVector2Array(802, 468, 802, 475, 679, 475, 686, 468)
+polygon = PackedVector2Array(804, 468, 804, 474, 678, 474, 684, 468)
 
 [node name="TundraShortcutButton" parent="TundraShortcutDoor" unique_id=251529686 instance=ExtResource("4_g0ecf")]
 position = Vector2(788, 471)

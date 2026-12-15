@@ -232,6 +232,12 @@ connects_to = "SwampBelowFrogVase"
 bidirectional = true
 rule = "SwampBurnNorthEastThorns"
 
+[node name="ToTundraShortcutGoat" parent="SwampLongPlatformStart" unique_id=918915804 instance=ExtResource("5_gp1x3")]
+position = Vector2(-36, -69)
+rotation = 4.712389
+connects_to = "TundraShortcutGoat"
+rule = "TundraSwampPulleyButton & Pulleys"
+
 [node name="SwampLongPlatformTopButtonPath" type="Polygon2D" parent="." unique_id=742142245 groups=["Regions"]]
 color = Color(0.8166666, 0, 1, 0.3529412)
 polygon = PackedVector2Array(-206, -34, -206, -30, -201, -26, -177, -26, -170, -19, -170, -14, -142, -14, -142, -26, -98, -26, -98, -11, -106, -11, -106, -17, -122, -17, -122, -5, -177, -5, -185, -13, -185, -18, -213, -18, -221, -26, -221, -34)
