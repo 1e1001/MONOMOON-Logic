@@ -92,7 +92,7 @@ editor_description = "Requires the 12 events set up, do not touch yet"
 position = Vector2(1, 23)
 location_name = "Complete Crown Constellation"
 location_id = 5007
-todo = true
+rule = "AllFountains & AllVases & AllChests"
 
 [node name="Checkpoint19;16" parent="SkyRuins" unique_id=1055091518 instance=ExtResource("2_161ut")]
 position = Vector2(-40, 83)
@@ -100,6 +100,22 @@ texture = ExtResource("3_8k6ll")
 location_name = "Sky Ruins Checkpoint (19,16)"
 location_id = 10093
 rule = "True"
+
+[node name="ChestPage24" parent="SkyRuins" unique_id=1379194859 instance=ExtResource("4_3b2vq")]
+position = Vector2(-27, -53)
+rule = "PageChestRepelStone & RepelStones & AbilitySoulBond"
+
+[node name="AllFountains" parent="SkyRuins" unique_id=1594130244 instance=ExtResource("4_3b2vq")]
+position = Vector2(-138, 63)
+rule = "CliffsFountain & DenFountain & CavernsFountain & CoastFountain"
+
+[node name="AllChests" parent="SkyRuins" unique_id=1754776112 instance=ExtResource("4_3b2vq")]
+position = Vector2(0, -60)
+rule = "ButtonPageChestCompleted & ChestPage24 & RitualBedChest & DiamondGridChest"
+
+[node name="AllVases" parent="SkyRuins" unique_id=2074546907 instance=ExtResource("4_3b2vq")]
+position = Vector2(129, 61)
+rule = "FrogVase & SquirrelVase & GoatVase & GrabberVase"
 
 [node name="ToSkyRuinsEntrance" parent="SkyRuins" unique_id=1191520112 instance=ExtResource("7_1b8ys")]
 self_modulate = Color(1, 0, 0, 1)

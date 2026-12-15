@@ -3,6 +3,7 @@ class_name Main extends Control
 const Item = preload("res://_items.gd").Item
 const DEBUG = false
 const OUTPUT_LOCATION_NAMES = false
+const PRINT_SPAWN_REACHABLE_LOCATIONS = false
 
 var used_rule_ids: Dictionary[int, Node] = {}
 static var parser := Parser.new()
@@ -258,8 +259,9 @@ func _validate_spawnpoints() -> bool:
 			_valid = false
 		else:
 			prints("%s: %d reachable locations in sphere 1" % [spawn.get_path(), location_count])
-			for loc in reachable:
-				prints("- " + loc)
+			if PRINT_SPAWN_REACHABLE_LOCATIONS:
+				for loc in reachable:
+					prints("- " + loc)
 	
 	return _valid
 

@@ -211,7 +211,7 @@ self_modulate = Color(0, 1, 1, 1)
 position = Vector2(-184, -11)
 rotation = -1.5707964
 connects_to = "ForestSkyDragon"
-rule = "Armadillos & (AbilityRoll | AbilityProgressiveRoll)"
+rule = "Armadillos & AbilityProgressiveRoll * 2"
 
 [node name="ForestSkyDragon" parent="." unique_id=1851862309 instance=ExtResource("1_ihd2k")]
 position = Vector2(-171, -50)
@@ -284,6 +284,7 @@ position = Vector2(-256, -35)
 rule = "True"
 
 [node name="ToGladeEastBouncyFlowers" parent="ForestPainting" unique_id=1262666301 instance=ExtResource("3_kt866")]
+editor_description = "brazier pathing"
 position = Vector2(-335, -43)
 texture = ExtResource("7_0afre")
 connects_to = "GladeEastBouncyFlowers"
@@ -450,7 +451,7 @@ self_modulate = Color(1, 1, 0, 1)
 position = Vector2(-204, -26)
 rotation = -1.5707964
 connects_to = "ForestHiddenWorm"
-rule = "Worms & (AbilityRoll | AbilityProgressiveRoll)"
+rule = "Worms &  AbilityProgressiveRoll * 2"
 
 [node name="ForestHiddenWorm" parent="." unique_id=2027132462 instance=ExtResource("1_ihd2k")]
 position = Vector2(528, 204)
@@ -491,7 +492,7 @@ editor_description = "Connection is traversable with crimson moon + needs clarif
 position = Vector2(-276, -66)
 rotation = 1.5707964
 connects_to = "ForestCheckpointRoom"
-rule = "AbilityRoll & WindBlowers"
+rule = "AbilityProgressiveRoll & WindBlowers"
 todo = true
 
 [node name="ToForestSquirrelBySign" parent="ForestWindBlower" unique_id=1124625713 instance=ExtResource("3_kt866")]
@@ -623,7 +624,7 @@ scale = Vector2(-1, -1)
 connects_to = "ForestSquirrelBelowDragon"
 rule = "ProgressiveAcornsSquirrels"
 
-[node name="Connection" parent="ForestCampfireYuri" unique_id=569843805 instance=ExtResource("3_kt866")]
+[node name="ToForestCheckpointRoom" parent="ForestCampfireYuri" unique_id=569843805 instance=ExtResource("3_kt866")]
 self_modulate = Color(0, 1, 1, 1)
 position = Vector2(-114, -60)
 connects_to = "ForestCheckpointAboveCampfire"
@@ -755,7 +756,7 @@ position = Vector2(-362, -53)
 texture = ExtResource("7_0afre")
 connects_to = "ForestSquirrelBelowDragon"
 bidirectional = true
-rule = "ProgressiveAcornsSquirrels & ForestButtonSoloAcorn"
+rule = "(ProgressiveAcornsSquirrels & ForestButtonSoloAcorn) | (AbilityDizzy & AbilityProgressiveRoll * 2)"
 
 [node name="ToForestCheckpointAboveCampfire" parent="ForestLoneQuill" unique_id=2086168151 instance=ExtResource("3_kt866")]
 position = Vector2(-154, -39)
