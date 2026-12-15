@@ -802,7 +802,7 @@ rule = "SwampGoodAtMath"
 
 [node name="WandTrial7" parent="SwampShrine" unique_id=1035462680 instance=ExtResource("3_noph7")]
 position = Vector2(1039, 104)
-location_name = "Wand Trial Puzzle 9"
+location_name = "Wand Trial Puzzle 7"
 location_id = 9006
 rule = "SwampGoodAtMath"
 
@@ -814,7 +814,7 @@ rule = "SwampGoodAtMath"
 
 [node name="WandTrial9" parent="SwampShrine" unique_id=311966514 instance=ExtResource("3_noph7")]
 position = Vector2(799, 104)
-location_name = "Wand Trial Puzzle 7"
+location_name = "Wand Trial Puzzle 9"
 location_id = 9008
 rule = "SwampGoodAtMath"
 
