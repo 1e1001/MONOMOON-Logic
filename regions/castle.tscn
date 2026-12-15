@@ -536,7 +536,7 @@ polygon = PackedVector2Array(78, -175, 78, -151, 134, -151, 134, -158, 163, -187
 position = Vector2(108, -223)
 location_name = "Fix Moon Reward"
 location_id = 7003
-rule = "MoonFragment*4"
+rule = "FixMoon"
 
 [node name="ToCastleSpireOrb" parent="CastleSpireMoon" unique_id=496207624 instance=ExtResource("8_hdk6o")]
 position = Vector2(137.00012, -176.99988)
@@ -550,3 +550,8 @@ modulate = Color(0.972549, 0.48235294, 0.2627451, 1)
 position = Vector2(123, -156)
 connects_to = "CastleSpireSternumRight"
 rule = "True"
+
+[node name="FixMoon" parent="CastleSpireMoon" unique_id=2137620401 instance=ExtResource("5_hgpbq")]
+position = Vector2(126.25001, -222.75)
+scale = Vector2(0.89583254, 0.85416645)
+rule = "MoonFragment*4"
