@@ -456,7 +456,7 @@ connects_to = "TundraGoatPuzzles"
 bidirectional = true
 rule = "TundraVaseButton"
 
-[node name="TundraVase" parent="TundraVase" unique_id=526173899 instance=ExtResource("4_g0ecf")]
+[node name="GoatVase" parent="TundraVase" unique_id=526173899 instance=ExtResource("4_g0ecf")]
 position = Vector2(270, 512)
 rule = "True"
 
