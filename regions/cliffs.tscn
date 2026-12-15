@@ -14,6 +14,7 @@
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="10_latmx"]
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="11_5k3l3"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_kyvoy"]
+[ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="15_th0gb"]
 
 [node name="Cliffs" type="Node2D" unique_id=1100834256]
 
@@ -481,6 +482,9 @@ script = ExtResource("8_gr5p3")
 connects_to = "CliffsObservatory"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Spawnpoint" parent="CliffsAboveObservatory" unique_id=1225598389 instance=ExtResource("15_th0gb")]
+position = Vector2(297, 87)
 
 [node name="CliffsFountain" type="Polygon2D" parent="." unique_id=1201802747 groups=["Regions"]]
 color = Color(0, 0, 1, 0.41960785)
