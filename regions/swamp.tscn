@@ -286,6 +286,27 @@ rotation = 1.5707964
 connects_to = "SwampBelowElevator"
 rule = "True"
 
+[node name="ToSwampSecretLeverAccess" parent="SwampBelowLever" unique_id=1641026510 instance=ExtResource("5_guqmt")]
+modulate = Color(1, 0.26666665, 0, 1)
+position = Vector2(-131, -37.000004)
+rotation = 4.705052
+connects_to = "SwampSecretLeverAccess"
+rule = "SpringPlatforms"
+
+[node name="ToSwampLeverzone" parent="SwampBelowLever" unique_id=826896869 instance=ExtResource("5_guqmt")]
+modulate = Color(1, 0.9333334, 0, 1)
+position = Vector2(-44, -49.000004)
+rotation = 4.705052
+connects_to = "SwampLeverZone"
+rule = "SpringPlatforms"
+
+[node name="ToSwampAboveLever" parent="SwampBelowLever" unique_id=235759295 instance=ExtResource("5_guqmt")]
+modulate = Color(0.14999998, 1, 0, 1)
+position = Vector2(-59.000008, -48.999996)
+rotation = 4.705052
+connects_to = "SwampAboveLever"
+rule = "SpringPlatforms"
+
 [node name="SwampElevator" parent="." unique_id=40539740 instance=ExtResource("2_fsgfc")]
 color = Color(0.49803922, 0.49803922, 1, 0.41960785)
 polygon = PackedVector2Array(110, -32, 110, -7, 157, -7, 163, -1, 241, -1, 254, -14, 254, -26, 248, -32, 211, -32, 206, -38, 168, -38, 163, -32, 156, -32, 145, -20, 138, -20, 133, -14, 121, -14, 116, -19, 116, -26)
@@ -344,6 +365,13 @@ modulate = Color(0.49803922, 0, 1, 1)
 position = Vector2(-541, 21)
 connects_to = "SwampThirdLilybadLake"
 rule = "LilyBads | AbilitySelfInfusion"
+
+[node name="ToTundraEntry" parent="SwampBelowLongPlatform" unique_id=1487283712 instance=ExtResource("5_guqmt")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(-518.99994, -47.999996)
+rotation = 4.712773
+connects_to = "TundraEntry"
+rule = "SwampLongPlatformTopButton & SwampLongPlatformMiddleButton & SwampLongPlatformBottomButton & SpringPlatforms & AbilitySoulBond"
 
 [node name="SwampFlower" parent="." unique_id=1124044241 instance=ExtResource("2_fsgfc")]
 color = Color(1, 0.49803922, 0, 0.41960785)
