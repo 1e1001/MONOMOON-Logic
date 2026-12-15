@@ -14,6 +14,7 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
+visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -252,6 +253,9 @@ rotation = 1.5707964
 connects_to = "ForestArmadilloBonk"
 rule = "True"
 
+[node name="Spawnpoint" parent="ForestSkyDragon" unique_id=1225598389 instance=ExtResource("9_j75g6")]
+position = Vector2(-191, -57)
+
 [node name="ForestPainting" parent="." unique_id=930144173 instance=ExtResource("1_ihd2k")]
 position = Vector2(22, 174)
 color = Color(1, 0, 0, 0.41960785)
@@ -342,7 +346,7 @@ rotation = 1.5707964
 connects_to = "ForestPainting"
 rule = "True"
 
-[node name="Spawnpoint" parent="ForestLibrary" unique_id=1225598389 instance=ExtResource("9_j75g6")]
+[node name="Spawnpoint" parent="ForestLibrary" unique_id=1791117055 instance=ExtResource("9_j75g6")]
 position = Vector2(-247, -24)
 
 [node name="ForestPorcupineHole" parent="." unique_id=784611367 instance=ExtResource("1_ihd2k")]
