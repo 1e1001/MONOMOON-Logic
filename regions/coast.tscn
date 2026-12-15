@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="8_j6dh7"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="9_hpt3t"]
 [ext_resource type="Texture2D" uid="uid://cn5lgd250c46a" path="res://monomoon-lyremarker.png" id="10_r1g21"]
+[ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="11_g0x4p"]
 [ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="11_jrqvc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jrqvc"]
@@ -412,6 +413,9 @@ position = Vector2(-955, 289)
 rotation = 1.5707964
 connects_to = "CoastGrapplerPit"
 rule = "True"
+
+[node name="Spawnpoint" parent="CoastBeforeGrapplerMaze" unique_id=1225598389 instance=ExtResource("11_g0x4p")]
+position = Vector2(-924, 270)
 
 [node name="CoastGrapplerMaze" parent="." unique_id=1072232395 instance=ExtResource("2_j6dh7")]
 color = Color(0, 1, 1, 0.41960785)

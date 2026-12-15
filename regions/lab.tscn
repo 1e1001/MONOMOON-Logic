@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="10_q8gqm"]
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="11_5bk5u"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="11_q8gqm"]
+[ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="12_4ulee"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_5bk5u"]
 [ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="15_jampu"]
 
@@ -44,7 +45,6 @@ position = Vector2(101, 13)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabElevatorSwitch"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -92,7 +92,6 @@ position = Vector2(-148, 17)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabGladeDoorSwitch"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -155,9 +154,11 @@ position = Vector2(104, 10)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabBoxCrabButtonA"
 rule = "BoxCrabs"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="Spawnpoint" parent="LabMoonshardMap" unique_id=1225598389 instance=ExtResource("12_4ulee")]
+position = Vector2(-79, 22)
 
 [node name="LabMoonResearch" type="Polygon2D" parent="." unique_id=2016530137 groups=["Regions"]]
 position = Vector2(1921, 505)
@@ -172,7 +173,6 @@ position = Vector2(211, -66)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabBoxCrabButtonB"
 rule = "BoxCrabs"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -203,7 +203,6 @@ position = Vector2(158, -24)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabPaintingCompleteA"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -220,7 +219,6 @@ position = Vector2(-25, -11)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabPaintingCompleteB"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -255,7 +253,6 @@ position = Vector2(-20, 11)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabLiftButton1"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -306,7 +303,6 @@ position = Vector2(-71, 5)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "ActiveRepelStone"
 rule = "AbilitySoulBond & RepelStones"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -323,7 +319,6 @@ position = Vector2(-23, -6)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabLiftButton2"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -332,7 +327,6 @@ position = Vector2(-57, 52)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabPulleyButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -341,7 +335,6 @@ position = Vector2(-129, 52)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabPageChestButtonRight"
 rule = "AbilityProgressiveRoll*2"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -391,7 +384,6 @@ position = Vector2(51, -19)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "LabPageChestButtonLeft"
 rule = "GetMoonCrate & AbilitySoulBond"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -400,7 +392,6 @@ position = Vector2(88, 20)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "ButtonPageChestCompleted"
 rule = "LabPageChestButtonLeft & LabPageChestButtonRight & PageChestTwoButtonDoor"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -438,7 +429,6 @@ position = Vector2(-15, 51)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "MoonCrateDoorButton"
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
@@ -447,7 +437,6 @@ position = Vector2(-22, -21)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
-event_name = "GetMoonCrate"
 rule = "MoonCrate"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 

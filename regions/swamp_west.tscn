@@ -8,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="6_xd2u5"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="7_gp1x3"]
 [ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="8_xprck"]
-[ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="9_gwpkv"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_xprck"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="11_6dbar"]
 
@@ -114,8 +113,6 @@ texture = ExtResource("3_xd2u5")
 script = ExtResource("4_ajm5p")
 rule = "LilyBads"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
-
-[node name="Spawnpoint" parent="SwampLeverZone" unique_id=1225598389 instance=ExtResource("9_gwpkv")]
 
 [node name="SwampAboveLever" type="Polygon2D" parent="." unique_id=1398326562 groups=["Regions"]]
 position = Vector2(270, -1)
@@ -412,11 +409,9 @@ connects_to = "SwampBelowFrogVase"
 rule = "Frogs & Pulleys"
 
 [node name="FrogVase" type="Sprite2D" parent="SwampFrogVaseArea" unique_id=1119857904 groups=["Events"]]
-editor_description = "No logic for Candle yet.  If candle is shuffled, this should require the current rule or candle"
 position = Vector2(213, -107)
 scale = Vector2(0.5833333, 0.5833333)
 texture = ExtResource("3_xd2u5")
 script = ExtResource("4_ajm5p")
 rule = "True"
-todo = true
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
