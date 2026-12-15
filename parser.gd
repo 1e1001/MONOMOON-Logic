@@ -336,7 +336,7 @@ static var item_to_name = {
 	Item.Porcupines: "Porcupines",
 	Item.Frogs: "Frogs",
 	Item.Bumpers: "Bumpers",
-	Item.Grapplers: "Grapplers",
+	Item.Grapplers: "Grabbers",
 	Item.Armadillos: "Armadillos",
 	Item.Goats: "Goats",
 	Item.LilyBads: "LilyBads",
