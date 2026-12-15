@@ -1,0 +1,416 @@
+[gd_scene format=3 uid="uid://ff4ca2t1uo7n"]
+
+[ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_2t0rk"]
+[ext_resource type="Script" uid="uid://byfgifvau4wpi" path="res://subregion.gd" id="2_xulup"]
+[ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="3_xd2u5"]
+[ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="4_ajm5p"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="5_gp1x3"]
+[ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="6_xd2u5"]
+[ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="7_gp1x3"]
+[ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="8_xprck"]
+[ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="9_gwpkv"]
+[ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_xprck"]
+[ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="11_6dbar"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_gwpkv"]
+font_size = 10
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[node name="SwampWest" type="Node2D" unique_id=1157946197]
+
+[node name="MAP" type="TextureRect" parent="." unique_id=2090219448]
+visible = false
+texture_filter = 1
+offset_left = -755.0
+offset_top = -895.00006
+offset_right = 5245.0
+offset_bottom = 1533.0
+scale = Vector2(0.622, 0.622)
+texture = ExtResource("1_2t0rk")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+metadata/_edit_lock_ = true
+
+[node name="SwampSecretLeverAccess" type="Polygon2D" parent="." unique_id=1523248249 groups=["Regions"]]
+position = Vector2(243, 103)
+color = Color(1, 0.35000002, 0, 0.5058824)
+offset = Vector2(-243, -103)
+polygon = PackedVector2Array(254, 125, 249, 120, 230, 120, 230, 114, 225, 114, 200, 90, 194, 90, 194, 83, 201, 76, 213, 76, 225, 88, 230, 88, 250, 88, 255, 83, 297, 83, 303, 89, 303, 94, 268, 94, 264, 90, 255, 90, 250, 95, 250, 100, 255, 106, 267, 106, 274, 113, 274, 119, 281, 125)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="SwampHourglassLever" type="Sprite2D" parent="SwampSecretLeverAccess" unique_id=2039404053 groups=["Events"]]
+position = Vector2(50, -14)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "SpringPlatforms & AbilitySoulBond"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToSwampBelowLever" parent="SwampSecretLeverAccess" unique_id=1020294716 instance=ExtResource("5_gp1x3")]
+modulate = Color(0, 0.49803922, 1, 1)
+position = Vector2(24, 22)
+rotation = 1.5713099
+connects_to = "SwampBelowLever"
+rule = "True"
+
+[node name="ToSwampLeverzone" parent="SwampSecretLeverAccess" unique_id=1552965378 instance=ExtResource("5_gp1x3")]
+modulate = Color(1, 0.56666666, 0, 1)
+position = Vector2(5.0000153, -15)
+rotation = 4.705052
+texture = ExtResource("6_xd2u5")
+connects_to = "SwampLeverZone"
+bidirectional = true
+rule = "SpringPlatforms"
+
+[node name="SwampLeverZone" type="Polygon2D" parent="." unique_id=1622563404 groups=["Regions"]]
+position = Vector2(114, 70)
+color = Color(1, 0.8220001, 0.110000014, 0.45882353)
+offset = Vector2(-114, -70)
+polygon = PackedVector2Array(284, 78, 308, 78, 320, 90, 326, 90, 326, 84, 345, 84, 345, 90, 394, 90, 394, 83, 388, 77, 388, 58, 370, 41, 326, 41, 326, 53, 326, 60, 321, 65, 292, 65, 274, 47, 261, 47, 256, 41, 236, 41, 231, 46, 189, 46, 182, 53, 172, 53, 149, 30, 171, 30, 177, 24, 189, 24, 195, 18, 195, 11, 190, 16, 159, 16, 159, 23, 129, 23, 129, 10, 123, 10, 118, 4, 118, 0, 118, -14, 110, -14, 105, -20, 99, -20, 94, -26, 68, -26, 62, -20, 50, -20, 44, -14, 32, -14, 26, -8, 15, -8, -2, -25, -46, -25, -57, -14, -70, -14, -70, -6, -75, -2, -87, -2, -93, 4, -107, 4, -107, 13, -107, 19, -97, 19, -97, 13, -93, 13, -87, 7, -62, 7, -62, 0, 20, 0, 39, 19, 45, 19, 51, 25, 117, 25, 123, 31, 129, 31, 170, 72, 175, 72, 171, 76, 146, 76, 137, 66, 137, 59, 118, 40, 110, 40, 98, 52, 68, 52, 62, 58, 27, 59, 21, 52, 3, 52, -2, 46, -27, 46, -33, 40, -64, 40, -70, 47, -70, 66, -47, 66, -47, 72, -58, 83, -58, 88, -2, 88, -2, 85, 15, 85, 21, 91, 171, 91, 202, 60, 224, 60, 230, 65, 244, 65, 244, 60, 266, 60)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToSwampAboveLever" parent="SwampLeverZone" unique_id=1283519996 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.14999998, 1, 0, 1)
+position = Vector2(83.99999, -55)
+rotation = 6.279388
+connects_to = "SwampAboveLever"
+rule = "SwampAboveLeverButton"
+
+[node name="Swamp Checkpoint (6,9)" type="Sprite2D" parent="SwampLeverZone" unique_id=1500614458]
+position = Vector2(-31.000008, -51.999996)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("7_gp1x3")
+script = ExtResource("8_xprck")
+location_name = "Swamp Checkpoint (6,9)"
+location_id = 10030
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="Swamp Checkpoint (5,8)" type="Sprite2D" parent="SwampLeverZone" unique_id=1103057327]
+position = Vector2(-107, 8.000004)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("7_gp1x3")
+script = ExtResource("8_xprck")
+location_name = "Swamp Checkpoint (5,8)"
+location_id = 10106
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="Label" type="Label" parent="SwampLeverZone" unique_id=171067670]
+offset_left = -211.0
+offset_top = -31.0
+offset_right = -141.0
+text = "TODO: Swamp
+Pillar Logic"
+label_settings = SubResource("LabelSettings_gwpkv")
+
+[node name="SwampLongPlatformMiddleButton" type="Sprite2D" parent="SwampLeverZone" unique_id=1996633833 groups=["Events"]]
+position = Vector2(-216, -58)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "LilyBads"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="Spawnpoint" parent="SwampLeverZone" unique_id=1225598389 instance=ExtResource("9_gwpkv")]
+
+[node name="SwampAboveLever" type="Polygon2D" parent="." unique_id=1398326562 groups=["Regions"]]
+position = Vector2(270, -1)
+color = Color(0.16847995, 0.81, 0.008099993, 0.40784314)
+offset = Vector2(-270, 1)
+polygon = PackedVector2Array(326, 54, 326, 41, 357, 41, 346, 30, 346, 23, 334, 11, 334, -1, 328, -7, 328, -13, 315, -26, 231, -26, 218, -13, 212, -13, 201, -2, 196, -2, 196, 18, 201, 18, 207, 24, 266, 24, 273, 30, 302, 30)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToSwampLeverzone" parent="SwampAboveLever" unique_id=1199784956 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.98333335, 1, 0, 1)
+position = Vector2(75.99999, 42)
+rotation = 1.5675254
+connects_to = "SwampLeverZone"
+rule = "True"
+
+[node name="SwampAboveLeverButton" type="Sprite2D" parent="SwampAboveLever" unique_id=772370057 groups=["Events"]]
+position = Vector2(-55, 19)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToSwampLeverzone2" parent="SwampAboveLever" unique_id=826988856 instance=ExtResource("5_gp1x3")]
+modulate = Color(0, 0.2166667, 1, 1)
+position = Vector2(-92.99999, -19.000002)
+rotation = 3.7947211
+connects_to = "SwampLongPlatformStart"
+rule = "SpringPlatforms & SwampAboveLeverButton"
+
+[node name="Swamp Quill (7,9)" type="Sprite2D" parent="SwampAboveLever" unique_id=1762413996]
+position = Vector2(-24.000008, 21)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("9_xprck")
+script = ExtResource("8_xprck")
+location_name = "Swamp Quill (7,9)"
+location_id = 2019
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="SwampLongPlatformStart" type="Polygon2D" parent="." unique_id=410351787 groups=["Regions"]]
+color = Color(0.13999999, 0.21166658, 1, 0.4)
+polygon = PackedVector2Array(162, -68, 162, -41, 81, -41, 76, -35, 45, -35, 32, -47, 23, -47, 23, -41, -1, -41, -45, -41, -51, -47, -81, -47, -87, -41, -121, -41, -143, -41, -177, -41, -183, -47, -189, -47, -201, -59, -225, -59, -242, -42, -246, -42, -231, -26, -221, -26, -213, -18, -206, -18, -206, -13, -201, -8, -194, -8, -177, 10, -164, 10, -158, 16, -152, 16, -146, 23, -146, 31, -153, 31, -169, 47, -165, 52, -159, 52, -147, 64, -121, 64, -121, 84, -143, 84, -143, 78, -153, 78, -178, 54, -184, 54, -184, 40, -178, 40, -167, 29, -171, 25, -183, 25, -189, 31, -245, 31, -245, 22, -227, 22, -227, 11, -221, 6, -221, 1, -227, 1, -227, -6, -256, -35, -263, -35, -263, -50, -257, -56, -246, -56, -250, -60, -250, -74, -232, -74, -227, -79, -227, -86, -212, -86, -201, -75, -170, -74, -163, -67, -163, -61, -158, -57, -106, -57, -101, -61, -101, -67, -94, -74, -86, -74, -81, -69, -63, -69, -56, -62, -56, -57, -51, -57, -47, -60, 14, -60, 15, -80, 44, -80, 50, -86, 57, -86, 62, -91, 98, -91, 105, -86, 117, -86, 129, -74, 148, -74, 154, -68)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToSwampLeverzone" parent="SwampLongPlatformStart" unique_id=1379776423 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.98333335, 1, 0, 1)
+position = Vector2(130.99998, -12.999996)
+rotation = 1.5675254
+connects_to = "SwampLeverZone"
+rule = "True"
+
+[node name="Swamp Checkpoint (4,10)" type="Sprite2D" parent="SwampLongPlatformStart" unique_id=754362369]
+position = Vector2(-107.99999, -49)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("7_gp1x3")
+script = ExtResource("8_xprck")
+location_name = "Swamp Checkpoint (4,10)"
+location_id = 10032
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="SwampNorthWestDoorButtonB" type="Sprite2D" parent="SwampLongPlatformStart" unique_id=1003831119 groups=["Events"]]
+position = Vector2(-214.99998, -65)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToSwampLongPlatformTopButtonPath" parent="SwampLongPlatformStart" unique_id=913093969 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.7333331, 0, 1, 1)
+position = Vector2(-222.00002, -26.000006)
+rotation = -0.7554276
+connects_to = "SwampLongPlatformTopButtonPath"
+rule = "Pulleys | AbilitySelfInfusion"
+
+[node name="ToSwampNearCoastArmadilloWall" parent="SwampLongPlatformStart" unique_id=1110302779 instance=ExtResource("5_gp1x3")]
+modulate = Color(0, 1, 0.89999986, 1)
+position = Vector2(-253, -66.00001)
+rotation = -3.1136045
+scale = Vector2(0.50295717, 0.50295717)
+texture = ExtResource("6_xd2u5")
+connects_to = "SwampNearCoastArmadilloWall"
+bidirectional = true
+rule = "SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB"
+
+[node name="ToSwampBelowLongPlatform" parent="SwampLongPlatformStart" unique_id=199172296 instance=ExtResource("5_gp1x3")]
+modulate = Color(0, 0.75, 0.50000006, 1)
+position = Vector2(-131.00002, 82.00001)
+rotation = 1.5582945
+connects_to = "SwampBelowLongPlatform"
+rule = "SwampLongPlatformBottomButton"
+
+[node name="SwampBurnNorthEastThorns" type="Sprite2D" parent="SwampLongPlatformStart" unique_id=853124274 groups=["Events"]]
+editor_description = "No logic for Candle yet.  If candle is shuffled, this should require the current rule or candle"
+position = Vector2(152, -47)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "Braziers"
+todo = true
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToSwampBelowFrogVase" parent="SwampLongPlatformStart" unique_id=398717752 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.57, 0.656, 1, 1)
+position = Vector2(164, -56)
+rotation = -3.1136045
+scale = Vector2(0.50295717, 0.50295717)
+texture = ExtResource("6_xd2u5")
+connects_to = "SwampBelowFrogVase"
+bidirectional = true
+rule = "SwampBurnNorthEastThorns"
+
+[node name="SwampLongPlatformTopButtonPath" type="Polygon2D" parent="." unique_id=742142245 groups=["Regions"]]
+color = Color(0.8166666, 0, 1, 0.3529412)
+polygon = PackedVector2Array(-206, -34, -206, -30, -201, -26, -177, -26, -170, -19, -170, -14, -142, -14, -142, -26, -98, -26, -98, -11, -106, -11, -106, -17, -122, -17, -122, -5, -177, -5, -185, -13, -185, -18, -213, -18, -221, -26, -221, -34)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="SwampLongPlatformTopButton" type="Sprite2D" parent="SwampLongPlatformTopButtonPath" unique_id=556609125 groups=["Events"]]
+position = Vector2(-102.999985, -19)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "SpringPlatforms & AbilitySoulBond"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToSwampLongPlatformStart" parent="SwampLongPlatformTopButtonPath" unique_id=1091422124 instance=ExtResource("5_gp1x3")]
+modulate = Color(0, 0.083333254, 1, 1)
+position = Vector2(-209.99998, -14.999998)
+rotation = 2.3346233
+connects_to = "SwampLongPlatformStart"
+rule = "True"
+
+[node name="SwampNearCoastArmadilloWall" type="Polygon2D" parent="." unique_id=1722764364 groups=["Regions"]]
+color = Color(0.01666665, 1, 0, 0.38039216)
+polygon = PackedVector2Array(-255, -74, -255, -59, -273, -59, -278, -54, -278, -48, -299, -48, -299, -54, -311, -54, -311, -73, -305, -78, -305, -85, -298, -92, -255, -92, -255, -83, -267, -83, -270, -80, -266, -80, -261, -74)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="SwampNorthWestDoorButtonA" type="Sprite2D" parent="SwampNearCoastArmadilloWall" unique_id=2002627667 groups=["Events"]]
+position = Vector2(-267, -66)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "True"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToSwampNearCoastArmadilloWall" parent="SwampNearCoastArmadilloWall" unique_id=1196541656 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.6666666, 1, 0, 1)
+position = Vector2(-319, -63)
+rotation = -3.1449397
+scale = Vector2(0.50295717, 0.50295717)
+texture = ExtResource("6_xd2u5")
+connects_to = "SwampCoastArmadilloWall"
+bidirectional = true
+rule = "SwampCoastArmadilloWallBroken"
+
+[node name="ToSwampFireGravOrb" parent="SwampNearCoastArmadilloWall" unique_id=1644130603 instance=ExtResource("5_gp1x3")]
+modulate = Color(1, 0.8333334, 0, 1)
+position = Vector2(-252.00003, -89)
+rotation = -3.1449397
+scale = Vector2(0.50295717, 0.50295717)
+texture = ExtResource("6_xd2u5")
+connects_to = "SwampFireGravOrb"
+bidirectional = true
+rule = "SwampBurnNorthWestThorns"
+
+[node name="SwampBurnNorthWestThorns" type="Sprite2D" parent="SwampNearCoastArmadilloWall" unique_id=779680476 groups=["Events"]]
+editor_description = "No logic for Candle yet.  If candle is shuffled, this should require the current rule or candle"
+position = Vector2(-267, -87)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "(SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & Braziers)"
+todo = true
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="SwampNearCoastFeather" type="Polygon2D" parent="." unique_id=1019655847 groups=["Regions"]]
+color = Color(0.92, 0.08279998, 0.08279998, 0.47058824)
+polygon = PackedVector2Array(-278, -48, -299, -48, -299, -20, -304, -20, -304, -5, -257, -5, -245, 5, -245, 22, -231, 22, -235, 17, -235, 0, -254, -20, -268, -20, -274, -14, -278, -14)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToSwampLongPlatformStart" parent="SwampNearCoastFeather" unique_id=41106987 instance=ExtResource("5_gp1x3")]
+modulate = Color(0, 0.083333254, 1, 1)
+position = Vector2(-237.99998, 18.000006)
+rotation = 1.577436
+connects_to = "SwampLongPlatformStart"
+rule = "True"
+
+[node name="ToSwampNearCoastArmadilloWall" parent="SwampNearCoastFeather" unique_id=48121519 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.53, 0.24803999, 0.08480001, 1)
+position = Vector2(-288, -48)
+rotation = -1.5774007
+scale = Vector2(0.50295717, 0.50295717)
+texture = ExtResource("6_xd2u5")
+connects_to = "SwampNearCoastArmadilloWall"
+bidirectional = true
+rule = "SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & SpringPlatforms & AbilitySoulBond"
+
+[node name="Swamp Quill (3,9)" type="Sprite2D" parent="SwampNearCoastFeather" unique_id=1480007528]
+position = Vector2(-265, -10.999998)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("9_xprck")
+script = ExtResource("8_xprck")
+location_name = "Swamp Quill (3,9)"
+location_id = 2012
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="SwampCoastArmadilloWall" type="Polygon2D" parent="." unique_id=252769259 groups=["Regions"]]
+color = Color(1, 0.9183333, 0.01999998, 0.4862745)
+polygon = PackedVector2Array(-495, -6, -550, -6, -550, -67, -544, -72, -544, -86, -538, -92, -423, -92, -417, -86, -386, -86, -380, -80, -339, -80, -326, -67, -326, -53, -339, -53, -357, -35, -387, -35, -418, -65, -435, -65, -453, -47, -459, -47, -488, -18, -488, -12)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="SwampCoastArmadilloWallBroken" type="Sprite2D" parent="SwampCoastArmadilloWall" unique_id=400950435 groups=["Events"]]
+position = Vector2(-333, -61)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "Armadillos"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToCoastAboveBubbleLake" parent="SwampCoastArmadilloWall" unique_id=1734180705 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.39999986, 1, 0, 1)
+position = Vector2(-547, -7.999998)
+rotation = 1.5713099
+connects_to = "CoastAboveBubbleLake"
+rule = "True"
+
+[node name="SwampFireGravOrb" type="Polygon2D" parent="." unique_id=841934230 groups=["Regions"]]
+color = Color(1, 0.45000005, 0, 0.46666667)
+polygon = PackedVector2Array(-251, -116, -251, -83, -248, -83, -230, -101, -212, -101, -212, -120, -178, -120, -171, -113, -158, -113, -158, -132, -165, -140, -183, -140, -190, -133, -196, -133, -201, -128, -206, -128, -206, -133, -213, -140, -220, -140, -237, -122, -243, -122)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="Swamp Blue Orb (4,11)" type="Sprite2D" parent="SwampFireGravOrb" unique_id=1866812633]
+position = Vector2(-165, -120)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("11_6dbar")
+hframes = 4
+script = ExtResource("8_xprck")
+location_name = "Swamp Blue Orb (4,11)"
+location_id = 3006
+rule = "LowGravityWands"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="SwampBelowFrogVase" type="Polygon2D" parent="." unique_id=1053015218 groups=["Regions"]]
+color = Color(1, 1, 1, 0.35686275)
+polygon = PackedVector2Array(164, -67, 164, -42, 262, -41, 280, -59, 324, -59, 321, -56, 308, -56, 295, -43, 295, -35, 401, -35, 401, -44, 375, -44, 364, -56, 356, -56, 350, -50, 339, -50, 333, -44, 311, -44, 315, -48, 328, -48, 340, -61, 340, -67, 243, -68, 226, -85, 189, -86)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="Swamp Checkpoint (7,10)" type="Sprite2D" parent="SwampBelowFrogVase" unique_id=1226457116]
+position = Vector2(236, -48)
+scale = Vector2(0.5769231, 0.5769231)
+texture = ExtResource("7_gp1x3")
+script = ExtResource("8_xprck")
+location_name = "Swamp Checkpoint (7,10)"
+location_id = 10110
+rule = "True"
+metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToSwampFrogVaseArea" parent="SwampBelowFrogVase" unique_id=1349031699 instance=ExtResource("5_gp1x3")]
+editor_description = "Unsure if burning this guy's tongue will require Frogs?"
+modulate = Color(1, 0.48333335, 0, 1)
+position = Vector2(400, -42)
+rotation = 4.7054157
+connects_to = "SwampFrogVaseArea"
+rule = "SwampBurnNorthEastThorns & Pulleys"
+todo = true
+
+[node name="SwampFrogVaseArea" type="Polygon2D" parent="." unique_id=1069740088 groups=["Regions"]]
+color = Color(1, 0.44466668, 0.01999998, 0.42352942)
+polygon = PackedVector2Array(401, -44, 401, -84, 394, -92, 267, -92, 257, -103, 257, -109, 251, -115, 251, -121, 232, -140, 200, -140, 181, -121, 181, -114, 175, -109, 175, -101, 230, -101, 254, -77, 350, -77, 357, -70, 368, -70, 375, -77, 385, -77, 385, -54, 379, -49, 379, -44)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToSwampBelowFrogVase" parent="SwampFrogVaseArea" unique_id=1017685939 instance=ExtResource("5_gp1x3")]
+position = Vector2(383, -42.999996)
+rotation = 1.6130106
+connects_to = "SwampBelowFrogVase"
+rule = "Frogs & Pulleys"
+
+[node name="FrogVase" type="Sprite2D" parent="SwampFrogVaseArea" unique_id=1119857904 groups=["Events"]]
+editor_description = "No logic for Candle yet.  If candle is shuffled, this should require the current rule or candle"
+position = Vector2(213, -107)
+scale = Vector2(0.5833333, 0.5833333)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "True"
+todo = true
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
