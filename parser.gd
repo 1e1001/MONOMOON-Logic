@@ -306,7 +306,7 @@ static var item_to_name = {
 	Item.AbilityProgressiveRoll: "Ability: Progressive Roll",
 	Item.AbilitySelfInfusion: "Ability: Self Infusion",
 	Item.AbilityFrameLocking: "Ability: Frame Locking",
-	Item.AbilitySoulBond: "Ability: Soul Bond",
+	Item.AbilitySoulBond: "Ability: Extended Bounds",
 	Item.Braziers: "Braziers",
 	Item.Pulleys: "Pulleys",
 	Item.DirectionalBlocks: "Directional Blocks",
