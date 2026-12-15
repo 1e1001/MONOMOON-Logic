@@ -42,13 +42,13 @@ polygon = PackedVector2Array(691, 600, 781, 600, 793, 612, 799, 612, 805, 606, 8
 position = Vector2(699, 532)
 rotation = -1.5707964
 connects_to = "CliffsIntro1"
-rule = "RepelStones"
+rule = "RepelStones & AbilitySoulBond"
 
 [node name="ToTundraUpperJunction" parent="TundraPainting" unique_id=442100613 instance=ExtResource("3_3ut71")]
 position = Vector2(663, 635)
 rotation = -3.1415927
 connects_to = "TundraUpperJunction"
-rule = "LowGravityWands | (RepelStones & AbilitySelfInfusion & (Map | (AbilityProgressiveRoll*3 & Pulleys)))"
+rule = "LowGravityWands | (RepelStones & AbilitySoulBond & AbilitySelfInfusion & (Map | (AbilityProgressiveRoll*3 & Pulleys)))"
 
 [node name="TundraPillar" parent="TundraPainting" unique_id=660489408 instance=ExtResource("4_g0ecf")]
 position = Vector2(896, 620)
@@ -122,6 +122,14 @@ rule = "TundraPillarIceWall | (TundraDizzyRollIceWall & LowGravityWands)"
 position = Vector2(777, 550)
 rule = "TundraPillarWall & RepelStones"
 
+[node name="Label" type="Label" parent="TundraDizzyRollEast/TundraBlock" unique_id=2135896234]
+offset_left = -33.0
+offset_top = -20.0
+offset_right = 161.0
+offset_bottom = 3.0
+scale = Vector2(0.34958395, 0.34958395)
+text = "doable without soulbond"
+
 [node name="CheckpointTundraNorthOfStones" parent="TundraDizzyRollEast" unique_id=1991404265 instance=ExtResource("5_8dl3e")]
 position = Vector2(625, 588)
 texture = ExtResource("6_lc8o7")
@@ -153,7 +161,7 @@ rule = "TundraDizzyRollIceWall"
 
 [node name="TundraDizzyRollIceWall" parent="TundraDizzyRollWest" unique_id=814892375 instance=ExtResource("4_g0ecf")]
 position = Vector2(539, 583)
-rule = "AbilityDizzy & AbilityProgressiveRoll*3 & RepelStones"
+rule = "AbilityDizzy & AbilityProgressiveRoll*3 & RepelStones & AbilitySoulBond"
 
 [node name="CheckpointTundraWest" parent="TundraDizzyRollWest" unique_id=416253228 instance=ExtResource("5_8dl3e")]
 position = Vector2(357, 631)
@@ -258,7 +266,7 @@ position = Vector2(754, 416)
 texture = ExtResource("6_lc8o7")
 location_name = "Tundra Checkpoint (7,12)"
 location_id = 10088
-rule = "(Goats & LowGravityWands) | AbilitySelfInfusion"
+rule = "Goats & LowGravityWands"
 
 [node name="TundraRollTutorial" parent="." unique_id=2077017086 instance=ExtResource("2_o0sfe")]
 color = Color(0, 1, 0, 0.41960785)
@@ -417,7 +425,7 @@ region_enabled = true
 region_rect = Rect2(0, 0, 18, 18)
 location_name = "Tundra Blue Orb (2,14)"
 location_id = 3001
-rule = "Goats & LowGravityWands & SwingingHammers & RepelStones"
+rule = "Goats & LowGravityWands & SwingingHammers & RepelStones & AbilitySoulBond"
 
 [node name="TundraBossfight" parent="." unique_id=1473959153 instance=ExtResource("2_o0sfe")]
 color = Color(0, 1, 0, 0.41960785)
