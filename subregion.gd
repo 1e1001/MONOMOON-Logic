@@ -10,8 +10,8 @@ func to_json() -> Dictionary:
 	
 	if has_node("Spawnpoint"):
 		var spawn: Spawnpoint = get_node("Spawnpoint")
-		data["Spawnpoint"] = {
-			"pos": [roundi(spawn.global_position.x), roundi(spawn.global_position.y)]
+		data["spawnpoint"] = {
+			"pos": [roundi(spawn.game_position.x), roundi(spawn.game_position.y)]
 		}
 	else:
 		data["spawnpoint"] = null
