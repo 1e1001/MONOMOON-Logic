@@ -294,7 +294,7 @@ static var item_to_name = {
 	Item.RelicWand: "Wand Relic",
 	Item.RelicScales: "Scales Relic",
 	Item.RelicCrown: "Crown Relic",
-	Item.MoonFragment: "Moon Fragments",
+	Item.MoonFragment: "Moon Fragment",
 	Item.EmblemEarth: "Earth Emblem",
 	Item.EmblemSea: "Sea Emblem",
 	Item.EmblemSky: "Sky Emblem",
