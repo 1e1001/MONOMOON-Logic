@@ -146,6 +146,18 @@ connects_to = "CityHourglassDoor"
 rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
+[node name="connection5" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1216226749]
+z_index = 1
+position = Vector2(2865.0002, 549)
+rotation = 3.1261454
+scale = Vector2(0.49481812, 0.49481812)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "CityRailPulleyRoom"
+rule = "(CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles)) & AbilitySoulBond & Pulleys & RailPlatforms"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
 [node name="connection3" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=649784986]
 z_index = 1
 position = Vector2(2873, 565)
@@ -1656,18 +1668,6 @@ connects_to = "CityEastOfEntranceCorridorUpper"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection2" type="Sprite2D" parent="EngineerTowerOutside" unique_id=504572873]
-z_index = 1
-position = Vector2(3029.264, 489.00375)
-rotation = -4.717385
-scale = Vector2(0.48629645, 0.48097563)
-skew = -7.390976e-05
-texture = ExtResource("9_uk4yd")
-script = ExtResource("8_she80")
-connects_to = "EngineerTowerOutside"
-rule = "True"
-metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
 [node name="connection3" type="Sprite2D" parent="EngineerTowerOutside" unique_id=1292917516]
 modulate = Color(0, 0.45472437, 0.14522028, 1)
 z_index = 1
@@ -1680,6 +1680,18 @@ script = ExtResource("8_she80")
 connects_to = "EngineerTowerGF"
 bidirectional = true
 rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="connection4" type="Sprite2D" parent="EngineerTowerOutside" unique_id=1460399227]
+z_index = 1
+position = Vector2(3013, 488.99997)
+rotation = -1.5892429
+scale = Vector2(0.48629645, 0.48097563)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerOutsideLedge"
+rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityTelescopeArea" type="Polygon2D" parent="." unique_id=1600725378 groups=["Regions"]]
@@ -1733,7 +1745,7 @@ scale = Vector2(0.35868588, 0.36279768)
 skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
-connects_to = "CityTelescopeArea"
+connects_to = "CavernsOrbNook"
 rule = "PulldownCavernsPulley"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
@@ -1909,18 +1921,6 @@ polygon = PackedVector2Array(2997, 468, 2997, 488, 3048, 488, 3048, 468)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="EngineerTowerOutsideLedge" unique_id=1006053186]
-z_index = 1
-position = Vector2(3013, 488.99997)
-rotation = -1.5892429
-scale = Vector2(0.48629645, 0.48097563)
-skew = -7.390976e-05
-texture = ExtResource("9_uk4yd")
-script = ExtResource("8_she80")
-connects_to = "EngineerTowerOutsideLedge"
-rule = "Pulleys"
-metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
 [node name="UnlockCityPainting" type="Sprite2D" parent="EngineerTowerOutsideLedge" unique_id=1067228654 groups=["Events"]]
 position = Vector2(3040, 476.00006)
 scale = Vector2(1.0000038, 1.0499986)
@@ -1929,6 +1929,18 @@ script = ExtResource("4_ofpae")
 rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="connection2" type="Sprite2D" parent="EngineerTowerOutsideLedge" unique_id=135175153]
+z_index = 1
+position = Vector2(3029.264, 489.00375)
+rotation = -4.717385
+scale = Vector2(0.48629645, 0.48097563)
+skew = -7.390976e-05
+texture = ExtResource("9_uk4yd")
+script = ExtResource("8_she80")
+connects_to = "EngineerTowerOutside"
+rule = "True"
+metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CitySidePathCorner" type="Polygon2D" parent="." unique_id=1410447552 groups=["Regions"]]
 position = Vector2(256, 137)
