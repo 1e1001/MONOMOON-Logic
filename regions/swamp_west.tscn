@@ -412,11 +412,9 @@ connects_to = "SwampBelowFrogVase"
 rule = "Frogs & Pulleys"
 
 [node name="FrogVase" type="Sprite2D" parent="SwampFrogVaseArea" unique_id=1119857904 groups=["Events"]]
-editor_description = "No logic for Candle yet.  If candle is shuffled, this should require the current rule or candle"
 position = Vector2(213, -107)
 scale = Vector2(0.5833333, 0.5833333)
 texture = ExtResource("3_xd2u5")
 script = ExtResource("4_ajm5p")
 rule = "True"
-todo = true
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
