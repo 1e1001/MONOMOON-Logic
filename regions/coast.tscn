@@ -64,6 +64,11 @@ rotation = 3.1415927
 connects_to = "CoastFirstBubble"
 rule = "Grapplers"
 
+[node name="ToSwampCoastJunction" parent="CoastEntrance" unique_id=1003553984 instance=ExtResource("7_gqd0c")]
+position = Vector2(-57, 402)
+connects_to = "SwampCoastJunction"
+rule = "True"
+
 [node name="CoastFirstBubble" parent="." unique_id=1384727967 instance=ExtResource("2_j6dh7")]
 color = Color(1, 1, 1, 0.41960785)
 polygon = PackedVector2Array(-512, 394, -518, 400, -518, 419, -445, 419, -433, 407, -391, 407, -391, 376, -397, 370, -403, 370, -415, 382, -427, 370, -432, 376, -445, 376, -451, 382, -457, 376, -469, 376, -474, 370, -493, 370, -499, 376, -505, 369, -512, 369)
@@ -735,6 +740,12 @@ rule = "True"
 [node name="SeaCaveTop" parent="." unique_id=88575614 instance=ExtResource("2_j6dh7")]
 color = Color(0, 0, 1, 0.41960785)
 polygon = PackedVector2Array(-73, 479, -79, 473, -86, 473, -86, 460, -79, 460, -74, 455, -42, 455, -37, 449, -31, 449, -25, 442, 18, 442, 23, 448, 30, 448, 40, 459, 47, 459, 51, 465, 66, 465, 70, 461, 70, 454, 82, 441, 103, 441, 108, 447, 113, 447, 120, 442, 120, 479, 22, 479, 17, 485, -13, 485, -24, 473, -42, 473, -48, 467, -77, 467, -73, 471)
+
+[node name="ToSwampCoastJunction" parent="SeaCaveTop" unique_id=1944917791 instance=ExtResource("7_gqd0c")]
+position = Vector2(-54, 452)
+rotation = -1.5707964
+connects_to = "SwampCoastJunction"
+rule = "Bumpers"
 
 [node name="SeaCaveSlope" parent="." unique_id=620044879 instance=ExtResource("2_j6dh7")]
 editor_description = "does this need to be its own region? probably not"
