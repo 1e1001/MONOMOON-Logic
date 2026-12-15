@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="6_xd2u5"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="7_gp1x3"]
 [ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="8_xprck"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="9_75mgd"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_xprck"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="11_6dbar"]
 
@@ -99,9 +100,10 @@ rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="Label" type="Label" parent="SwampLeverZone" unique_id=171067670]
-offset_left = -211.0
-offset_top = -31.0
-offset_right = -141.0
+offset_left = -236.0
+offset_top = -55.0
+offset_right = -166.0
+offset_bottom = -24.0
 text = "TODO: Swamp
 Pillar Logic"
 label_settings = SubResource("LabelSettings_gwpkv")
@@ -113,6 +115,12 @@ texture = ExtResource("3_xd2u5")
 script = ExtResource("4_ajm5p")
 rule = "LilyBads"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="SwampPillar" parent="SwampLeverZone" unique_id=660489408 instance=ExtResource("9_75mgd")]
+editor_description = "Flower Quest. doing this without coast painting or with any further death warp shenanigans is firmly out of logic and will not be accounted for."
+position = Vector2(-173, -13)
+scale = Vector2(0.5, 0.5)
+rule = "StartFlowerQuest & SwampLongPlatformBottomButton & SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & SwampCoastArmadilloWallBroken & CoastPainting & TundraRollTutorialIceWall & TundraRightIceWall & TundraShortcutIceWall & (TundraPainting | (CliffsPainting & CliffsBlock1ButtonAndBlock & CliffsIntro3ButtonAndBlock))"
 
 [node name="SwampAboveLever" type="Polygon2D" parent="." unique_id=1398326562 groups=["Regions"]]
 position = Vector2(270, -1)
@@ -138,6 +146,7 @@ rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="ToSwampLeverzone2" parent="SwampAboveLever" unique_id=826988856 instance=ExtResource("5_gp1x3")]
+editor_description = "you can also get up from the left side, without opening the gate, with a slide jump."
 modulate = Color(0, 0.2166667, 1, 1)
 position = Vector2(-92.99999, -19.000002)
 rotation = 3.7947211

@@ -63,6 +63,13 @@ script = ExtResource("8_awt3r")
 rule = "Lyre"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
+[node name="ToCatacombsSlopeRoom" parent="CavernsEntrance" unique_id=1020294716 instance=ExtResource("11_hsn7b")]
+modulate = Color(0.42352942, 0.6509804, 0.7372549, 1)
+position = Vector2(26, 73)
+rotation = 1.5707964
+connects_to = "CatacombsSlopeRoom"
+rule = "SlidingTiles & CatacombsSlopeRoomButton"
+
 [node name="CavernsLowRailRoom" type="Polygon2D" parent="." unique_id=274107468 groups=["Regions"]]
 position = Vector2(2963, 554)
 color = Color(1, 0.120000005, 0.120000005, 0.38039216)
@@ -298,7 +305,7 @@ script = ExtResource("8_awt3r")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToForestPorcupineHole" parent="CavernsCrossroads" unique_id=1020294716 instance=ExtResource("11_hsn7b")]
+[node name="ToForestPorcupineHole" parent="CavernsCrossroads" unique_id=137195597 instance=ExtResource("11_hsn7b")]
 self_modulate = Color(0, 1, 0, 1)
 position = Vector2(-5, 9)
 rotation = 2.3561945

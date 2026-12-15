@@ -1187,16 +1187,6 @@ location_id = 10044
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="TodoLabel" type="Label" parent="CatacombsCityEntranceAndRitualRoom" unique_id=19004099]
-offset_left = 2862.0
-offset_top = 538.0
-offset_right = 2994.5938
-offset_bottom = 613.0
-scale = Vector2(0.33184147, 0.3010109)
-text = "TODO:
-connect to city"
-autowrap_mode = 2
-
 [node name="UnlockCatacombsPainting" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=2144464083 groups=["Events"]]
 position = Vector2(2602.0002, 555.00006)
 scale = Vector2(1.0000038, 1.0499986)
@@ -1283,6 +1273,13 @@ script = ExtResource("6_x15s0")
 connects_to = "CatacombsPulleySmashRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="ToCavernsEntrance" parent="CatacombsSlopeRoom" unique_id=644324353 instance=ExtResource("12_u61jm")]
+modulate = Color(0.015686275, 0, 0.85882354, 1)
+position = Vector2(2883, 473)
+rotation = -1.5707964
+connects_to = "CavernsEntrance"
+rule = "SlidingTiles & CatacombsSlopeRoomButton"
 
 [node name="CatacombsPulleySmashRoom" type="Polygon2D" parent="." unique_id=2097992931 groups=["Regions"]]
 position = Vector2(171, 203)
