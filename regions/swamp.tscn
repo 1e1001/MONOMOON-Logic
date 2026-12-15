@@ -699,7 +699,7 @@ location_name = "Swamp Quill (13,7)"
 location_id = 2014
 rule = "True"
 
-[node name="SwampShinePulleyActivate" parent="SwampWheelRight" unique_id=1317987710 instance=ExtResource("7_7ggw6")]
+[node name="SwampShrinePulleyActivate" parent="SwampWheelRight" unique_id=1317987710 instance=ExtResource("7_7ggw6")]
 position = Vector2(528, 5)
 rule = "Pulleys"
 
