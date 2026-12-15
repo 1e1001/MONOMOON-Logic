@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://l2gcax450i21" path="res://monomoon_map_resized.png" id="1_s5kdx"]
 [ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="2_fsgfc"]
+[ext_resource type="Texture2D" uid="uid://cr5mv4elcakg6" path="res://monomoon-map-full.png" id="2_qevdi"]
 [ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="3_noph7"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="4_23kee"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="5_6hcmm"]
@@ -28,6 +29,16 @@ offset_bottom = 1370.0
 scale = Vector2(0.622, 0.622)
 texture = ExtResource("1_s5kdx")
 expand_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="Map" type="TextureRect" parent="." unique_id=781582214]
+visible = false
+texture_filter = 1
+offset_left = -993.0
+offset_top = -863.0
+offset_right = 2472.0
+offset_bottom = 472.0
+texture = ExtResource("2_qevdi")
 metadata/_edit_lock_ = true
 
 [node name="SwampAboveWheel" parent="." unique_id=1025167529 instance=ExtResource("2_fsgfc")]
@@ -72,6 +83,12 @@ connects_to = "SwampBelowElevator"
 rule = "((WaterworksControlsTop | WaterworksControlsBottom) 
 & WaterworksBottomLeftSwitch & WaterworksWheelPipe) | AbilitySelfInfusion"
 
+[node name="ToSwampWheelRight" parent="SwampAboveWheel" unique_id=1666675001 instance=ExtResource("5_guqmt")]
+position = Vector2(1368, 755.99994)
+rotation = 0.7853982
+connects_to = "SwampWheelRight"
+rule = "AbilitySelfInfusion"
+
 [node name="SwampBelowWheel" parent="." unique_id=1615052586 instance=ExtResource("2_fsgfc")]
 color = Color(1, 1, 0, 0.41960785)
 polygon = PackedVector2Array(298, 39, 298, 53, 354, 53, 354, 59, 410, 59, 416, 53, 416, 47, 438, 47, 438, 53, 457, 53, 462, 47, 470, 47, 470, 22, 312, 22, 312, 30, 302, 39)
@@ -110,6 +127,11 @@ position = Vector2(295, 46)
 rotation = 3.1415927
 connects_to = "SwampBelowElevator"
 rule = "SwampFerrisWheelButton"
+
+[node name="ToSwampWheelRight" parent="SwampBelowWheel" unique_id=1515451163 instance=ExtResource("5_guqmt")]
+position = Vector2(473, 39)
+connects_to = "SwampWheelRight"
+rule = "BoxCrabs"
 
 [node name="SwampBelowElevator" parent="." unique_id=22875047 instance=ExtResource("2_fsgfc")]
 color = Color(0.49803922, 1, 0, 0.41960785)
@@ -157,6 +179,13 @@ modulate = Color(0.49803922, 0.49803922, 1, 1)
 position = Vector2(100, 11)
 rotation = -0.7853982
 connects_to = "SwampElevator"
+rule = "SpringPlatforms & SwampBelowElevatorButton & AbilitySoulBond"
+
+[node name="ToSwampBelowLever" parent="SwampBelowElevator" unique_id=572651468 instance=ExtResource("5_guqmt")]
+modulate = Color(0.49803922, 0.49803922, 1, 1)
+position = Vector2(64.00001, 11)
+rotation = -2.3561945
+connects_to = "SwampBelowLever"
 rule = "SpringPlatforms & SwampBelowElevatorButton & AbilitySoulBond"
 
 [node name="SwampAfterLilybadTutorial" parent="." unique_id=655318950 instance=ExtResource("2_fsgfc")]
@@ -469,3 +498,330 @@ rule = "SwampBelowElevatorButton"
 [node name="SwampBottomLake" parent="." unique_id=72342479 instance=ExtResource("2_fsgfc")]
 color = Color(0.49803922, 0.7490196, 1, 0.41960785)
 polygon = PackedVector2Array(47, 125, 78, 125, 78, 112, 73, 118, 56, 118, 73, 101, 83, 101, 83, 104, 103, 104, 103, 57, 66, 57, 49, 76, 42, 76, 36, 83, 36, 101, 49, 101, 54, 107, 47, 112)
+
+[node name="ToSwampBottomRightLake" parent="SwampBottomLake" unique_id=1543378095 instance=ExtResource("5_guqmt")]
+position = Vector2(98, 121)
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampBottomRightLake"
+bidirectional = true
+rule = "(SpringPlatforms & SwampBelowElevatorButton & AbilitySoulBond) | AbilitySelfInfusion"
+
+[node name="SwampBottomRightLake" parent="." unique_id=251733502 instance=ExtResource("2_fsgfc")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(102, 112, 108, 112, 108, 106, 114, 100, 120, 100, 126, 94, 126, 88, 150, 88, 162, 100, 162, 130, 144, 130, 132, 118, 120, 118, 114, 124)
+
+[node name="ToSwampCoastJunction" parent="SwampBottomRightLake" unique_id=204629077 instance=ExtResource("5_guqmt")]
+position = Vector2(163, 114)
+connects_to = "SwampCoastJunction"
+rule = "Frogs & (Pulleys | AbilitySelfInfusion)"
+
+[node name="SwampCoastJunction" parent="." unique_id=1161206092 instance=ExtResource("2_fsgfc")]
+color = Color(0, 1, 0, 0.41960785)
+polygon = PackedVector2Array(162, 100, 150, 88, 150, 82, 162, 82, 168, 88, 174, 88, 186, 100, 198, 100, 204, 106, 204, 118, 198, 118, 192, 124, 192, 130, 234, 172, 240, 172, 246, 166, 264, 166, 276, 154, 282, 154, 288, 148, 300, 148, 300, 154, 306, 160, 312, 160, 318, 154, 312, 154, 312, 148, 318, 148, 324, 142, 372, 142, 372, 148, 366, 148, 360, 154, 360, 166, 366, 172, 366, 184, 348, 184, 348, 196, 324, 196, 318, 190, 312, 190, 312, 196, 276, 196, 276, 190, 264, 190, 258, 184, 222, 184, 216, 190, 198, 190, 174, 214, 168, 214, 174, 220, 144, 220, 144, 208, 162, 190, 168, 190, 180, 178, 180, 154, 192, 154, 216, 178, 234, 178, 186, 130, 180, 130, 180, 124, 186, 118, 186, 112, 180, 112, 174, 106, 174, 100)
+
+[node name="CheckpointSwampCoastIntersection" parent="SwampCoastJunction" unique_id=1783275581 instance=ExtResource("3_noph7")]
+position = Vector2(208, 170)
+texture = ExtResource("5_6hcmm")
+location_name = "Swamp Checkpoint (10,4)"
+location_id = 10085
+rule = "True"
+
+[node name="SwampRailPlatformsButton" parent="SwampCoastJunction" unique_id=1770689268 instance=ExtResource("7_7ggw6")]
+position = Vector2(367, 146)
+rule = "RailPlatforms & Frogs & Pulleys"
+
+[node name="ToSwampBottomRightLake" parent="SwampCoastJunction" unique_id=1862860343 instance=ExtResource("5_guqmt")]
+position = Vector2(159, 94)
+rotation = 3.1415927
+connects_to = "SwampBottomRightLake"
+rule = "True"
+
+[node name="Label2" type="Label" parent="SwampCoastJunction" unique_id=190394252]
+offset_left = 307.0
+offset_top = 163.00002
+offset_right = 639.0
+offset_bottom = 238.00002
+scale = Vector2(0.24994463, 0.24994463)
+text = "technically possible with
+selfinfusion&frogs
+too hard for logic"
+
+[node name="ToSwampLineOfSightPuzzle" parent="SwampCoastJunction" unique_id=958493214 instance=ExtResource("5_guqmt")]
+position = Vector2(370, 180)
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampLineOfSightPuzzle"
+bidirectional = true
+rule = "SwampRailPlatformsButton"
+
+[node name="ToSwampButtonDrop" parent="SwampCoastJunction" unique_id=1783836936 instance=ExtResource("5_guqmt")]
+position = Vector2(246, 175)
+rotation = -1.5707964
+connects_to = "SwampButtonDrop"
+rule = "AbilityProgressiveRoll*2 & AbilityFrameLocking"
+
+[node name="ToCoastEntrance" parent="SwampCoastJunction" unique_id=2118293970 instance=ExtResource("5_guqmt")]
+position = Vector2(173, 149)
+rotation = 3.1415927
+connects_to = "CoastEntrance"
+rule = "SwampCoastJunctionButton & Pulleys"
+
+[node name="ToSeaCaveTop" parent="SwampCoastJunction" unique_id=2131515475 instance=ExtResource("5_guqmt")]
+position = Vector2(155, 220)
+rotation = 1.5707964
+connects_to = "SeaCaveTop"
+rule = "True"
+
+[node name="SwampLineOfSightPuzzle" parent="." unique_id=100715189 instance=ExtResource("2_fsgfc")]
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(372, 184, 378, 184, 384, 190, 396, 190, 396, 196, 414, 196, 414, 190, 444, 190, 444, 196, 462, 196, 468, 190, 474, 190, 474, 178, 468, 172, 468, 160, 456, 160, 468, 148, 480, 148, 480, 154, 486, 154, 486, 142, 402, 142, 402, 184, 396, 184, 384, 172, 372, 172)
+
+[node name="SwampLineOfSightButton" parent="SwampLineOfSightPuzzle" unique_id=164922067 instance=ExtResource("7_7ggw6")]
+position = Vector2(483, 151)
+rule = "Pulleys & BoxCrabs & Frogs"
+
+[node name="ToSwampArmadilloTutorial" parent="SwampLineOfSightPuzzle" unique_id=980087680 instance=ExtResource("5_guqmt")]
+position = Vector2(478, 179)
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampArmadilloTutorial"
+bidirectional = true
+rule = "SwampLineOfSightButton"
+
+[node name="SwampArmadilloTutorial" parent="." unique_id=405026314 instance=ExtResource("2_fsgfc")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(480, 178, 480, 190, 486, 190, 486, 184, 510, 184, 510, 190, 528, 190, 528, 172, 486, 172)
+
+[node name="SwampArmadilloWallLower" parent="SwampArmadilloTutorial" unique_id=1458187479 instance=ExtResource("7_7ggw6")]
+position = Vector2(526, 199)
+rule = "Armadillos"
+
+[node name="ToSwampBridge" parent="SwampArmadilloTutorial" unique_id=1763224622 instance=ExtResource("5_guqmt")]
+position = Vector2(534, 175)
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampBridge"
+bidirectional = true
+rule = "SwampArmadilloWallLower | SwampArmadilloWallUpper"
+
+[node name="SwampBridge" parent="." unique_id=1843927795 instance=ExtResource("2_fsgfc")]
+color = Color(0, 1, 0, 0.41960785)
+polygon = PackedVector2Array(570, 118, 582, 106, 600, 106, 600, 94, 600, 40, 594, 34, 546, 34, 540, 40, 528, 40, 522, 46, 522, 58, 504, 76, 462, 76, 456.19214, 82.00001, 444, 82, 438, 76, 432, 76, 426, 82, 426, 88, 444, 88, 450, 94, 450, 100, 444, 106, 462, 106, 462, 112, 516, 112, 528, 124, 522, 124, 510, 136, 510, 154, 522, 154, 540, 172, 540, 178, 570, 178, 600, 148, 612, 148, 612, 142, 581.68896, 141.99998, 570, 130, 558, 130, 546, 142, 540, 142, 534, 148, 516, 148, 546, 118)
+
+[node name="CheckpointSwampWorkshopOuterWest" parent="SwampBridge" unique_id=681161764 instance=ExtResource("3_noph7")]
+position = Vector2(559, 68)
+texture = ExtResource("5_6hcmm")
+location_name = "Swamp Checkpoint (13,5)"
+location_id = 10037
+rule = "True"
+
+[node name="SwampArmadilloWallUpper" parent="SwampBridge" unique_id=1665668703 instance=ExtResource("7_7ggw6")]
+position = Vector2(556, 192)
+rule = "Armadillos | AbilityProgressiveRoll*3"
+
+[node name="ToSwampPulleySpring" parent="SwampBridge" unique_id=910212305 instance=ExtResource("5_guqmt")]
+position = Vector2(462, 115)
+rotation = 3.1415927
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampPulleySpring"
+bidirectional = true
+rule = "SpringPlatforms"
+
+[node name="ToSwampShrine" parent="SwampBridge" unique_id=1639414252 instance=ExtResource("5_guqmt")]
+position = Vector2(588, -14)
+rotation = -1.5707964
+connects_to = "SwampShrine"
+rule = "SwampShrinePulleyActivate & AbilitySoulBond & Map"
+
+[node name="SwampPulleySpring" parent="." unique_id=1864607642 instance=ExtResource("2_fsgfc")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(462, 130, 462, 112, 438, 112, 438, 94, 414, 94, 414, 76, 384, 76, 384, 82, 402, 82, 402, 112, 396, 118, 396, 130)
+
+[node name="SwampPulleySpringButton" parent="SwampPulleySpring" unique_id=650475538 instance=ExtResource("7_7ggw6")]
+position = Vector2(389, 79)
+rule = "Pulleys & SpringPlatforms"
+
+[node name="ToSwampPulleyArmadillo" parent="SwampPulleySpring" unique_id=139102426 instance=ExtResource("5_guqmt")]
+position = Vector2(389, 123)
+rotation = -3.1415927
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampPulleyArmadillo"
+bidirectional = true
+rule = "SwampPulleySpringButton"
+
+[node name="SwampPulleyArmadillo" parent="." unique_id=291637346 instance=ExtResource("2_fsgfc")]
+color = Color(0, 1, 0, 0.41960785)
+polygon = PackedVector2Array(390, 130, 390, 118, 384, 118, 378, 112, 366, 112, 360, 118, 354, 118, 348, 124, 306, 124, 300, 118, 300, 106, 294, 100, 294, 88, 276, 88, 263, 100, 228, 100, 228, 106, 264, 106, 270, 100, 276, 100, 276, 124, 300, 124, 306, 130)
+
+[node name="SwampPulleyArmadilloButton" parent="SwampPulleyArmadillo" unique_id=1870119638 instance=ExtResource("7_7ggw6")]
+position = Vector2(305, 84)
+rule = "Pulleys & Armadillos"
+
+[node name="ToSwampButtonDrop" parent="SwampPulleyArmadillo" unique_id=1747324576 instance=ExtResource("5_guqmt")]
+position = Vector2(239, 110)
+rotation = 1.5707964
+connects_to = "SwampButtonDrop"
+rule = "SwampPulleyArmadilloButton & SpringPlatforms"
+
+[node name="SwampWheelRight" parent="." unique_id=466202757 instance=ExtResource("2_fsgfc")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(504, 28, 510, 22, 516, 22, 546, -8, 564, -8, 564, -26, 558, -32, 552, -32, 546, -26, 540, -26, 534, -20, 534, -8, 516, 10, 510, 10, 504, 16, 504, 22, 492, 22, 480, 10, 480, -2, 468, -2, 462, -8, 456, -8, 486, -38, 534, -38, 534, -44, 552, -44, 552, -50, 540, -62, 540, -68, 534, -74, 516, -74, 510, -80, 504, -80, 498, -74, 492, -74, 486, -80, 468, -80, 462, -86, 462, -92, 444, -92, 444, -110, 438, -110, 432, -104, 432, -74, 450, -74, 450, -68, 504, -68, 522, -50, 528, -50, 528, -44, 480, -44, 474, -38, 456, -38, 450, -32, 450, -8, 480, 22, 480, 28)
+
+[node name="SwampQuill13;7" parent="SwampWheelRight" unique_id=237332222 instance=ExtResource("3_noph7")]
+position = Vector2(554, -14)
+texture = ExtResource("4_23kee")
+location_name = "Swamp Quill (13,7)"
+location_id = 2014
+rule = "True"
+
+[node name="SwampShinePulleyActivate" parent="SwampWheelRight" unique_id=1317987710 instance=ExtResource("7_7ggw6")]
+position = Vector2(528, 5)
+rule = "Pulleys"
+
+[node name="ToSwampBelowWheel" parent="SwampWheelRight" unique_id=1449666691 instance=ExtResource("5_guqmt")]
+position = Vector2(469, 18)
+rotation = 3.1415927
+connects_to = "SwampBelowWheel"
+rule = "True"
+
+[node name="SwampShrine" parent="." unique_id=1141815156 instance=ExtResource("2_fsgfc")]
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(600, -68, 1134, -68, 1176, -26, 1116, -26, 1086, -56, 750, -56, 738, -44, 720, -44, 714, -50, 672, -50, 666, -44, 648, -44, 648, 28, 666, 28, 702, 64, 1152, 64, 1176, 88, 1098, 88, 1086, 76, 750, 76, 738, 88, 720, 88, 714, 82, 702, 82, 702, 130, 1134, 130, 1170, 94, 1188, 94, 1188, 22, 1170, 22, 1164, 16, 1122, 16, 1116, 22, 1098, 22, 1086, 10, 750, 10, 738, 22, 660, 22, 684, -2, 1158, -2, 1176, -20, 1206, -20, 1206, -38, 1164, -80, 1164, -122, 1044, -122, 1038, -128, 792, -128, 786, -122, 744, -122, 738, -116, 696, -116, 690, -110, 666, -110, 642, -86, 630, -86, 624, -80, 600, -80, 594, -74, 588, -74, 570, -56, 564, -56, 558, -50, 558, -44, 570, -44, 582, -32, 594, -32, 594, -44, 576, -44, 576, -50, 582, -50)
+
+[node name="CheckpointShrineB2" parent="SwampShrine" unique_id=693188933 instance=ExtResource("3_noph7")]
+position = Vector2(721, 44)
+texture = ExtResource("5_6hcmm")
+location_name = "City Checkpoint (14,6)"
+location_id = 10096
+rule = "SwampGoodAtMath"
+
+[node name="CheckpointShrineB3" parent="SwampShrine" unique_id=1052862810 instance=ExtResource("3_noph7")]
+position = Vector2(1120, 110)
+texture = ExtResource("5_6hcmm")
+location_name = "City Checkpoint (18,5)"
+location_id = 10097
+rule = "SwampGoodAtMath"
+
+[node name="SwampGoodAtMath" parent="SwampShrine" unique_id=657194722 instance=ExtResource("7_7ggw6")]
+position = Vector2(934, -92)
+rule = "True"
+
+[node name="CheckpointShrineEntrance" parent="SwampShrine" unique_id=1824498217 instance=ExtResource("3_noph7")]
+position = Vector2(769, -88)
+texture = ExtResource("5_6hcmm")
+location_name = "Swamp Checkpoint (15,8)"
+location_id = 10091
+rule = "True"
+
+[node name="SwampShrineEntranceButton" parent="SwampShrine" unique_id=142522675 instance=ExtResource("7_7ggw6")]
+position = Vector2(567, -47)
+rule = "True"
+
+[node name="ToSwampWheelRight" parent="SwampShrine" unique_id=682286396 instance=ExtResource("5_guqmt")]
+position = Vector2(556, -68)
+rotation = -3.1415927
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampWheelRight"
+bidirectional = true
+rule = "SwampShrineEntranceButton"
+
+[node name="ToSwampAfterShrine" parent="SwampShrine" unique_id=1266369219 instance=ExtResource("5_guqmt")]
+position = Vector2(693, 112)
+rotation = -3.1415927
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampAfterShrine"
+bidirectional = true
+rule = "SwampGoodAtMath"
+
+[node name="ToSwampBridge" parent="SwampShrine" unique_id=983346397 instance=ExtResource("5_guqmt")]
+position = Vector2(589, 17)
+rotation = 1.5707964
+connects_to = "SwampBridge"
+rule = "Pulleys"
+
+[node name="WandTrial1" parent="SwampShrine" unique_id=428620221 instance=ExtResource("3_noph7")]
+position = Vector2(1039, -28)
+location_name = "Wand Trial Puzzle 1"
+location_id = 9000
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial2" parent="SwampShrine" unique_id=1266348199 instance=ExtResource("3_noph7")]
+position = Vector2(919, -28)
+location_name = "Wand Trial Puzzle 2"
+location_id = 9001
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial3" parent="SwampShrine" unique_id=2070918844 instance=ExtResource("3_noph7")]
+position = Vector2(799, -28)
+location_name = "Wand Trial Puzzle 3"
+location_id = 9002
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial4" parent="SwampShrine" unique_id=217028363 instance=ExtResource("3_noph7")]
+position = Vector2(799, 38)
+location_name = "Wand Trial Puzzle 4"
+location_id = 9003
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial5" parent="SwampShrine" unique_id=1800767778 instance=ExtResource("3_noph7")]
+position = Vector2(919, 38)
+location_name = "Wand Trial Puzzle 5"
+location_id = 9004
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial6" parent="SwampShrine" unique_id=1319443434 instance=ExtResource("3_noph7")]
+position = Vector2(1039, 38)
+location_name = "Wand Trial Puzzle 6"
+location_id = 9005
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial7" parent="SwampShrine" unique_id=1035462680 instance=ExtResource("3_noph7")]
+position = Vector2(1039, 104)
+location_name = "Wand Trial Puzzle 9"
+location_id = 9006
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial8" parent="SwampShrine" unique_id=2100166387 instance=ExtResource("3_noph7")]
+position = Vector2(919, 104)
+location_name = "Wand Trial Puzzle 8"
+location_id = 9007
+rule = "SwampGoodAtMath"
+
+[node name="WandTrial9" parent="SwampShrine" unique_id=311966514 instance=ExtResource("3_noph7")]
+position = Vector2(799, 104)
+location_name = "Wand Trial Puzzle 7"
+location_id = 9008
+rule = "SwampGoodAtMath"
+
+[node name="SwampButtonDrop" parent="." unique_id=1387565179 instance=ExtResource("2_fsgfc")]
+color = Color(0, 0, 1, 0.41960785)
+polygon = PackedVector2Array(228, 106, 228, 130, 234, 130, 234, 160, 258, 160, 252, 154, 240, 154, 240, 124, 234, 124, 234, 106)
+
+[node name="SwampCoastJunctionButton" parent="SwampButtonDrop" unique_id=449193258 instance=ExtResource("7_7ggw6")]
+position = Vector2(238, 157)
+rule = "True"
+
+[node name="ToSwampCoastJunction" parent="SwampButtonDrop" unique_id=1095538345 instance=ExtResource("5_guqmt")]
+position = Vector2(261, 160)
+rotation = 1.5707964
+connects_to = "SwampCoastJunction"
+rule = "True"
+
+[node name="SwampAfterShrine" parent="." unique_id=281339318 instance=ExtResource("2_fsgfc")]
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(641, 94, 606, 94, 606, 106, 630, 106, 648, 124, 678, 124, 648, 154, 648, 160, 666, 160, 702, 196, 972, 196, 972, 160, 966, 154, 954.3354, 154, 948, 160, 948, 166, 942, 172, 894, 172, 888, 165, 888, 160, 882, 154, 660, 154, 681, 133, 681, 82, 672, 82, 666, 88, 648, 88)
+
+[node name="SwampShrineExitButton" parent="SwampAfterShrine" unique_id=2133581989 instance=ExtResource("7_7ggw6")]
+position = Vector2(621, 100)
+rule = "True"
+
+[node name="WandRelic" parent="SwampAfterShrine" unique_id=1658705899 instance=ExtResource("3_noph7")]
+position = Vector2(958, 186)
+location_name = "Wand Relic"
+location_id = 5005
+rule = "True"
+
+[node name="ToSwampBridge" parent="SwampAfterShrine" unique_id=1519359714 instance=ExtResource("5_guqmt")]
+position = Vector2(600, 99)
+rotation = 3.1415927
+texture = ExtResource("9_7ggw6")
+connects_to = "SwampBridge"
+bidirectional = true
+rule = "SwampShrineExitButton"
