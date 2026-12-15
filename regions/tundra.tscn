@@ -116,7 +116,7 @@ rule = "AbilityDizzy & AbilityProgressiveRoll*3 & ((TundraPillarButton & Pulleys
 
 [node name="TundraPillarWall" parent="TundraDizzyRollEast" unique_id=1573952137 instance=ExtResource("4_g0ecf")]
 position = Vector2(683, 567)
-rule = "TundraPillarIceWall | TundraDizzyRollIceWall"
+rule = "TundraPillarIceWall | (TundraDizzyRollIceWall & LowGravityWands)"
 
 [node name="TundraBlock" parent="TundraDizzyRollEast" unique_id=1331847794 instance=ExtResource("4_g0ecf")]
 position = Vector2(777, 550)
@@ -131,7 +131,7 @@ rule = "True"
 
 [node name="TundraPillarButton" parent="TundraDizzyRollEast" unique_id=1133048419 instance=ExtResource("4_g0ecf")]
 position = Vector2(656, 567)
-rule = "TundraPillarIceWall | TundraDizzyRollIceWall"
+rule = "TundraPillarIceWall | (TundraDizzyRollIceWall & LowGravityWands)"
 
 [node name="TundraDizzyRollWest" parent="." unique_id=831240186 instance=ExtResource("2_o0sfe")]
 position = Vector2(-199.00002, -270.00003)
