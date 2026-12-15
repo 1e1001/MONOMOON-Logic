@@ -17,7 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://bm237sunmhrcs" path="res://regions/abyss.tscn" id="15_04ivm"]
 [ext_resource type="PackedScene" uid="uid://djso2n6l0pcy0" path="res://regions/swamp.tscn" id="16_35jlv"]
 [ext_resource type="PackedScene" uid="uid://b6r42qxsh00te" path="res://regions/elevator.tscn" id="17_k6xoq"]
-[ext_resource type="PackedScene" uid="uid://d18gqkumrwghn" path="res://regions/city_residential.tscn" id="18_hhja0"]
+[ext_resource type="PackedScene" uid="uid://d18gqkumrwghn" path="res://regions/city.tscn" id="18_hhja0"]
 
 [node name="Main" unique_id=224307317 instance=ExtResource("1_kbwnp")]
 script = ExtResource("2_ssnfm")
@@ -82,5 +82,5 @@ position = Vector2(942, 788)
 position = Vector2(-315, 76)
 metadata/_edit_lock_ = true
 
-[node name="CityResidential" parent="Subregions" index="15" unique_id=659833430 instance=ExtResource("18_hhja0")]
+[node name="City" parent="Subregions" index="15" unique_id=659833430 instance=ExtResource("18_hhja0")]
 metadata/_edit_lock_ = true
