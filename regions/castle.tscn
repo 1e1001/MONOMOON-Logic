@@ -85,12 +85,14 @@ rule = "True"
 position = Vector2(-29, -39)
 texture = ExtResource("9_t2p8e")
 connects_to = "CliffsObservatory"
+bidirectional = true
 rule = "CliffsPainting"
 
 [node name="PaintingTundra" parent="CastlePaintings" unique_id=2037172257 instance=ExtResource("8_hdk6o")]
 position = Vector2(-8, -39)
 texture = ExtResource("9_t2p8e")
 connects_to = "TundraPainting"
+bidirectional = true
 rule = "TundraPainting"
 
 [node name="ToCoastOutside" parent="CastlePaintings" unique_id=1056464332 instance=ExtResource("8_hdk6o")]
