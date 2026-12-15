@@ -541,7 +541,7 @@ polygon = PackedVector2Array(102, 112, 108, 112, 108, 106, 114, 100, 120, 100, 1
 [node name="ToSwampCoastJunction" parent="SwampBottomRightLake" unique_id=204629077 instance=ExtResource("5_guqmt")]
 position = Vector2(163, 114)
 connects_to = "SwampCoastJunction"
-rule = "Frogs & (Pulleys | AbilitySelfInfusion)"
+rule = "(Frogs & Pulleys & AbilitySoulBond) | (Frogs & AbilitySelfInfusion)"
 
 [node name="SwampCoastJunction" parent="." unique_id=1161206092 instance=ExtResource("2_fsgfc")]
 color = Color(0, 1, 0, 0.41960785)
