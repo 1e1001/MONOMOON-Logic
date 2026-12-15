@@ -483,7 +483,7 @@ connects_to = "CliffsObservatory"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CliffsSpawnpoint" parent="CliffsAboveObservatory" unique_id=1225598389 instance=ExtResource("15_th0gb")]
+[node name="Spawnpoint" parent="CliffsAboveObservatory" unique_id=1225598389 instance=ExtResource("15_th0gb")]
 position = Vector2(299, 85)
 
 [node name="CliffsFountain" type="Polygon2D" parent="." unique_id=1201802747 groups=["Regions"]]
