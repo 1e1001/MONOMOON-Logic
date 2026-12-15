@@ -88,3 +88,4 @@ metadata/_edit_lock_ = true
 
 [node name="SwampWest" parent="Subregions" index="16" unique_id=1157946197 instance=ExtResource("19_eiqr5")]
 position = Vector2(556, 625)
+metadata/_edit_lock_ = true

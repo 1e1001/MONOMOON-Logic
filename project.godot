@@ -27,10 +27,11 @@ window/size/mode=1
 
 Events=""
 Regions=""
+Spawnpoints=""
 
 [network]
 
-limits/debugger/max_chars_per_second=131072
+limits/debugger/max_chars_per_second=16777215
 
 [physics]
 

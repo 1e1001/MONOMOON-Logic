@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="7_0afre"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="8_e4kie"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="9_7gcnq"]
+[ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="9_j75g6"]
 
 [node name="Forest" type="Node2D" unique_id=310576387]
 
@@ -341,6 +342,9 @@ position = Vector2(-244, 6)
 rotation = 1.5707964
 connects_to = "ForestPainting"
 rule = "True"
+
+[node name="Spawnpoint" parent="ForestLibrary" unique_id=1225598389 instance=ExtResource("9_j75g6")]
+position = Vector2(-247, -24)
 
 [node name="ForestPorcupineHole" parent="." unique_id=784611367 instance=ExtResource("1_ihd2k")]
 position = Vector2(249, 245)

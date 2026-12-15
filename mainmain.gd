@@ -161,7 +161,107 @@ func verify() -> bool:
 	if not connected_regions.is_empty():
 		prints("NOTICE: Detected", connected_regions.size(), "regions with seemingly no incoming connections:", ", ".join(connected_regions))
 	
+	if not _verified: return _verified
+	
+	_verified = _validate_spawnpoints()
+	
 	return _verified
+
+func _compress_for_events(r: Parser.AST) -> Array[Parser.AST]:
+	if r is Parser.ASTEvent: return [r]
+	if r is Parser.ASTItem: return [r]
+	if r is Parser.Or: return _compress_for_events(r.left) + _compress_for_events(r.right)
+	if r is Parser.And: return _compress_for_events(r.left) + _compress_for_events(r.right)
+	return []
+
+func _get_events_list(rule: String) -> Dictionary[String, Variant]:
+	if rule.strip_edges() == "True": return {}
+	
+	var parsed = parser.parse_ast(rule)
+	var result: Dictionary[String, Variant] = {}
+	for item: Parser.AST in _compress_for_events(parsed):
+		if item is Parser.ASTEvent:
+			result[item.word] = null
+		else:
+			result["INVALID_EVENT_DO_NOT_USE"] = null
+	return result
+
+func _validate_spawnpoints() -> bool:
+	var regions: Dictionary[String, Region] = {}
+	var allowed_events: Dictionary[String, Variant] = {}
+	
+	var _valid := true
+	
+	for r in get_tree().get_nodes_in_group(&"Regions"):
+		regions[String(r.name)] = r
+	
+	for spawn: Spawnpoint in get_tree().get_nodes_in_group(&"Spawnpoints"):
+		var reachable: Array[String] = []
+		debug("Validating spawn %s" % spawn.get_path())
+		var traversal: Array[Region] = [spawn.get_parent()]
+		debug("Traversal regions: %s" % [traversal])
+		var location_count := 0
+		for region in traversal:
+			debug("Confirming region %s" % region.name)
+			for child in region.get_children():
+				if child is Event:
+					debug("Checking event %s (%s)" % [child.get_path(), child.rule])
+					if child.rule.strip_edges() == "True":
+						allowed_events[child.name] = null
+						debug("SHORTCUT: Event was marked as True")
+						continue
+					
+					if child.todo:
+						debug("SKIPPING DUE TO MARKED TODO")
+						continue
+					
+					var rule = _get_events_list(child.rule)
+					if rule.is_empty() or allowed_events.has_all(rule.keys()):
+						debug("Event rule passed with list of allowed events")
+						allowed_events[child.name] = null
+				if child is Location:
+					debug("Checking location %s (%s)" % [child.get_path(), child.rule])
+					if child.rule.strip_edges() == "True":
+						debug("SHORTCUT: Location was marked as True")
+						location_count += 1
+						reachable.append(child.get_path())
+						continue
+					
+					if child.todo:
+						debug("SKIPPING DUE TO MARKED TODO")
+						continue
+						
+					var rule = _get_events_list(child.rule)
+					if rule.is_empty() or allowed_events.has_all(rule.keys()):
+						debug("Location rule passed with list of allowed events")
+						location_count += 1
+						reachable.append(child.get_path())
+				if child is Connection:
+					if regions[child.connects_to] in traversal: continue
+					
+					debug("Checking location %s (%s)" % [child.get_path(), child.rule])
+					if child.rule.strip_edges() == "True":
+						debug("SHORTCUT: Connection was marked as True")
+						traversal.append(regions[child.connects_to])
+						continue
+						
+					if child.todo:
+						debug("SKIPPING DUE TO MARKED TODO")
+						continue
+					
+					var rule = _get_events_list(child.rule)
+					if rule.is_empty() or allowed_events.has_all(rule.keys()):
+						debug("Connection rule passed with list of allowed events")
+						traversal.append(regions[child.connects_to])
+		if location_count < 2:
+			push_error("%s: Not enough sphere 1 locations (%d/2)" % [spawn.get_path(), location_count])
+			_valid = false
+		else:
+			prints("%s: %d reachable locations in sphere 1" % [spawn.get_path(), location_count])
+			for loc in reachable:
+				prints("- " + loc)
+	
+	return _valid
 
 func _ready() -> void:
 	await get_tree().process_frame
