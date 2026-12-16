@@ -372,8 +372,8 @@ func compress_item(ast: ASTItem) -> Dictionary:
 	if item in [Item.BlueCrystalTiles, Item.GreenCrystalTiles, Item.YellowCrystalTiles]:
 		return {
 			"rule": "Or",
-			"options": [],
-			"filtered_resolution": false,
+			"options": [{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"}],
+			"filtered_resolution": true,
 			"children": [
 				{
 					"rule": "Has",
@@ -388,6 +388,22 @@ func compress_item(ast: ASTItem) -> Dictionary:
 					"args": {"item_name": "Crystal Tiles", "count": 1}
 				},
 			]
+		}
+	@warning_ignore("integer_division")
+	if item / 1000 == 10:
+		return {
+			"rule": "Has",
+			"options": [{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"}],
+			"filtered_resolution": true,
+			"args": {"item_name": item_to_name[item], "count": ast.count}
+		}
+	@warning_ignore("integer_division")
+	if item / 1000 == 11:
+		return {
+			"rule": "Has",
+			"options": [{"option": "worlds.monomoon.options.ShuffleCreatures", "value": 1, "operator": "eq"}],
+			"filtered_resolution": true,
+			"args": {"item_name": item_to_name[item], "count": ast.count}
 		}
 	@warning_ignore("integer_division")
 	if item / 1000 == 12: # ability
