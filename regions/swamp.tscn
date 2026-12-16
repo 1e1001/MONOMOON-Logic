@@ -135,7 +135,7 @@ connects_to = "SwampWheelRight"
 rule = "BoxCrabs"
 
 [node name="SwampBelowElevator" parent="." unique_id=22875047 instance=ExtResource("2_fsgfc")]
-color = Color(0.49803922, 1, 0, 0.41960785)
+color = Color(0.4862745, 1, 0, 0.41960785)
 polygon = PackedVector2Array(7, 21, -4, 9, -48, 10, -53, 15, -53, 59, -4, 59, -4, 53, 1, 48, 25, 47, 30, 52, 50, 52, 55, 47, 79, 47, 84, 52, 104, 52, 109, 47, 127, 47, 133, 52, 152, 52, 152, 47, 157, 47, 162, 51, 162, 70, 168, 77, 230, 77, 236, 70, 236, 52, 240, 47, 253, 47, 265, 35, 276, 35, 276, 41, 279.42926, 44.165455, 289, 53, 293, 53, 293, 40, 289, 40, 278, 28, 284, 22, 284, 16, 302, -2, 302, -8, 306, -13, 324, -13, 324, -32, 307, -32, 301, -26, 289, -26, 282, -20, 282, -7, 276, -2, 276, 17, 265, 28, 258, 28, 253, 34, 217, 34, 211, 28, 186, 28, 181, 34, 163, 34, 158, 39, 139, 39, 128, 27, 121, 27, 116, 23, 116, 16, 110, 11, 110, 0, 52, 0, 37, 16, 30, 16, 25, 21)
 
 [node name="Checkpoint9;6" parent="SwampBelowElevator" unique_id=23084991 instance=ExtResource("3_noph7")]
@@ -188,6 +188,12 @@ position = Vector2(64.00001, 11)
 rotation = -2.3561945
 connects_to = "SwampBelowLever"
 rule = "SpringPlatforms & SwampBelowElevatorButton & AbilitySoulBond"
+
+[node name="ToSwampWheelRight" parent="SwampBelowElevator" unique_id=1982967271 instance=ExtResource("5_guqmt")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(324, -21)
+connects_to = "SwampWheelRight"
+rule = "AbilitySelfInfusion"
 
 [node name="SwampAfterLilybadTutorial" parent="." unique_id=655318950 instance=ExtResource("2_fsgfc")]
 color = Color(1, 0, 0, 0.41960785)
@@ -328,14 +334,14 @@ modulate = Color(1, 0.9333334, 0, 1)
 position = Vector2(-44, -49.000004)
 rotation = 4.705052
 connects_to = "SwampLeverZone"
-rule = "SpringPlatforms"
+rule = "SpringPlatforms & AbilitySoulBond"
 
 [node name="ToSwampAboveLever" parent="SwampBelowLever" unique_id=235759295 instance=ExtResource("5_guqmt")]
 modulate = Color(0.14999998, 1, 0, 1)
 position = Vector2(-59.000008, -48.999996)
 rotation = 4.705052
 connects_to = "SwampAboveLever"
-rule = "SpringPlatforms"
+rule = "SpringPlatforms & AbilitySoulBond"
 
 [node name="SwampElevator" parent="." unique_id=40539740 instance=ExtResource("2_fsgfc")]
 color = Color(0.49803922, 0.49803922, 1, 0.41960785)

@@ -8,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="5_hgpbq"]
 [ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="8_hdk6o"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="9_t2p8e"]
+[ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="10_pkcgc"]
+[ext_resource type="Texture2D" uid="uid://p1rbfc42rob8" path="res://golden-quill-marker.png" id="11_nm1fn"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="15_ti1yw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5v5oc"]
@@ -374,6 +376,17 @@ position = Vector2(1560, 76)
 connects_to = "CastleSpirePostGreenhouse"
 rule = "RailPlatforms & ProgressiveAcornsSquirrels*1 & BubblePumps"
 
+[node name="GreenhouseBurnThorns" parent="GreenhouseTop" unique_id=816436242 instance=ExtResource("5_hgpbq")]
+editor_description = "Extremely long checkpointless path needed. Probably one of the last things to do."
+position = Vector2(1505, 49)
+todo = true
+
+[node name="ToCastleNursery" parent="GreenhouseTop" unique_id=1589653165 instance=ExtResource("8_hdk6o")]
+modulate = Color(1, 0, 1, 1)
+position = Vector2(1541, 15)
+connects_to = "CastleNursery"
+rule = "GreenhouseBurnThorns & BubblePumps"
+
 [node name="CastleSpirePostGreenhouse" parent="." unique_id=1370035480 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
 color = Color(0.30588236, 0.47843137, 1, 0.41960785)
@@ -440,7 +453,7 @@ text = "Bi"
 [node name="CastleSpirePeakLeft" parent="." unique_id=1355790428 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
 color = Color(1, 1, 0.15686275, 0.41960785)
-polygon = PackedVector2Array(1757, 84, 1746, 85, 1726, 61, 1708, 60, 1707, 2, 1777, 1, 1778, 57, 1788, 70, 1788, 74, 1757, 74)
+polygon = PackedVector2Array(1757, 84, 1746, 85, 1726, 61, 1707, 61, 1707, 2, 1777, 1, 1778, 57, 1788, 70, 1788, 74, 1757, 74)
 
 [node name="Checkpoint15;18" parent="CastleSpirePeakLeft" unique_id=1635832989 instance=ExtResource("2_qfb7g")]
 position = Vector2(1718, 47)
@@ -557,3 +570,59 @@ rule = "True"
 position = Vector2(126.25001, -222.75)
 scale = Vector2(0.89583254, 0.85416645)
 rule = "MoonFragment*4"
+
+[node name="CastleNursery" parent="." unique_id=313144954 instance=ExtResource("1_fi8go")]
+color = Color(1, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-304, -236, -304, -230, -293, -230, -263, -201, -263, -182, -184, -182, -184, -188, -173, -199, -167, -199, -153, -212, -153, -236, -153, -240, -179, -240, -179, -236)
+
+[node name="ToCastleSpirePeakLeft" parent="CastleNursery" unique_id=354543745 instance=ExtResource("8_hdk6o")]
+modulate = Color(1, 1, 0.15686275, 1)
+position = Vector2(-149, -222)
+connects_to = "CastleSpirePeakLeft"
+rule = "True"
+
+[node name="ToGreenhouseTop" parent="CastleNursery" unique_id=74877993 instance=ExtResource("8_hdk6o")]
+modulate = Color(0, 0.6156863, 1, 1)
+position = Vector2(-299, -221)
+rotation = 3.1415927
+connects_to = "GreenhouseTop"
+rule = "GreenhouseBurnThorns"
+
+[node name="ToCastleSpirePeak" parent="CastleNursery" unique_id=2039030091 instance=ExtResource("8_hdk6o")]
+modulate = Color(0.16862746, 0.101960786, 1, 1)
+position = Vector2(-166, -222)
+connects_to = "CastleSpirePeak"
+rule = "AbilitySelfInfusion"
+
+[node name="ToCastleMoonPainting" parent="CastleNursery" unique_id=1313567555 instance=ExtResource("8_hdk6o")]
+modulate = Color(1, 0.7490196, 0.49803922, 1)
+position = Vector2(-268, -215)
+rotation = 0.7853982
+connects_to = "CastleMoonPainting"
+rule = "AbilitySelfInfusion & AbilityProgressiveRoll*1"
+
+[node name="TextureRect" type="TextureRect" parent="CastleNursery/ToCastleMoonPainting" unique_id=488731781]
+offset_left = -3.535534
+offset_top = -4.949749
+offset_right = 36.464466
+offset_bottom = 35.05025
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("10_pkcgc")
+
+[node name="CastleMoonPainting" parent="." unique_id=413303795 instance=ExtResource("1_fi8go")]
+color = Color(1, 0.7490196, 0.49803922, 0.41960785)
+polygon = PackedVector2Array(-13, -241, -13, -202, 15, -202, 15, -241)
+
+[node name="Castle Golden Quill" parent="CastleMoonPainting" unique_id=394265969 instance=ExtResource("2_qfb7g")]
+position = Vector2(1, -214)
+texture = ExtResource("11_nm1fn")
+location_name = "Castle Golden Quill"
+location_id = 4001
+rule = "True"
+
+[node name="ToCastleSpirePeak" parent="CastleMoonPainting" unique_id=883666091 instance=ExtResource("8_hdk6o")]
+modulate = Color(0.16862746, 0.101960786, 1, 1)
+position = Vector2(1, -195)
+rotation = 1.5707964
+connects_to = "CastleSpirePeak"
+rule = "True"

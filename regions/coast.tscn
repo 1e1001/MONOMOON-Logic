@@ -922,14 +922,7 @@ self_modulate = Color(1, 0.7490196, 0, 1)
 position = Vector2(269, 540)
 connects_to = "SeaCaveEyeRoom"
 bidirectional = true
-todo = true
-
-[node name="Label" type="Label" parent="SeaCavePillars/ToSeaCaveEyeRoom" unique_id=1456782244]
-offset_left = -106.0
-offset_top = -46.0
-offset_right = 11.0
-offset_bottom = -23.0
-text = "TODO: PILLARS"
+rule = "SwampPillar & TundraPillar & ForestPillar"
 
 [node name="Label2" type="Label" parent="SeaCavePillars/ToSeaCaveEyeRoom" unique_id=1640589839]
 offset_left = -9.0
