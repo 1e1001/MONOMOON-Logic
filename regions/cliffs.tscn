@@ -485,6 +485,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="Spawnpoint" parent="CliffsAboveObservatory" unique_id=1225598389 instance=ExtResource("15_th0gb")]
 position = Vector2(297, 87)
+game_position = Vector2(-4167, -1600)
 
 [node name="CliffsFountain" type="Polygon2D" parent="." unique_id=1201802747 groups=["Regions"]]
 color = Color(0, 0, 1, 0.41960785)

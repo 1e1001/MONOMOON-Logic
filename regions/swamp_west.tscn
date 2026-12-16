@@ -15,6 +15,7 @@
 [node name="SwampWest" type="Node2D" unique_id=1157946197]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=2090219448]
+visible = false
 texture_filter = 1
 offset_left = -755.0
 offset_top = -895.00006

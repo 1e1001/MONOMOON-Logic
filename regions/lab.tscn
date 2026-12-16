@@ -160,6 +160,7 @@ metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="Spawnpoint" parent="LabMoonshardMap" unique_id=1225598389 instance=ExtResource("12_4ulee")]
 position = Vector2(-79, 22)
+game_position = Vector2(4184, 288)
 
 [node name="LabMoonResearch" type="Polygon2D" parent="." unique_id=2016530137 groups=["Regions"]]
 position = Vector2(1921, 505)

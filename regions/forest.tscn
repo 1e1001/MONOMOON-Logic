@@ -255,6 +255,7 @@ rule = "True"
 
 [node name="Spawnpoint" parent="ForestSkyDragon" unique_id=1225598389 instance=ExtResource("9_j75g6")]
 position = Vector2(-191, -57)
+game_position = Vector2(8050, -1824)
 
 [node name="ForestPainting" parent="." unique_id=930144173 instance=ExtResource("1_ihd2k")]
 position = Vector2(22, 174)
@@ -349,6 +350,7 @@ rule = "True"
 
 [node name="Spawnpoint" parent="ForestLibrary" unique_id=1791117055 instance=ExtResource("9_j75g6")]
 position = Vector2(-247, -24)
+game_position = Vector2(8648, -736)
 
 [node name="ForestPorcupineHole" parent="." unique_id=784611367 instance=ExtResource("1_ihd2k")]
 position = Vector2(249, 245)

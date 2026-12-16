@@ -45,6 +45,7 @@ polygon = PackedVector2Array(-212, -2, -212, -40, -107, -40, -91, -24, -79, -24,
 
 [node name="Spawnpoint" parent="START" unique_id=1225598389 instance=ExtResource("2_iqbiy")]
 position = Vector2(-172, 0)
+game_position = Vector2(957, -64)
 
 [node name="Checkpoint12;14" parent="START" unique_id=1991404265 instance=ExtResource("3_toh2j")]
 position = Vector2(-39.00005, -70.999985)
@@ -1074,6 +1075,7 @@ rule = "AbilitySelfInfusion"
 
 [node name="Spawnpoint" parent="GladeWestSkyDragon" unique_id=698186038 instance=ExtResource("2_iqbiy")]
 position = Vector2(-147, -236)
+game_position = Vector2(134, -1472)
 
 [node name="GladeWestBeforeBrazier" parent="." unique_id=2032772188 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 1, 0.41960785)

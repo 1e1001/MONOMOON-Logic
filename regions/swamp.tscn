@@ -827,6 +827,7 @@ rule = "SwampGoodAtMath"
 
 [node name="Spawnpoint" parent="SwampShrine" unique_id=1225598389 instance=ExtResource("12_pchl3")]
 position = Vector2(844, -86)
+game_position = Vector2(4047, 1728)
 
 [node name="SwampButtonDrop" parent="." unique_id=1387565179 instance=ExtResource("2_fsgfc")]
 color = Color(0, 0, 1, 0.41960785)

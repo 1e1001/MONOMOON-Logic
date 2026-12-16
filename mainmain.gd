@@ -213,6 +213,10 @@ func _validate_spawnpoints() -> bool:
 	for spawn: Spawnpoint in get_tree().get_nodes_in_group(&"Spawnpoints"):
 		var reachable: Array[String] = []
 		debug("Validating spawn %s" % spawn.get_path())
+		if spawn.game_position == Vector2.ZERO:
+			push_error("%s: Spawn point game position is not set" % spawn.get_path())
+			_valid = false
+			continue
 		var traversal: Array[Region] = [spawn.get_parent()]
 		debug("Traversal regions: %s" % [traversal])
 		var location_count := 0

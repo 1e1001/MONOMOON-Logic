@@ -416,6 +416,7 @@ rule = "True"
 
 [node name="Spawnpoint" parent="CoastBeforeGrapplerMaze" unique_id=1225598389 instance=ExtResource("11_g0x4p")]
 position = Vector2(-924, 270)
+game_position = Vector2(-4147, 2400)
 
 [node name="CoastGrapplerMaze" parent="." unique_id=1072232395 instance=ExtResource("2_j6dh7")]
 color = Color(0, 1, 1, 0.41960785)
