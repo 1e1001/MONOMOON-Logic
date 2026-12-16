@@ -59,17 +59,8 @@ texture = ExtResource("7_gp06o")
 script = ExtResource("4_t4v4b")
 location_name = "Skull Relic"
 location_id = 5000
-rule = "Braziers"
-todo = true
+rule = "Braziers & LabBrazierAccess & LabLiftButton1 & LabLiftButton2 & Catacombs20;10Gear"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
-
-[node name="Label" type="Label" parent="CatacombsEntrance/SkullRelic" unique_id=1719022056]
-offset_left = -62.0
-offset_top = -58.0
-offset_right = 64.0
-offset_bottom = -9.0
-text = "TODO: Events that lead here"
-autowrap_mode = 2
 
 [node name="ToDenCentralLowPath" type="Sprite2D" parent="CatacombsEntrance" unique_id=1904639953]
 position = Vector2(2748.9995, 544.00006)

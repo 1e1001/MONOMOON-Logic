@@ -381,6 +381,13 @@ rotation = -2.3561945
 connects_to = "ForestPainting"
 rule = "CrossroadsPulleyButton & Pulleys"
 
+[node name="Quill24;13" parent="ForestPorcupineHole" unique_id=552266190 instance=ExtResource("5_dk31j")]
+position = Vector2(-345, -46)
+texture = ExtResource("9_7gcnq")
+location_name = "Den Quill (24,13)"
+location_id = 2007
+rule = "DenForestDoorButton & Porcupines & AbilitySoulBond & CrossroadsPulleyButton & Pulleys"
+
 [node name="ForestTripleButton" parent="." unique_id=557412356 instance=ExtResource("1_ihd2k")]
 position = Vector2(312, 155)
 color = Color(1, 0, 1, 0.41960785)
