@@ -471,7 +471,7 @@ texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
 location_name = "Cliffs Dragon Egg Statue (3,19)"
 location_id = 8001
-rule = "DirectionalBlocks & AbilityFrameLocking & Map"
+rule = "DirectionalBlocks & AbilityFrameLocking & Map & OrbBlue*7 & OrbGreen*7 & OrbYellow*7 & OrbRed*7"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=1336808131]
