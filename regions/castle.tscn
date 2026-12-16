@@ -50,7 +50,7 @@ rule = "True"
 
 [node name="CastlePowerSwitch" parent="CastleInterior" unique_id=660489408 instance=ExtResource("5_hgpbq")]
 position = Vector2(-377, -58)
-rule = "Pulleys"
+rule = "Pulleys & PageCastlePowerMechanism"
 
 [node name="ToCastlePaintings" parent="CastleInterior" unique_id=1020294716 instance=ExtResource("8_hdk6o")]
 position = Vector2(-254, -89)
