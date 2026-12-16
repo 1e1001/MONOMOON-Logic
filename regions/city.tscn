@@ -144,7 +144,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityHourglassDoor"
-rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles)"
+rule = "GreenCrystalTiles & BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection5" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1216226749]
@@ -156,7 +156,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityRailPulleyRoom"
-rule = "(CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles)) & AbilitySoulBond & Pulleys & RailPlatforms"
+rule = "GreenCrystalTiles & BlueCrystalTiles & AbilitySoulBond & Pulleys & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection3" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=649784986]
@@ -180,7 +180,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityBelowHourglass"
-rule = "CrystalTiles | GreenCrystalTiles"
+rule = "GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityHourglassDoor" type="Polygon2D" parent="." unique_id=1307407293 groups=["Regions"]]
@@ -267,7 +267,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityTrackEast"
-rule = "CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles)"
+rule = "BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection4" type="Sprite2D" parent="CityTrackMiddle" unique_id=219302393]
@@ -279,7 +279,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityEastDistrict"
-rule = "CrystalTiles | YellowCrystalTiles"
+rule = "YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CitySouthDistrict" type="Polygon2D" parent="." unique_id=2051205963 groups=["Regions"]]
@@ -306,7 +306,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityClimbToUndergroundDrop"
-rule = "CrystalTiles | GreenCrystalTiles"
+rule = "GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection4" type="Sprite2D" parent="CitySouthDistrict" unique_id=1432444779]
@@ -349,7 +349,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityTrackAlcove"
-rule = "(CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles)) & RailPlatforms"
+rule = "BlueCrystalTiles & GreenCrystalTiles & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection5" type="Sprite2D" parent="CityTrackEast" unique_id=699086508]
@@ -361,7 +361,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityEastDistrict"
-rule = "(CrystalTiles | BlueCrystalTiles) & Pulleys"
+rule = "BlueCrystalTiles & Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityTrackAlcove" type="Polygon2D" parent="." unique_id=225063725 groups=["Regions"]]
@@ -421,7 +421,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityUndergroundDropEntrance"
-rule = "(CrystalTiles | GreenCrystalTiles) & CitySouthDistrictGear"
+rule = "GreenCrystalTiles & CitySouthDistrictGear"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityUndergroundDropEntrance" type="Polygon2D" parent="." unique_id=807566479 groups=["Regions"]]
@@ -589,7 +589,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityUndergoundWest"
 bidirectional = true
-rule = "(CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles)) & RailPlatforms"
+rule = "BlueCrystalTiles & GreenCrystalTiles & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityMechTrialStart" type="Polygon2D" parent="." unique_id=1581718319 groups=["Regions"]]
@@ -689,7 +689,7 @@ position = Vector2(2829.9456, 662.6925)
 scale = Vector2(0.7454857, 0.7243775)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "AbilitySoulBond & RideMech & Pulleys & (CrystalTiles | (YellowCrystalTiles & GreenCrystalTiles & BlueCrystalTiles))"
+rule = "AbilitySoulBond & RideMech & Pulleys & YellowCrystalTiles & GreenCrystalTiles & BlueCrystalTiles"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="connection10" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=1815615204]
@@ -937,7 +937,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityMechTrialStart"
-rule = "RideMech & (YellowCrystalTiles | CrystalTiles)"
+rule = "RideMech & YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityBlueAndGreenCrystalGenerators" type="Polygon2D" parent="." unique_id=349002846 groups=["Regions"]]
@@ -994,7 +994,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityConstellationSlab"
 bidirectional = true
-rule = "CityUndergroundWestGear & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
+rule = "CityUndergroundWestGear & BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityMechPreview" type="Polygon2D" parent="." unique_id=638127705 groups=["Regions"]]
@@ -1015,7 +1015,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityConstellationSlab"
 bidirectional = true
-rule = "CityUndergroundWestGear & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
+rule = "CityUndergroundWestGear & BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ActivateMech" type="Sprite2D" parent="CityMechPreview" unique_id=1865245695 groups=["Events"]]
@@ -1044,7 +1044,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityMechPreview"
 bidirectional = true
-rule = "ActivateMech & (CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles))"
+rule = "ActivateMech & BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="checkpoint" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=191978592]
@@ -1087,7 +1087,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityMechRoom"
-rule = "(CrystalTiles | YellowCrystalTiles)"
+rule = "YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ActivateYellowCrystalGenerator" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=1849091010 groups=["Events"]]
@@ -1325,7 +1325,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityOrbTower"
-rule = "CrystalTiles | YellowCrystalTiles"
+rule = "YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection4" type="Sprite2D" parent="CityEastDistrict" unique_id=880338876]
@@ -1337,7 +1337,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityTrackMiddle"
-rule = "CrystalTiles | YellowCrystalTiles"
+rule = "YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection6" type="Sprite2D" parent="CityEastDistrict" unique_id=618278968]
@@ -1483,7 +1483,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityCatacombsEntrance"
-rule = "(AbilityProgressiveRoll*2 & (YellowCrystalTiles | CrystalTiles)) | AbilitySelfInfusion"
+rule = "(AbilityProgressiveRoll*2 & YellowCrystalTiles) | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection2" type="Sprite2D" parent="CityElevatorTop" unique_id=907382179]
@@ -1545,7 +1545,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityBelowHourglassCheckpoint"
-rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles) | (GreenCrystalTiles & AbilitySelfInfusion)"
+rule = "(GreenCrystalTiles & BlueCrystalTiles) | (GreenCrystalTiles & AbilitySelfInfusion)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityEastOfElevator" type="Polygon2D" parent="." unique_id=592961502 groups=["Regions"]]
@@ -1635,7 +1635,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "EngineerTowerOutside"
-rule = "BlueCrystalTiles | CrystalTiles"
+rule = "BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="Quill" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=2108865445]
@@ -1900,7 +1900,7 @@ position = Vector2(3038.5625, 492.375)
 scale = Vector2(0.7031277, 0.69791806)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "Pulleys & RailPlatforms & PipeLevers & Submarine & (CrystalTiles | BlueCrystalTiles | YellowCrystalTiles | GreenCrystalTiles) & Map"
+rule = "Pulleys & RailPlatforms & PipeLevers & Submarine & (BlueCrystalTiles | YellowCrystalTiles | GreenCrystalTiles) & Map"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="EngineerTowerF2" type="Polygon2D" parent="." unique_id=435757366 groups=["Regions"]]
@@ -1965,7 +1965,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityEastOfEntranceCorridorUpper"
 bidirectional = true
-rule = "(GreenCrystalTiles | CrystalTiles) & Pulleys & CityPulleyButton & AbilitySoulBond"
+rule = "GreenCrystalTiles & Pulleys & CityPulleyButton & AbilitySoulBond"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityTopCorridor" type="Polygon2D" parent="." unique_id=1055790301 groups=["Regions"]]
@@ -2023,7 +2023,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityCheckpointSlide"
-rule = "BlueCrystalTiles | CrystalTiles"
+rule = "BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection5" type="Sprite2D" parent="CityPit" unique_id=1832627351]
@@ -2085,7 +2085,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityTopCorridor"
-rule = "(BlueCrystalTiles & GreenCrystalTiles) | CrystalTiles"
+rule = "BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection5" type="Sprite2D" parent="CityCheckpointSlide" unique_id=427716971]
@@ -2145,7 +2145,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityCheckpointSlide"
-rule = "CrystalTiles | (GreenCrystalTiles & BlueCrystalTiles) | ((PullDownCityPulley & AbilitySoulBond) & BlueCrystalTiles)"
+rule = "(GreenCrystalTiles & BlueCrystalTiles) | ((PullDownCityPulley & AbilitySoulBond) & BlueCrystalTiles)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection7" type="Sprite2D" parent="CityDiamondGrid" unique_id=297240354]
@@ -2158,7 +2158,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CitySidePathCorner"
-rule = "Pulleys & CityPulleyButton & (CrystalTiles | BlueCrystalTiles)"
+rule = "Pulleys & CityPulleyButton & BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="DiamondGridChest" type="Sprite2D" parent="CityDiamondGrid" unique_id=491556596 groups=["Events"]]
@@ -2201,7 +2201,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityEntranceLedge"
-rule = "BlueCrystalTiles | CrystalTiles"
+rule = "BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection2" type="Sprite2D" parent="CityEntrance" unique_id=1762776378]

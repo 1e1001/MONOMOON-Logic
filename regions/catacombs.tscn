@@ -1347,8 +1347,7 @@ position = Vector2(2828, 452.99994)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("8_51hix")
 script = ExtResource("9_u61jm")
-rule = "(CrystalTiles | (BlueCrystalTiles & GreenCrystalTiles & YellowCrystalTiles))
-"
+rule = "BlueCrystalTiles & GreenCrystalTiles & YellowCrystalTiles"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="DeepCatacombsFoyer" parent="." unique_id=1025167529 instance=ExtResource("15_m42q7")]

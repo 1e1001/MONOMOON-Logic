@@ -369,6 +369,26 @@ func compress_item(ast: ASTItem) -> Dictionary:
 				}
 			]
 		}
+	if item in [Item.BlueCrystalTiles, Item.GreenCrystalTiles, Item.YellowCrystalTiles]:
+		return {
+			"rule": "Or",
+			"options": [],
+			"filtered_resolution": false,
+			"children": [
+				{
+					"rule": "Has",
+					"options": [{"option": "worlds.monomoon.options.SplitCrystalTiles", "value": 1, "operator": "eq"}],
+					"filtered_resolution": false,
+					"args": {"item_name": item_to_name[item], "count": 1}
+				},
+				{
+					"rule": "Has",
+					"options": [{"option": "worlds.monomoon.options.SplitCrystalTiles", "value": 0, "operator": "eq"}],
+					"filtered_resolution": false,
+					"args": {"item_name": "Crystal Tiles", "count": 1}
+				},
+			]
+		}
 	@warning_ignore("integer_division")
 	if item / 1000 == 12: # ability
 		return {
