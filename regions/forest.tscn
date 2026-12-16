@@ -356,13 +356,6 @@ polygon = PackedVector2Array(-352, -52, -326, -52, -320, -58, -303, -58, -297, -
 uv = PackedVector2Array(-333.5, -51, -269.5, -48, -282.5, -12, -326.5, -9)
 metadata/_edit_lock_ = true
 
-[node name="Location" parent="ForestPorcupineHole" unique_id=632270072 instance=ExtResource("5_dk31j")]
-position = Vector2(-346, -44)
-texture = ExtResource("9_7gcnq")
-location_name = "Den Quill (24,13)"
-location_id = 2007
-rule = "DenForestDoorButton"
-
 [node name="Label" type="Label" parent="ForestPorcupineHole" unique_id=755306278]
 z_index = 3
 offset_left = -262.0
