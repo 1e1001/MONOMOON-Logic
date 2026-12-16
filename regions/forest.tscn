@@ -14,7 +14,6 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
-visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -289,7 +288,7 @@ position = Vector2(-335, -43)
 texture = ExtResource("7_0afre")
 connects_to = "GladeEastBouncyFlowers"
 bidirectional = true
-todo = true
+rule = "ForestSkyDragonBrazier"
 
 [node name="ToForestLibrary" parent="ForestPainting" unique_id=873345190 instance=ExtResource("3_kt866")]
 self_modulate = Color(0, 1, 1, 1)
@@ -356,6 +355,13 @@ color = Color(0, 1, 0, 0.41960785)
 polygon = PackedVector2Array(-352, -52, -326, -52, -320, -58, -303, -58, -297, -64, -290, -64, -272, -46, -244, -46, -244, -56, -229, -56, -229, -46, -218, -46, -211, -39, -211, -20, -279, -20, -285, -26, -340, -26, -340, -38, -352, -38)
 uv = PackedVector2Array(-333.5, -51, -269.5, -48, -282.5, -12, -326.5, -9)
 metadata/_edit_lock_ = true
+
+[node name="Location" parent="ForestPorcupineHole" unique_id=632270072 instance=ExtResource("5_dk31j")]
+position = Vector2(-346, -44)
+texture = ExtResource("9_7gcnq")
+location_name = "Den Quill (24,13)"
+location_id = 2007
+rule = "DenForestDoorButton"
 
 [node name="Label" type="Label" parent="ForestPorcupineHole" unique_id=755306278]
 z_index = 3
@@ -764,3 +770,34 @@ texture = ExtResource("7_0afre")
 connects_to = "ForestCheckpointAboveCampfire"
 bidirectional = true
 rule = "ForestLoneQuillButton"
+
+[node name="ForestSecretOrb" parent="." unique_id=1123126602 instance=ExtResource("1_ihd2k")]
+position = Vector2(92, 233)
+color = Color(1, 0, 1, 0.41960785)
+polygon = PackedVector2Array(-301, -52, -289, -52, -282, -45, -282, -38, -302, -38, -319, -55, -388, -55, -419, -86, -413, -86, -407, -92, -380, -65, -314, -65)
+uv = PackedVector2Array(-309.5, -55, -286.5, -51, -297.5, -29, -309.5, -30)
+
+[node name="Location" parent="ForestSecretOrb" unique_id=2062632941 instance=ExtResource("5_dk31j")]
+position = Vector2(-293, -42)
+texture = ExtResource("8_e4kie")
+hframes = 4
+frame = 2
+location_name = "Den Green Orb (23,13)"
+location_id = 3104
+rule = "True"
+
+[node name="ToGladeEastBouncyFlowers" parent="ForestSecretOrb" unique_id=779110355 instance=ExtResource("3_kt866")]
+position = Vector2(-412.00006, -88.000015)
+rotation = 0.7853982
+texture = ExtResource("7_0afre")
+connects_to = "GladeEastBouncyFlowers"
+bidirectional = true
+rule = "ForestSkyDragonBrazier"
+
+[node name="ToForestPainting" parent="ForestSecretOrb" unique_id=318371262 instance=ExtResource("3_kt866")]
+position = Vector2(-399.00003, -88)
+rotation = 2.3561945
+texture = ExtResource("7_0afre")
+connects_to = "ForestPainting"
+bidirectional = true
+rule = "ForestSkyDragonBrazier"
