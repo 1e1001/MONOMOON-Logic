@@ -440,8 +440,7 @@ self_modulate = Color(0.49803922, 0.49803922, 0.49803922, 1)
 position = Vector2(-1131, 266)
 rotation = 3.1415927
 connects_to = "CoastBelowBubbleLake"
-rule = "Grapplers"
-todo = true
+rule = "Grapplers & BubblePumps"
 
 [node name="Label" type="Label" parent="CoastGrapplerMaze/ToCoastBelowBubbleLake" unique_id=1330844469]
 offset_right = 40.0

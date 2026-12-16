@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="12_4ulee"]
 [ext_resource type="Texture2D" uid="uid://dd5n5hg4cmhaf" path="res://orb-marker.png" id="12_5bk5u"]
 [ext_resource type="PackedScene" uid="uid://csp4oo35tadm6" path="res://region.tscn" id="15_jampu"]
+[ext_resource type="PackedScene" uid="uid://3nhfxa72i73n" path="res://event.tscn" id="16_uu8x1"]
 
 [node name="Lab" type="Node2D" unique_id=811670983]
 metadata/_edit_lock_ = true
@@ -305,6 +306,11 @@ texture = ExtResource("3_tj0tg")
 script = ExtResource("4_64tbe")
 rule = "AbilitySoulBond & RepelStones"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="LabBrazierAccess" parent="LabCollection" unique_id=660489408 instance=ExtResource("16_uu8x1")]
+position = Vector2(11, -21)
+scale = Vector2(0.5, 0.5)
+rule = "True"
 
 [node name="LabCatacombsPath" type="Polygon2D" parent="." unique_id=2021318328 groups=["Regions"]]
 position = Vector2(2146, 554)
