@@ -567,6 +567,7 @@ connects_to = "CastleSpireSternumRight"
 rule = "True"
 
 [node name="FixMoon" parent="CastleSpireMoon" unique_id=2137620401 instance=ExtResource("5_hgpbq")]
+modulate = Color(0, 1, 0, 1)
 position = Vector2(126.25001, -222.75)
 scale = Vector2(0.89583254, 0.85416645)
 rule = "MoonFragment*4"

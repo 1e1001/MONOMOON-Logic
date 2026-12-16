@@ -92,7 +92,7 @@ editor_description = "Requires the 12 events set up, do not touch yet"
 position = Vector2(1, 23)
 location_name = "Complete Crown Constellation"
 location_id = 5007
-rule = "AllFountains & AllVases & AllChests"
+rule = "TheEnd"
 
 [node name="Checkpoint19;16" parent="SkyRuins" unique_id=1055091518 instance=ExtResource("2_161ut")]
 position = Vector2(-40, 83)
@@ -112,6 +112,11 @@ rule = "CliffsFountain & DenFountain & CavernsFountain & CoastFountain"
 [node name="AllChests" parent="SkyRuins" unique_id=1754776112 instance=ExtResource("4_3b2vq")]
 position = Vector2(0, -60)
 rule = "ButtonPageChestCompleted & ChestPage24 & RitualBedChest & DiamondGridChest"
+
+[node name="TheEnd" parent="SkyRuins" unique_id=575932168 instance=ExtResource("4_3b2vq")]
+modulate = Color(0, 1, 0, 1)
+position = Vector2(21, 24)
+rule = "AllFountains & AllVases & AllChests"
 
 [node name="AllVases" parent="SkyRuins" unique_id=2074546907 instance=ExtResource("4_3b2vq")]
 position = Vector2(129, 61)
