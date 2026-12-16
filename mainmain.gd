@@ -5,8 +5,13 @@ const DEBUG = false
 const OUTPUT_LOCATION_NAMES = false
 const PRINT_SPAWN_REACHABLE_LOCATIONS = false
 
-var used_rule_ids: Dictionary[int, Node] = {}
 static var parser := Parser.new()
+
+var used_rule_ids: Dictionary[int, Node] = {}
+var all_locations: Array[int] = []
+
+var falses := 0
+var todos := 0
 
 func _parse_rule(ast: Parser.AST) -> Array[String]:
 	if ast is Parser.ASTItem:
@@ -87,9 +92,16 @@ func verify() -> bool:
 	var connected_regions = get_tree().get_nodes_in_group(&"Regions").duplicate().map(func(r): return String(r.name))
 	for region: Region in get_tree().get_nodes_in_group(&"Regions"):
 		for child in region.get_children():
+			if child is Location:
+				if child.location_id in all_locations:
+					push_error("Duplicate location id")
+					_verified = false
+					continue
+				all_locations.append(child.location_id)
 			if child is LogicalBase:
 				if child.todo:
 					push_error("%s: TODO '%s'" % [child.get_path(), child.editor_description if child.editor_description else "No reason provided."])
+					todos += 1
 					continue
 				
 				if child.rule.strip_edges().is_empty():
@@ -109,9 +121,11 @@ func verify() -> bool:
 				if child.rule.strip_edges().is_empty():
 					push_error("%s: Rule is blank, defaulting to False" % child.get_path())
 					child.rule = "False"
-				if child.rule.strip_edges() == "False" and not child.todo:
-					push_error("%s: False rule" % child.get_path())
-					_verified = false
+				if child.rule.strip_edges() == "False":
+					falses += 1
+					if not child.todo:
+						push_error("%s: False rule" % child.get_path())
+						_verified = false
 			if child is Connection:
 				connected_regions.erase(child.connects_to)
 				if child.connects_to == null or child.connects_to == '':
@@ -303,6 +317,10 @@ func _ready() -> void:
 		file.store_string(JSON.stringify(location_names))
 		file.close()
 	
+	all_locations.sort()
 	prints("Done.")
+	prints(falses, "False rules, and", todos, "TODOs.")
+	prints("Final locations (%d):" % all_locations.size())
+	prints(all_locations)
 	await get_tree().process_frame
 	get_tree().quit(0)

@@ -13,9 +13,11 @@
 [ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="8_she80"]
 [ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="9_uk4yd"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="10_m4ljj"]
+[ext_resource type="PackedScene" uid="uid://5dl0c6gsvm6p" path="res://connection.tscn" id="11_i4wc6"]
 [ext_resource type="Texture2D" uid="uid://66lc7rulx1xo" path="res://quill-marker.png" id="11_otf5x"]
 [ext_resource type="Texture2D" uid="uid://b1602heapupa5" path="res://roll.png" id="13_0oxcg"]
 [ext_resource type="Texture2D" uid="uid://4d8lm425hys2" path="res://canvas.png" id="14_0oxcg"]
+[ext_resource type="PackedScene" uid="uid://c01fvlbxcvbm1" path="res://location.tscn" id="14_t7rid"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_0wuof"]
 line_spacing = 1.0
@@ -87,11 +89,10 @@ position = Vector2(2901, 527.00006)
 rotation = -3.157162
 scale = Vector2(0.4033368, 0.34221599)
 skew = -7.390976e-05
-texture = ExtResource("7_2tn0d")
+texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityDiamondGrid"
-bidirectional = true
-rule = "RailPlatforms"
+rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection4" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1386528336]
@@ -179,7 +180,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityBelowHourglass"
-rule = "GreenCrystalTiles & BlueCrystalTiles"
+rule = "GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityHourglassDoor" type="Polygon2D" parent="." unique_id=1307407293 groups=["Regions"]]
@@ -212,8 +213,6 @@ rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection3" type="Sprite2D" parent="CityHourglassDoor" unique_id=706420728]
-editor_description = "Need to map to here from the jungle switch while  holding moon down"
-modulate = Color(1, 0.14901961, 0.24313726, 1)
 z_index = 1
 position = Vector2(3006, 564.00006)
 rotation = 0.019586444
@@ -223,15 +222,8 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityHourglassRoom"
 bidirectional = true
-todo = true
+rule = "SwampHourglassLever & SwampPainting & (UnlockCatacombsPainting | (UnlockCityPainting & (CrystalTiles | YellowCrystalTiles))) & CityDiamondGridShortcutButton & RailPlatforms & CityRailPulleyRoomButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="Label" type="Label" parent="CityHourglassDoor/connection3" unique_id=1773524580]
-offset_left = -20.797068
-offset_top = -29.912672
-offset_right = 25.202932
-offset_bottom = -6.912672
-text = "TODO"
 
 [node name="CityBelowHourglass" type="Polygon2D" parent="." unique_id=1379287901 groups=["Regions"]]
 position = Vector2(327, 323)
@@ -251,6 +243,13 @@ script = ExtResource("8_she80")
 connects_to = "CityEastDistrict"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Connection" parent="CityBelowHourglass" unique_id=1020294716 instance=ExtResource("11_i4wc6")]
+position = Vector2(2884.9998, 568.99994)
+rotation = 3.1415927
+scale = Vector2(0.495, 0.495)
+connects_to = "CityBelowHourglassCheckpoint"
+rule = "True"
 
 [node name="CityTrackMiddle" type="Polygon2D" parent="." unique_id=1144394208 groups=["Regions"]]
 position = Vector2(224, 468)
@@ -682,7 +681,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityMechTrialMiddleAlcove"
-rule = "BringMechThroughPulleyRoom & SpringPlatforms"
+rule = "BringMechThroughPulleyRoom"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="BringMechThroughPulleyRoom" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=432965995 groups=["Events"]]
@@ -703,7 +702,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityMechTrialEnd"
-rule = "BringMechThroughPulleyRoom & SpringPlatforms & RailPlatforms"
+rule = "BringMechThroughPulleyRoom & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityMechTrialMiddleAlcove" type="Polygon2D" parent="." unique_id=136602002 groups=["Regions"]]
@@ -831,7 +830,7 @@ position = Vector2(2816, 659)
 scale = Vector2(0.7454857, 0.7243775)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "BringMechThroughPulleyRoom & SpringPlatforms & RailPlatforms"
+rule = "BringMechThroughPulleyRoom & RailPlatforms"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="connection9" type="Sprite2D" parent="CityMechTrialEnd" unique_id=420225862]
@@ -938,7 +937,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityMechTrialStart"
-rule = "SpringPlatforms & RideMech & YellowCrystalTiles"
+rule = "RideMech & YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityBlueAndGreenCrystalGenerators" type="Polygon2D" parent="." unique_id=349002846 groups=["Regions"]]
@@ -1194,7 +1193,7 @@ texture = ExtResource("5_amggv")
 script = ExtResource("6_wor10")
 location_name = "City Red Orb (28,5)"
 location_id = 3201
-rule = "True"
+rule = "CrystalTiles | (YellowCrystalTiles & GreenCrystalTiles & BlueCrystalTiles)"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CityConstellationSlab" type="Polygon2D" parent="." unique_id=672601622 groups=["Regions"]]
@@ -1546,7 +1545,7 @@ skew = -7.390976e-05
 texture = ExtResource("9_uk4yd")
 script = ExtResource("8_she80")
 connects_to = "CityBelowHourglassCheckpoint"
-rule = "GreenCrystalTiles & BlueCrystalTiles"
+rule = "(GreenCrystalTiles & BlueCrystalTiles) | (GreenCrystalTiles & AbilitySelfInfusion)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityEastOfElevator" type="Polygon2D" parent="." unique_id=592961502 groups=["Regions"]]
@@ -1752,7 +1751,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 [node name="EngineerTowerPulley" type="Polygon2D" parent="." unique_id=1379903461 groups=["Regions"]]
 position = Vector2(250, -58)
 color = Color(0.69108033, 0, 0.29169127, 0.44705883)
-polygon = PackedVector2Array(3070, 620, 3069, 517, 3039, 517, 3039, 620)
+polygon = PackedVector2Array(3070, 620, 3069, 517, 3039, 517, 3039.0002, 568.9851, 3039, 620)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -1819,6 +1818,13 @@ script = ExtResource("8_she80")
 connects_to = "CityStatueArea"
 rule = "Pulleys & AbilityFrameLocking"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Location" parent="CavernsOrbNook" unique_id=1991404265 instance=ExtResource("14_t7rid")]
+position = Vector2(3006, 492.00003)
+scale = Vector2(0.667, 0.667)
+location_name = "Caverns Green Orb (28,12)"
+location_id = 3101
+rule = "True"
 
 [node name="CityStatueArea" type="Polygon2D" parent="." unique_id=1788651560 groups=["Regions"]]
 position = Vector2(365, -46)
@@ -1894,7 +1900,7 @@ position = Vector2(3038.5625, 492.375)
 scale = Vector2(0.7031277, 0.69791806)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "Pulleys & RailPlatforms & PipeLevers & Map"
+rule = "Pulleys & RailPlatforms & PipeLevers & Submarine & Map"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="EngineerTowerF2" type="Polygon2D" parent="." unique_id=435757366 groups=["Regions"]]
@@ -2105,7 +2111,7 @@ metadata/_custom_type_script = "uid://cq2udgef86y2m"
 [node name="CityDiamondGrid" type="Polygon2D" parent="." unique_id=773199796 groups=["Regions"]]
 position = Vector2(173, 181)
 color = Color(0.17523572, 0.4386871, 0.10639318, 0.44705883)
-polygon = PackedVector2Array(3154, 575, 2961, 575, 2948, 587, 2924, 587, 2918, 593, 2913, 593, 2888, 593, 2883, 587, 2858, 587, 2858, 600, 2875, 600, 2858, 617, 2858, 629, 2882, 629, 2882, 623, 2866, 623, 2882, 606, 2913, 606, 2952, 606, 3095, 606, 3140, 606)
+polygon = PackedVector2Array(3154, 575, 2961, 575, 2948, 587, 2924, 587, 2918, 593, 2913, 593, 2888, 593, 2883, 587, 2858, 587, 2858, 600, 2875, 600, 2858, 617, 2858, 629, 2882, 629, 2882, 626.1748, 2882, 623, 2866, 623, 2882, 606, 2913, 606, 2952, 606, 3095, 606, 3140, 606)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -2127,7 +2133,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityElevatorTop"
 bidirectional = true
-rule = "CityDiamondGridShortcutButton"
+rule = "CityDiamondGridShortcutButton & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="connection6" type="Sprite2D" parent="CityDiamondGrid" unique_id=1209535862]
@@ -2160,7 +2166,7 @@ position = Vector2(3023, 588)
 scale = Vector2(0.8697888, 0.9062506)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding"
+rule = "Map & MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="checkpoint" type="Sprite2D" parent="CityDiamondGrid" unique_id=2030429252]
@@ -2172,6 +2178,12 @@ location_name = "City Checkpoint (26,7)"
 location_id = 10080
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
+
+[node name="ToCityRailPulleyRoom" parent="CityDiamondGrid" unique_id=808862846 instance=ExtResource("11_i4wc6")]
+position = Vector2(2873, 626)
+scale = Vector2(0.402, 0.342)
+connects_to = "CityRailPulleyRoom"
+rule = "True"
 
 [node name="CityEntrance" type="Polygon2D" parent="." unique_id=1312053342 groups=["Regions"]]
 position = Vector2(148, 168)

@@ -14,6 +14,7 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
+visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -356,13 +357,6 @@ polygon = PackedVector2Array(-352, -52, -326, -52, -320, -58, -303, -58, -297, -
 uv = PackedVector2Array(-333.5, -51, -269.5, -48, -282.5, -12, -326.5, -9)
 metadata/_edit_lock_ = true
 
-[node name="Location" parent="ForestPorcupineHole" unique_id=632270072 instance=ExtResource("5_dk31j")]
-position = Vector2(-346, -44)
-texture = ExtResource("9_7gcnq")
-location_name = "Den Quill (24,13)"
-location_id = 2007
-rule = "DenForestDoorButton"
-
 [node name="Label" type="Label" parent="ForestPorcupineHole" unique_id=755306278]
 z_index = 3
 offset_left = -262.0
@@ -386,6 +380,13 @@ position = Vector2(-244, -45)
 rotation = -2.3561945
 connects_to = "ForestPainting"
 rule = "CrossroadsPulleyButton & Pulleys"
+
+[node name="Quill24;13" parent="ForestPorcupineHole" unique_id=552266190 instance=ExtResource("5_dk31j")]
+position = Vector2(-345, -46)
+texture = ExtResource("9_7gcnq")
+location_name = "Den Quill (24,13)"
+location_id = 2007
+rule = "DenForestDoorButton & Porcupines & AbilitySoulBond & CrossroadsPulleyButton & Pulleys"
 
 [node name="ForestTripleButton" parent="." unique_id=557412356 instance=ExtResource("1_ihd2k")]
 position = Vector2(312, 155)
@@ -719,7 +720,7 @@ metadata/_edit_lock_ = true
 [node name="ForestPillar" parent="ForestPillarRegion" unique_id=240592176 instance=ExtResource("3_qa4b8")]
 editor_description = "Unsure about brazier pathing, might be fine but I should ask"
 position = Vector2(-421, -70)
-todo = true
+rule = "ForestSkyDragonBrazier & MapMarkers"
 
 [node name="ForestButtonSoloAcorn" parent="ForestPillarRegion" unique_id=1713179883 instance=ExtResource("3_qa4b8")]
 position = Vector2(-572, -37)
