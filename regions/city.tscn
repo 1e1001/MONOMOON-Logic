@@ -1900,7 +1900,7 @@ position = Vector2(3038.5625, 492.375)
 scale = Vector2(0.7031277, 0.69791806)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "Pulleys & RailPlatforms & PipeLevers & Submarine & (BlueCrystalTiles | YellowCrystalTiles | GreenCrystalTiles) & Map"
+rule = "Pulleys & RailPlatforms & PipeLevers & Submarine & Map"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="EngineerTowerF2" type="Polygon2D" parent="." unique_id=435757366 groups=["Regions"]]
