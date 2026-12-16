@@ -15,7 +15,6 @@
 [node name="SwampWest" type="Node2D" unique_id=1157946197]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=2090219448]
-visible = false
 texture_filter = 1
 offset_left = -755.0
 offset_top = -895.00006
@@ -383,13 +382,11 @@ rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToSwampFrogVaseArea" parent="SwampBelowFrogVase" unique_id=1349031699 instance=ExtResource("5_gp1x3")]
-editor_description = "Unsure if burning this guy's tongue will require Frogs?"
 modulate = Color(1, 0.48333335, 0, 1)
 position = Vector2(400, -42)
 rotation = 4.7054157
 connects_to = "SwampFrogVaseArea"
-rule = "SwampBurnNorthEastThorns & Pulleys"
-todo = true
+rule = "SwampBurnNorthEastThorns & Pulleys & Frogs"
 
 [node name="SwampFrogVaseArea" type="Polygon2D" parent="." unique_id=1069740088 groups=["Regions"]]
 color = Color(1, 0.44466668, 0.01999998, 0.42352942)
