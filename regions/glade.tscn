@@ -234,7 +234,7 @@ rule = "Pulleys"
 modulate = Color(0, 1, 0, 1)
 position = Vector2(-173, -6)
 connects_to = "GladeEastAboveDen"
-rule = "Pulleys | AbilitySelfInfusion"
+rule = "(Pulleys & AbilitySoulBond) | AbilitySelfInfusion"
 
 [node name="ToSkyRuinsEntrance" parent="GladeEastBeforeDenEntrance" unique_id=375274804 instance=ExtResource("6_iuwuh")]
 self_modulate = Color(1, 0, 0, 1)
@@ -471,11 +471,11 @@ rotation = 1.5707964
 connects_to = "GladeAboveStartButton"
 rule = "True"
 
-[node name="ToGladeWestAboveBirdBench" parent="GladeWestBirdBench" unique_id=154525691 instance=ExtResource("6_iuwuh")]
-modulate = Color(0.77254903, 0.25490198, 0.4509804, 1)
+[node name="ToGladeWestAboveWindBlower" parent="GladeWestBirdBench" unique_id=154525691 instance=ExtResource("6_iuwuh")]
+modulate = Color(1, 0, 0, 1)
 position = Vector2(1497, 179)
 rotation = -1.5707964
-connects_to = "GladeWestAboveBirdBench"
+connects_to = "GladeWestAboveWindBlower"
 rule = "BouncyFlowers"
 
 [node name="ToGladeWestBreakableWallByDragon" parent="GladeWestBirdBench" unique_id=1518983970 instance=ExtResource("6_iuwuh")]
@@ -647,7 +647,7 @@ rule = "Pulleys"
 [node name="GladeWestAboveBirdBench" parent="." unique_id=1972666163 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
 color = Color(0.77254903, 0.25490198, 0.4509804, 0.41960785)
-polygon = PackedVector2Array(1345, 143, 1345, 156, 1339, 161, 1339, 174, 1358, 174, 1364, 180, 1375, 180, 1375, 187, 1388, 187, 1388, 175, 1395, 175, 1405, 162, 1417, 162, 1417, 174, 1441, 174, 1453, 186, 1476, 186, 1476, 180, 1509, 180, 1514, 175, 1520, 175, 1520, 156, 1514, 149, 1471, 150, 1465, 143, 1441, 144, 1436, 138, 1351, 138)
+polygon = PackedVector2Array(1345, 143, 1345, 156, 1339, 161, 1339, 174, 1358, 174, 1364, 180, 1375, 180, 1375, 187, 1388, 187, 1388, 175, 1395, 175, 1405, 162, 1417, 162, 1417.018, 138, 1351, 138)
 
 [node name="Quill12;16" parent="GladeWestAboveBirdBench" unique_id=1425745900 instance=ExtResource("3_toh2j")]
 position = Vector2(1349, 168)
@@ -658,9 +658,34 @@ rule = "True"
 
 [node name="ToGladeWestBirdBench" parent="GladeWestAboveBirdBench" unique_id=1129533720 instance=ExtResource("6_iuwuh")]
 modulate = Color(0, 1, 1, 1)
+position = Vector2(1382.9999, 185)
+rotation = 1.5720354
+connects_to = "GladeWestBirdBench"
+rule = "Pulleys & AbilitySoulBond"
+
+[node name="ToGladeWestAboveWindBlower" parent="GladeWestAboveBirdBench" unique_id=1958205893 instance=ExtResource("6_iuwuh")]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(1416, 149)
+connects_to = "GladeWestAboveWindBlower"
+rule = "True"
+
+[node name="GladeWestAboveWindBlower" parent="." unique_id=578586516 instance=ExtResource("1_4b1yi")]
+position = Vector2(-1261, -344)
+color = Color(1, 0, 0, 0.41960785)
+polygon = PackedVector2Array(1417, 174, 1441, 174, 1453, 186, 1476, 186, 1476, 180, 1509, 180, 1514, 175, 1520, 175, 1520, 156, 1514, 149, 1471, 150, 1465, 143, 1441, 144, 1436, 138, 1417.4492, 138.00002)
+
+[node name="ToGladeWestBirdBench" parent="GladeWestAboveWindBlower" unique_id=1569554852 instance=ExtResource("6_iuwuh")]
+modulate = Color(0, 1, 1, 1)
 position = Vector2(1474, 181)
 connects_to = "GladeWestBirdBench"
 rule = "True"
+
+[node name="ToGladeWestAboveBirdBench" parent="GladeWestAboveWindBlower" unique_id=587906295 instance=ExtResource("6_iuwuh")]
+modulate = Color(0.77254903, 0.25490198, 0.4509804, 1)
+position = Vector2(1415, 179)
+rotation = -3.1415927
+connects_to = "GladeWestAboveBirdBench"
+rule = "Pulleys & AbilitySoulBond"
 
 [node name="GladeWestElevatorBench" parent="." unique_id=265599726 instance=ExtResource("1_4b1yi")]
 color = Color(1, 0.5019608, 0, 0.41960785)

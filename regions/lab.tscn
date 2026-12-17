@@ -113,7 +113,7 @@ texture = ExtResource("9_5s1nb")
 script = ExtResource("6_b8g70")
 location_name = "Lab Quill (16,12)"
 location_id = 2023
-rule = "LabGladeDoorSwitch"
+rule = "LabGladeDoorSwitch & AbilitySoulBond"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="ToGladeCastleEntrance" type="Sprite2D" parent="LabMoonshardMap" unique_id=2113785335]
