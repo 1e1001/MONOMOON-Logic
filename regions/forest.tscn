@@ -14,7 +14,6 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
-visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -527,7 +526,7 @@ metadata/_edit_lock_ = true
 
 [node name="ForestAcornLiftButton" parent="ForestSquirrelBySign" unique_id=1052820693 instance=ExtResource("3_qa4b8")]
 position = Vector2(-253, -67)
-rule = "ProgressiveAcornsSquirrels"
+rule = "ProgressiveAcornsSquirrels & AbilitySoulBond"
 
 [node name="ToForestWindBlower" parent="ForestSquirrelBySign" unique_id=543603636 instance=ExtResource("3_kt866")]
 self_modulate = Color(0, 0, 1, 1)
@@ -564,7 +563,7 @@ rule = "True"
 
 [node name="ForestWaterWheelButton" parent="ForestWaterWheel" unique_id=966104501 instance=ExtResource("3_qa4b8")]
 position = Vector2(-336, -143)
-rule = "True"
+rule = "ProgressiveAcornsSquirrels & AbilitySoulBond"
 
 [node name="ToForestSquirrelBySign" parent="ForestWaterWheel" unique_id=1280902207 instance=ExtResource("3_kt866")]
 self_modulate = Color(1, 1, 0, 1)
@@ -637,7 +636,7 @@ rule = "ProgressiveAcornsSquirrels"
 self_modulate = Color(0, 1, 1, 1)
 position = Vector2(-114, -60)
 connects_to = "ForestCheckpointAboveCampfire"
-rule = "ForestAcornForCampfire"
+rule = "ForestAcornForCampfire & AbilitySoulBond"
 
 [node name="ForestDualSquirrels" parent="." unique_id=1671736363 instance=ExtResource("1_ihd2k")]
 position = Vector2(646, 108)
@@ -710,7 +709,7 @@ rule = "True"
 position = Vector2(-257, -135)
 rotation = -1.5707964
 connects_to = "ForestPillarRegion"
-rule = "ProgressiveAcornsSquirrels"
+rule = "ProgressiveAcornsSquirrels & AbilitySoulBond"
 
 [node name="ForestPillarRegion" parent="." unique_id=347323882 instance=ExtResource("1_ihd2k")]
 position = Vector2(679, -35)
@@ -765,7 +764,7 @@ position = Vector2(-362, -53)
 texture = ExtResource("7_0afre")
 connects_to = "ForestSquirrelBelowDragon"
 bidirectional = true
-rule = "(ProgressiveAcornsSquirrels & ForestButtonSoloAcorn) | (AbilityDizzy & AbilityProgressiveRoll * 2)"
+rule = "(ProgressiveAcornsSquirrels & ForestButtonSoloAcorn & AbilitySoulBond) | (AbilityDizzy & AbilityProgressiveRoll * 2)"
 
 [node name="ToForestCheckpointAboveCampfire" parent="ForestLoneQuill" unique_id=2086168151 instance=ExtResource("3_kt866")]
 position = Vector2(-154, -39)
