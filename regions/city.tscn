@@ -1430,6 +1430,15 @@ script = ExtResource("4_ofpae")
 rule = "ActivateYellowCrystalGenerator"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
+[node name="CrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=1496852670 groups=["Events"]]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(2888.0002, 560)
+scale = Vector2(0.9076233, 0.86541826)
+texture = ExtResource("3_8wfmw")
+script = ExtResource("4_ofpae")
+rule = "YellowCrystalTiles & BlueCrystalTiles & GreenCrystalTiles"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
 [node name="BlueCrystalTiles" type="Sprite2D" parent="CityCrystalGenerators" unique_id=437509397 groups=["Events"]]
 modulate = Color(1, 0, 0, 1)
 position = Vector2(2860.0002, 537)
