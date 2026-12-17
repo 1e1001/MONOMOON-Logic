@@ -1301,3 +1301,7 @@ position = Vector2(-23, -139)
 scale = Vector2(-1, -1)
 connects_to = "GladeWestBelowRailing"
 rule = "True"
+
+[node name="GladeWallBroken" parent="GladeWestBreakableWallByDragon" unique_id=102331326 instance=ExtResource("5_wxaf2")]
+position = Vector2(15, -122)
+rule = "True"

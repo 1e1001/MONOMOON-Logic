@@ -342,7 +342,7 @@ modulate = Color(0, 0.6156863, 1, 1)
 position = Vector2(1505, 89)
 rotation = -1.5707964
 connects_to = "GreenhouseTop"
-rule = "RailPlatforms & BoxCrabs & BouncyFlowers"
+rule = "RailPlatforms & ((BoxCrabs & BouncyFlowers) | (GreenhouseButton & BubblePumps & GreenhouseBurnThorns))"
 
 [node name="ToCastleSpirePostGreenhouse" parent="GreenhouseBottom" unique_id=118983188 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.30588236, 0.47843137, 1, 1)
@@ -350,6 +350,21 @@ position = Vector2(1623, 105)
 rotation = -1.5707964
 connects_to = "CastleSpirePostGreenhouse"
 rule = "ButtonCastleSpirePostGreenhouse & Pulleys"
+
+[node name="GreenhouseBurnThorns" parent="GreenhouseBottom" unique_id=816436242 instance=ExtResource("5_hgpbq")]
+editor_description = "split up into multiple events because of the sheer size of the rule"
+position = Vector2(1516, 100)
+rule = "GreenhouseBurnThornsFromGlade | GreenhouseBurnThornsFromCliffs"
+
+[node name="GreenhouseBurnThornsFromGlade" parent="GreenhouseBottom" unique_id=538694940 instance=ExtResource("5_hgpbq")]
+visible = false
+position = Vector2(1531, 100)
+rule = "Braziers & AbilitySoulBond & Pulleys & (AbilitySelfInfusion | AbilityFrameLocking) & (GladeMapButton & (AbilitySelfInfusion | (AbilityDizzy & AbilityProgressiveRoll*1)) & ButtonPulleyAboveStart & BouncyFlowers & GladeWallBroken) | (GladeWarehouseButton & BoxCrabs & ButtonPulleyAboveStart & BouncyFlowers & GladeWallBroken)"
+
+[node name="GreenhouseBurnThornsFromCliffs" parent="GreenhouseBottom" unique_id=764842138 instance=ExtResource("5_hgpbq")]
+visible = false
+position = Vector2(1492, 109)
+rule = "Braziers & AbilitySoulBond & Pulleys & (AbilitySelfInfusion | AbilityFrameLocking) & CliffsPainting & CliffsBlock1ButtonAndBlock & (CliffsIntro3ButtonAndBlock | CliffsEastHubUpperButton) & (CliffsSkyDragonBlockMoved | GladeToCliffsInfusedRoll | GladeFruitToCliffsRoll) & (AbilitySelfInfusion | (ButtonPulleyAboveStart & BouncyFlowers & GladeWallBroken))"
 
 [node name="GreenhouseTop" parent="." unique_id=586168184 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -374,18 +389,18 @@ rule = "True"
 modulate = Color(0.30588236, 0.47843137, 1, 1)
 position = Vector2(1560, 76)
 connects_to = "CastleSpirePostGreenhouse"
-rule = "RailPlatforms & ProgressiveAcornsSquirrels*1 & BubblePumps"
+rule = "RailPlatforms & GreenhouseButton & BubblePumps"
 
-[node name="GreenhouseBurnThorns" parent="GreenhouseTop" unique_id=816436242 instance=ExtResource("5_hgpbq")]
-editor_description = "Extremely long checkpointless path needed. Probably one of the last things to do."
-position = Vector2(1505, 49)
-todo = true
+[node name="GreenhouseButton" parent="GreenhouseTop" unique_id=1124805792 instance=ExtResource("5_hgpbq")]
+editor_description = "if buttonsanity becomes a thing, this button can also be accessed without acorns if you have... itself. (as well as rail platforms, bubble pumps, and the thorns burned)"
+position = Vector2(1509, 49)
+rule = "ProgressiveAcornsSquirrels*1"
 
 [node name="ToCastleNursery" parent="GreenhouseTop" unique_id=1589653165 instance=ExtResource("8_hdk6o")]
 modulate = Color(1, 0, 1, 1)
 position = Vector2(1541, 15)
 connects_to = "CastleNursery"
-rule = "GreenhouseBurnThorns & BubblePumps"
+rule = "GreenhouseBurnThorns & BubblePumps & (ProgressiveAcornsSquirrels*1 | (RailPlatforms & GreenhouseButton))"
 
 [node name="CastleSpirePostGreenhouse" parent="." unique_id=1370035480 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
@@ -587,7 +602,7 @@ modulate = Color(0, 0.6156863, 1, 1)
 position = Vector2(-299, -221)
 rotation = 3.1415927
 connects_to = "GreenhouseTop"
-rule = "GreenhouseBurnThorns"
+rule = "GreenhouseBurnThorns & AbilitySelfInfusion"
 
 [node name="ToCastleSpirePeak" parent="CastleNursery" unique_id=2039030091 instance=ExtResource("8_hdk6o")]
 modulate = Color(0.16862746, 0.101960786, 1, 1)
