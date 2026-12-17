@@ -57,7 +57,7 @@ rotation = 4.705052
 texture = ExtResource("6_xd2u5")
 connects_to = "SwampLeverZone"
 bidirectional = true
-rule = "SpringPlatforms"
+rule = "SpringPlatforms & AbilitySoulBond"
 
 [node name="SwampLeverZone" type="Polygon2D" parent="." unique_id=1622563404 groups=["Regions"]]
 position = Vector2(114, 70)

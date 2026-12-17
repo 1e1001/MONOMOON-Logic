@@ -372,18 +372,35 @@ func compress_item(ast: ASTItem) -> Dictionary:
 	if item in [Item.BlueCrystalTiles, Item.GreenCrystalTiles, Item.YellowCrystalTiles]:
 		return {
 			"rule": "Or",
-			"options": [{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"}],
-			"filtered_resolution": true,
+			"options": [],
+			"filtered_resolution": false,
 			"children": [
+				# unshuffled uses matching event name
 				{
 					"rule": "Has",
-					"options": [{"option": "worlds.monomoon.options.SplitCrystalTiles", "value": 1, "operator": "eq"}],
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 0, "operator": "eq"}
+					],
+					"filtered_resolution": false,
+					"args": {"item_name": Item.find_key(item), "count": 1}
+				},
+				# shuffled and split
+				{
+					"rule": "Has",
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"},
+						{"option": "worlds.monomoon.options.SplitCrystalTiles", "value": 1, "operator": "eq"}
+					],
 					"filtered_resolution": false,
 					"args": {"item_name": item_to_name[item], "count": 1}
 				},
+				# shuffled and unsplit
 				{
 					"rule": "Has",
-					"options": [{"option": "worlds.monomoon.options.SplitCrystalTiles", "value": 0, "operator": "eq"}],
+					"options": [
+						{"option": "worlds.monomoon.options.ShuffleMechanisms", "value": 1, "operator": "eq"},
+						{"option": "worlds.monomoon.options.SplitCrystalTiles", "value": 0, "operator": "eq"}
+					],
 					"filtered_resolution": false,
 					"args": {"item_name": "Crystal Tiles", "count": 1}
 				},

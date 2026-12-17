@@ -14,6 +14,7 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
+visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -319,6 +320,13 @@ rotation = -1.5707964
 connects_to = "ForestSquirrelBySign"
 rule = "PullDownPlatforms | ProgressiveAcornsSquirrels"
 
+[node name="ToForestTripleButton" parent="ForestPainting" unique_id=2056075218 instance=ExtResource("3_kt866")]
+position = Vector2(21, -45)
+rotation = 3.1415927
+scale = Vector2(-1, -1)
+connects_to = "ForestTripleButton"
+rule = "ProgressiveAcornsSquirrels & AbilitySoulBond"
+
 [node name="ForestLibrary" parent="." unique_id=1493309018 instance=ExtResource("1_ihd2k")]
 position = Vector2(3, 116)
 color = Color(0, 1, 1, 0.41960785)
@@ -401,11 +409,9 @@ position = Vector2(-192, -13)
 rule = "ProgressiveAcornsSquirrels"
 
 [node name="ToForestPaintings" parent="ForestTripleButton" unique_id=1912486528 instance=ExtResource("3_kt866")]
-position = Vector2(-272, -23)
+position = Vector2(-272, -6)
 scale = Vector2(-1, -1)
-texture = ExtResource("7_0afre")
 connects_to = "ForestPainting"
-bidirectional = true
 rule = "ProgressiveAcornsSquirrels"
 
 [node name="ForestCheckpointRoom" parent="." unique_id=341570744 instance=ExtResource("1_ihd2k")]
