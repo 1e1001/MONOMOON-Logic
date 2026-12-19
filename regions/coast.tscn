@@ -391,7 +391,7 @@ rule = "True"
 position = Vector2(-834, 311)
 rotation = 0.7853982
 connects_to = "CoastGrapplerOrb"
-rule = "AbilitySelfInfusion | (AbilityDizzy & AbilityProgressiveRoll*1)"
+rule = "AbilitySelfInfusion"
 
 [node name="ToCoastGrapplerTimingPuzzle" parent="CoastBeforeGrapplerMaze" unique_id=1489230263 instance=ExtResource("7_gqd0c")]
 modulate = Color(0, 0.49803922, 1, 1)
