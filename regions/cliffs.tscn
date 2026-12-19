@@ -332,7 +332,7 @@ rotation = 1.5707964
 texture = ExtResource("7_wmnnp")
 script = ExtResource("8_gr5p3")
 connects_to = "CliffsPower"
-rule = "Map"
+rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCliffsSouthwestPuzzles" type="Sprite2D" parent="CliffsObservatory" unique_id=1496043096]
@@ -359,6 +359,15 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 [node name="CliffsPainting" parent="CliffsObservatory" unique_id=807299379 instance=ExtResource("2_708md")]
 position = Vector2(176, 173)
 rule = "True"
+
+[node name="Label" type="Label" parent="CliffsObservatory" unique_id=447583780]
+offset_left = 418.0
+offset_top = 183.0
+offset_right = 730.0
+offset_bottom = 232.0
+scale = Vector2(0.18352379, 0.18352379)
+text = "all three blocks could break this wall
+but only #1 allows you to access east hub"
 
 [node name="CliffsBlockShuffle" type="Polygon2D" parent="." unique_id=917755072 groups=["Regions"]]
 color = Color(0, 0, 1, 0.41960785)
