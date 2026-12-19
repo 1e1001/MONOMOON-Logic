@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="5_amggv"]
 [ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="6_wor10"]
 [ext_resource type="Texture2D" uid="uid://byy018yk32mn2" path="res://connection_bi.png" id="7_2tn0d"]
+[ext_resource type="PackedScene" uid="uid://mje4xli86i0d" path="res://spawnpoint.tscn" id="7_tla2k"]
 [ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="8_she80"]
 [ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="9_uk4yd"]
 [ext_resource type="Texture2D" uid="uid://dlquvbqok1lmk" path="res://checkpoint.png" id="10_m4ljj"]
@@ -75,6 +76,11 @@ script = ExtResource("8_she80")
 connects_to = "CityElevatorTop"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
+
+[node name="Spawnpoint" parent="CityCatacombsEntrance" unique_id=1225598389 instance=ExtResource("7_tla2k")]
+position = Vector2(2917, 542.00006)
+scale = Vector2(0.61538464, 0.61538464)
+game_position = Vector2(9733, 1955)
 
 [node name="CityRailPulleyRoom" type="Polygon2D" parent="." unique_id=1236436951 groups=["Regions"]]
 position = Vector2(154, 280)
@@ -2175,7 +2181,7 @@ position = Vector2(3023, 588)
 scale = Vector2(0.8697888, 0.9062506)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "Map & MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding"
+rule = "Map & MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding & PageConstellationOwl"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="checkpoint" type="Sprite2D" parent="CityDiamondGrid" unique_id=2030429252]
