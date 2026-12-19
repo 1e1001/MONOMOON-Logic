@@ -1178,6 +1178,10 @@ rotation = 3.1415927
 connects_to = "GladeWestPostBrazier"
 rule = "AbilityFrameLocking | AbilitySelfInfusion"
 
+[node name="GladeBrazier" parent="GladeWestBrazier" unique_id=1731224555 instance=ExtResource("5_wxaf2")]
+position = Vector2(129, -316)
+rule = "Braziers"
+
 [node name="GladeWestPostBrazier" parent="." unique_id=944521765 instance=ExtResource("1_4b1yi")]
 color = Color(1, 1, 0, 0.41960785)
 polygon = PackedVector2Array(25, -341, 25.438934, -310.27255, 26, -271, -57, -271, -57, -255, 96, -254, 96, -341)

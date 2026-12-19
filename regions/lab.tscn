@@ -311,7 +311,7 @@ metadata/_custom_type_script = "uid://cq2udgef86y2m"
 [node name="LabBrazierAccess" parent="LabCollection" unique_id=660489408 instance=ExtResource("16_uu8x1")]
 position = Vector2(11, -21)
 scale = Vector2(0.5, 0.5)
-rule = "True"
+rule = "Braziers"
 
 [node name="LabCatacombsPath" type="Polygon2D" parent="." unique_id=2021318328 groups=["Regions"]]
 position = Vector2(2146, 554)

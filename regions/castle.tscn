@@ -227,6 +227,10 @@ position = Vector2(-1860, -242)
 color = Color(1, 0.0627451, 0.078431375, 0.41960785)
 polygon = PackedVector2Array(2044, -81, 2044, -112, 2052, -120, 2093, -120, 2101, -112, 2101, -81)
 
+[node name="CastleBrazier" parent="CastleFireRoom" unique_id=740477477 instance=ExtResource("5_hgpbq")]
+position = Vector2(2075, -90)
+rule = "Braziers"
+
 [node name="CastleSpireBase" parent="." unique_id=2009070149 instance=ExtResource("1_fi8go")]
 position = Vector2(-1860, -242)
 color = Color(1, 0, 1, 0.41960785)

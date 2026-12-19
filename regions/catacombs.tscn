@@ -1443,3 +1443,7 @@ texture = SubResource("AtlasTexture_qcnr4")
 location_name = "Activate Braziers"
 location_id = 8003
 rule = "True"
+
+[node name="CatacombsBraziers" parent="DeepCatacombsCrimsonFlame" unique_id=1620912237 instance=ExtResource("17_q8lbj")]
+position = Vector2(2004, 967)
+rule = "Braziers"

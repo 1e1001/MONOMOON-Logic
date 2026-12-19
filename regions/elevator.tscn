@@ -39,11 +39,11 @@ polygon = PackedVector2Array(12, 656, 12, 686, 92, 686, 92, 656)
 
 [node name="ElevatorButtons" parent="ElevatorSwampFloor" unique_id=660489408 instance=ExtResource("3_wso85")]
 position = Vector2(35, 672)
-rule = "True"
+rule = "PageSkyDragonPuzzleHint"
 
 [node name="ElevatorSecretFloorButton" parent="ElevatorSwampFloor" unique_id=1148778749 instance=ExtResource("3_wso85")]
 position = Vector2(60, 672)
-rule = "ElevatorButtons"
+rule = "ElevatorButtons & (GladeBrazier | CastleBrazier | ForestSkyDragonBrazier | LabBrazierAccess | SwampBurnNorthEastThorns | CatacombsBraziers)"
 
 [node name="ToSwampElevator" parent="ElevatorSwampFloor" unique_id=1394997941 instance=ExtResource("3_0810f")]
 modulate = Color(0.49803922, 0.49803922, 1, 1)
