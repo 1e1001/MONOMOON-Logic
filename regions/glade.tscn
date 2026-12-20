@@ -661,7 +661,7 @@ modulate = Color(0, 1, 1, 1)
 position = Vector2(1382.9999, 185)
 rotation = 1.5720354
 connects_to = "GladeWestBirdBench"
-rule = "Pulleys & AbilitySoulBond"
+rule = "Pulleys"
 
 [node name="ToGladeWestAboveWindBlower" parent="GladeWestAboveBirdBench" unique_id=1958205893 instance=ExtResource("6_iuwuh")]
 modulate = Color(1, 0, 0, 1)
