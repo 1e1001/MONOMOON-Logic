@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="MONOMOON Logic"
-run/main_scene="uid://dm7ovtry64ts"
+run/main_scene="uid://ckijpty8dy85l"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -21,13 +21,20 @@ gdscript/warnings/incompatible_ternary=0
 
 [display]
 
-window/size/mode=1
+window/size/viewport_width=640
+window/size/viewport_height=360
 
 [global_group]
 
 Events=""
 Regions=""
 Spawnpoints=""
+Locations=""
+Connections=""
+
+[layer_names]
+
+2d_physics/layer_1="regions"
 
 [network]
 

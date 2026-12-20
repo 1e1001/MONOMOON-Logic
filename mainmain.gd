@@ -283,7 +283,7 @@ func _validate_spawnpoints() -> bool:
 	
 	return _valid
 
-func _ready() -> void:
+func old_ready() -> void:
 	await get_tree().process_frame
 	await get_tree().process_frame
 	

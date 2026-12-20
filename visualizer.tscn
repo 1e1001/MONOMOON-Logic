@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://ckijpty8dy85l"]
+
+[ext_resource type="Script" uid="uid://b0fy73jqybgqx" path="res://visualizer/map.gd" id="1_701ly"]
+[ext_resource type="PackedScene" uid="uid://dm7ovtry64ts" path="res://mainmain.tscn" id="1_o4in6"]
+[ext_resource type="Script" uid="uid://5u7fdma2fqn5" path="res://visualizer/inventory.gd" id="3_ex5g4"]
+
+[node name="Visualizer" type="TabContainer" unique_id=1276322766]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 1
+
+[node name="Map" type="ScrollContainer" parent="." unique_id=553252398]
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+mouse_force_pass_scroll_events = false
+horizontal_scroll_mode = 2
+vertical_scroll_mode = 2
+script = ExtResource("1_701ly")
+metadata/_tab_index = 0
+metadata/_tab_name = "Map"
+
+[node name="Root" type="Control" parent="Map" unique_id=1961029159]
+custom_minimum_size = Vector2(3848, 1510)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Scaler" type="Control" parent="Map/Root" unique_id=759380265]
+anchors_preset = 0
+offset_right = 3848.0
+offset_bottom = 1510.0
+mouse_filter = 2
+
+[node name="Main" parent="Map/Root/Scaler" unique_id=224307317 instance=ExtResource("1_o4in6")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 315.0
+offset_top = 270.0
+offset_right = 315.0
+offset_bottom = 270.0
+grow_horizontal = 1
+grow_vertical = 1
+mouse_filter = 2
+
+[node name="IndicatorBox" type="PanelContainer" parent="Map/Root" unique_id=1493096261]
+layout_mode = 0
+offset_right = 1.0
+offset_bottom = 23.0
+mouse_filter = 2
+
+[node name="Indicator" type="Label" parent="Map/Root/IndicatorBox" unique_id=1620160238]
+z_index = 10
+layout_mode = 2
+vertical_alignment = 2
+justification_flags = 160
+
+[node name="Inventory" type="ScrollContainer" parent="." unique_id=1735727482]
+layout_mode = 2
+script = ExtResource("3_ex5g4")
+metadata/_tab_index = 1
+
+[node name="GridContainer" type="GridContainer" parent="Inventory" unique_id=460543763]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 2
+
+[node name="Label" type="Label" parent="Inventory/GridContainer" unique_id=2033879259]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Item 1"
+
+[node name="TextEdit" type="TextEdit" parent="Inventory/GridContainer" unique_id=1201877839]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+tab_input_mode = false
+
+[node name="Label2" type="Label" parent="Inventory/GridContainer" unique_id=1911319045]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Item 2"
+
+[node name="TextEdit2" type="TextEdit" parent="Inventory/GridContainer" unique_id=1966887290]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0"
+tab_input_mode = false

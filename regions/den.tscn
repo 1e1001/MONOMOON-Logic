@@ -31,7 +31,7 @@ polygon = PackedVector2Array(2349, 354, 2349, 379, 2375, 379, 2395, 360, 2424, 3
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="Den Checkpoint (21,13)" type="Sprite2D" parent="DenEntrance" unique_id=389321454]
+[node name="Den Checkpoint (21,13)" type="Sprite2D" parent="DenEntrance" unique_id=389321454 groups=["Locations"]]
 position = Vector2(2472.0002, 370.00003)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_snj34")
@@ -41,7 +41,7 @@ location_id = 10002
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToDenPorcupineIntro" type="Sprite2D" parent="DenEntrance" unique_id=296812891]
+[node name="ToDenPorcupineIntro" type="Sprite2D" parent="DenEntrance" unique_id=296812891 groups=["Connections"]]
 modulate = Color(0.5666666, 0, 1, 1)
 z_index = 1
 position = Vector2(2588, 373)
@@ -52,7 +52,7 @@ connects_to = "DenPorcupineIntro"
 rule = "Pulleys & Porcupines"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToGladeEast" type="Sprite2D" parent="DenEntrance" unique_id=182074991]
+[node name="ToGladeEast" type="Sprite2D" parent="DenEntrance" unique_id=182074991 groups=["Connections"]]
 modulate = Color(0, 0.8166666, 1, 1)
 z_index = 1
 position = Vector2(2351.0002, 383)
@@ -69,7 +69,7 @@ polygon = PackedVector2Array(2563, 335, 2563, 344, 2576, 344, 2586, 354, 2586, 3
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenEntrance" type="Sprite2D" parent="DenPorcupineIntro" unique_id=1549623274]
+[node name="ToDenEntrance" type="Sprite2D" parent="DenPorcupineIntro" unique_id=1549623274 groups=["Connections"]]
 modulate = Color(1, 0.39100003, 0.13, 1)
 z_index = 1
 position = Vector2(2570, 340)
@@ -80,7 +80,7 @@ connects_to = "DenEntrance"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Den Checkpoint (22,13)" type="Sprite2D" parent="DenPorcupineIntro" unique_id=1094738227]
+[node name="Den Checkpoint (22,13)" type="Sprite2D" parent="DenPorcupineIntro" unique_id=1094738227 groups=["Locations"]]
 position = Vector2(2627, 362)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_snj34")
@@ -90,7 +90,7 @@ location_id = 10081
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToDenMoleIntro" type="Sprite2D" parent="DenPorcupineIntro" unique_id=109443731]
+[node name="ToDenMoleIntro" type="Sprite2D" parent="DenPorcupineIntro" unique_id=109443731 groups=["Connections"]]
 modulate = Color(0, 0.5795103, 0.8890376, 1)
 z_index = 1
 position = Vector2(2708.0002, 378.99997)
@@ -107,7 +107,7 @@ polygon = PackedVector2Array(2707, 392, 2707, 365, 2720, 365, 2726, 371, 2768, 3
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenPorcupineIntro" type="Sprite2D" parent="DenMoleIntro" unique_id=154726311]
+[node name="ToDenPorcupineIntro" type="Sprite2D" parent="DenMoleIntro" unique_id=154726311 groups=["Connections"]]
 modulate = Color(0.54883343, 0, 0.89, 1)
 z_index = 1
 position = Vector2(2708.0002, 359.00003)
@@ -118,7 +118,7 @@ connects_to = "DenPorcupineIntro"
 rule = "Pulleys & Porcupines"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenBenchRoom" type="Sprite2D" parent="DenMoleIntro" unique_id=1118941228]
+[node name="ToDenBenchRoom" type="Sprite2D" parent="DenMoleIntro" unique_id=1118941228 groups=["Connections"]]
 self_modulate = Color(0, 1, 0.6500001, 1)
 z_index = 1
 position = Vector2(2778, 381)
@@ -135,7 +135,7 @@ polygon = PackedVector2Array(2779, 377, 2779, 385, 2791, 385, 2797, 391, 2785, 4
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenCentralHighPath" type="Sprite2D" parent="DenBenchRoom" unique_id=1447084426]
+[node name="ToDenCentralHighPath" type="Sprite2D" parent="DenBenchRoom" unique_id=1447084426 groups=["Connections"]]
 self_modulate = Color(0.98333335, 1, 0, 1)
 z_index = 1
 position = Vector2(2778.145, 453.78125)
@@ -147,7 +147,7 @@ bidirectional = true
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenWestOfBench" type="Sprite2D" parent="DenBenchRoom" unique_id=611354994]
+[node name="ToDenWestOfBench" type="Sprite2D" parent="DenBenchRoom" unique_id=611354994 groups=["Connections"]]
 modulate = Color(0.9, 0.108, 0.108, 1)
 z_index = 1
 position = Vector2(2631, 433.00003)
@@ -158,7 +158,7 @@ connects_to = "DenWestOfBench"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenEastOfBench" type="Sprite2D" parent="DenBenchRoom" unique_id=1825716620]
+[node name="ToDenEastOfBench" type="Sprite2D" parent="DenBenchRoom" unique_id=1825716620 groups=["Connections"]]
 modulate = Color(0.9, 0.108, 0.108, 1)
 z_index = 1
 position = Vector2(2796.0002, 416)
@@ -169,7 +169,7 @@ connects_to = "DenEastOfBench"
 rule = "DenEOBShortcut"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Den Checkpoint (23,12)" type="Sprite2D" parent="DenBenchRoom" unique_id=2088679926]
+[node name="Den Checkpoint (23,12)" type="Sprite2D" parent="DenBenchRoom" unique_id=2088679926 groups=["Locations"]]
 position = Vector2(2725.0002, 435)
 scale = Vector2(0.42307693, 0.42307693)
 texture = ExtResource("3_snj34")
@@ -185,7 +185,7 @@ polygon = PackedVector2Array(2630, 413, 2630, 445, 2617, 445, 2611, 451, 2527, 4
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenBenchRoom" type="Sprite2D" parent="DenWestOfBench" unique_id=396510036]
+[node name="ToDenBenchRoom" type="Sprite2D" parent="DenWestOfBench" unique_id=396510036 groups=["Connections"]]
 modulate = Color(0.1872, 0.9, 0.108, 1)
 z_index = 1
 position = Vector2(2630.0002, 418.00003)
@@ -196,7 +196,7 @@ connects_to = "DenBenchRoom"
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenCentralHighPath" type="Sprite2D" parent="DenWestOfBench" unique_id=2126447099]
+[node name="ToDenCentralHighPath" type="Sprite2D" parent="DenWestOfBench" unique_id=2126447099 groups=["Connections"]]
 modulate = Color(0.9, 0.5304, 0.108, 1)
 z_index = 1
 position = Vector2(2489, 467.00003)
@@ -207,7 +207,7 @@ connects_to = "DenCentralHighPath"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenNearLabElevator" type="Sprite2D" parent="DenWestOfBench" unique_id=148624582]
+[node name="ToDenNearLabElevator" type="Sprite2D" parent="DenWestOfBench" unique_id=148624582 groups=["Connections"]]
 self_modulate = Color(0.5999999, 0, 1, 1)
 z_index = 1
 position = Vector2(2329.0002, 453.99997)
@@ -218,7 +218,7 @@ connects_to = "DenNearLabElevator"
 rule = "Porcupines"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Den Checkpoint (21,12)" type="Sprite2D" parent="DenWestOfBench" unique_id=1091574330]
+[node name="Den Checkpoint (21,12)" type="Sprite2D" parent="DenWestOfBench" unique_id=1091574330 groups=["Locations"]]
 position = Vector2(2434, 441)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_snj34")
@@ -228,7 +228,7 @@ location_id = 10005
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="Den Yellow Orb (21,13)" type="Sprite2D" parent="DenWestOfBench" unique_id=60056891]
+[node name="Den Yellow Orb (21,13)" type="Sprite2D" parent="DenWestOfBench" unique_id=60056891 groups=["Locations"]]
 position = Vector2(2415, 384)
 scale = Vector2(0.75, 0.75)
 texture = ExtResource("7_ec2un")
@@ -252,7 +252,7 @@ script = ExtResource("8_ec2un")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToDenBenchRoom" type="Sprite2D" parent="DenEastOfBench" unique_id=1378036292]
+[node name="ToDenBenchRoom" type="Sprite2D" parent="DenEastOfBench" unique_id=1378036292 groups=["Connections"]]
 modulate = Color(0.1872, 0.9, 0.108, 1)
 z_index = 1
 position = Vector2(2804.0002, 429)
@@ -263,7 +263,7 @@ connects_to = "DenBenchRoom"
 rule = "RailPlatforms & DenEOBShortcut"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenCentralRailsEast" type="Sprite2D" parent="DenEastOfBench" unique_id=353457202]
+[node name="ToDenCentralRailsEast" type="Sprite2D" parent="DenEastOfBench" unique_id=353457202 groups=["Connections"]]
 editor_description = "Event DenEOBPulley (to the right of this) will block this path with a Pulley."
 modulate = Color(0.108, 0.108, 0.9, 1)
 z_index = 1
@@ -276,7 +276,7 @@ rule = "Pulleys"
 todo = true
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenButtonNearForest" type="Sprite2D" parent="DenEastOfBench" unique_id=827268933]
+[node name="ToDenButtonNearForest" type="Sprite2D" parent="DenEastOfBench" unique_id=827268933 groups=["Connections"]]
 self_modulate = Color(0.9000001, 0, 1, 1)
 z_index = 1
 position = Vector2(2833.9998, 412)
@@ -294,7 +294,7 @@ polygon = PackedVector2Array(2328, 450, 2328, 457, 2298, 457, 2298, 451, 2292, 4
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToLabElevator" type="Sprite2D" parent="DenNearLabElevator" unique_id=980334740]
+[node name="ToLabElevator" type="Sprite2D" parent="DenNearLabElevator" unique_id=980334740 groups=["Connections"]]
 self_modulate = Color(0.111600004, 0.93, 0.76631993, 1)
 z_index = 1
 position = Vector2(2274, 434.99997)
@@ -312,7 +312,7 @@ polygon = PackedVector2Array(2647, 443, 2653, 443, 2659, 449, 2778, 450, 2778, 4
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenWestOfBench" type="Sprite2D" parent="DenCentralHighPath" unique_id=956603089]
+[node name="ToDenWestOfBench" type="Sprite2D" parent="DenCentralHighPath" unique_id=956603089 groups=["Connections"]]
 modulate = Color(0.95, 0.03800002, 0.03800002, 1)
 position = Vector2(2473.0002, 467)
 rotation = -1.5721998
@@ -322,7 +322,7 @@ connects_to = "DenWestOfBench"
 rule = "Moles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenCentralRailsWest" type="Sprite2D" parent="DenCentralHighPath" unique_id=905969515]
+[node name="ToDenCentralRailsWest" type="Sprite2D" parent="DenCentralHighPath" unique_id=905969515 groups=["Connections"]]
 modulate = Color(0.03800002, 0.93480027, 0.95, 1)
 z_index = 1
 position = Vector2(2607, 488.00003)
@@ -333,7 +333,7 @@ connects_to = "DenCentralRailsWest"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Den Checkpoint (23,11)" type="Sprite2D" parent="DenCentralHighPath" unique_id=1260690209]
+[node name="Den Checkpoint (23,11)" type="Sprite2D" parent="DenCentralHighPath" unique_id=1260690209 groups=["Locations"]]
 position = Vector2(2678, 483)
 scale = Vector2(0.42307693, 0.42307693)
 texture = ExtResource("3_snj34")
@@ -343,7 +343,7 @@ location_id = 10006
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="Den Quill (23,12)" type="Sprite2D" parent="DenCentralHighPath" unique_id=381376637]
+[node name="Den Quill (23,12)" type="Sprite2D" parent="DenCentralHighPath" unique_id=381376637 groups=["Locations"]]
 position = Vector2(2650, 446)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_ec2un")
@@ -359,7 +359,7 @@ polygon = PackedVector2Array(2502, 487, 2510, 487, 2510, 504, 2515, 509, 2552.02
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenCentralHighPath" type="Sprite2D" parent="DenCentralLowPath" unique_id=216086897]
+[node name="ToDenCentralHighPath" type="Sprite2D" parent="DenCentralLowPath" unique_id=216086897 groups=["Connections"]]
 self_modulate = Color(1, 0.98333335, 0, 1)
 position = Vector2(2509, 486)
 rotation = -7.8388014
@@ -371,7 +371,7 @@ bidirectional = true
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenMoleBouncePuzzle" type="Sprite2D" parent="DenCentralLowPath" unique_id=1992791062]
+[node name="ToDenMoleBouncePuzzle" type="Sprite2D" parent="DenCentralLowPath" unique_id=1992791062 groups=["Connections"]]
 self_modulate = Color(1.1551381e-06, 0.9480087, 0.76242876, 1)
 z_index = 1
 position = Vector2(2688.0002, 567)
@@ -383,7 +383,7 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Den Green Orb (22,10)" type="Sprite2D" parent="DenCentralLowPath" unique_id=1335053442]
+[node name="Den Green Orb (22,10)" type="Sprite2D" parent="DenCentralLowPath" unique_id=1335053442 groups=["Locations"]]
 editor_description = "Requires 2 Catacombs events"
 position = Vector2(2630, 548)
 scale = Vector2(0.5, 0.5)
@@ -400,7 +400,7 @@ polygon = PackedVector2Array(2689, 557, 2695, 557, 2700, 552, 2700, 540, 2750, 5
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="Den Quill (23,10)" type="Sprite2D" parent="DenMoleBouncePuzzle" unique_id=1831424606]
+[node name="Den Quill (23,10)" type="Sprite2D" parent="DenMoleBouncePuzzle" unique_id=1831424606 groups=["Locations"]]
 position = Vector2(2745, 546)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_ec2un")
@@ -416,7 +416,7 @@ polygon = PackedVector2Array(2717, 510, 2717, 518, 2727, 518, 2727, 512, 2747, 5
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenCentralRailsEast" type="Sprite2D" parent="DenCavernsEntrance" unique_id=1010426257]
+[node name="ToDenCentralRailsEast" type="Sprite2D" parent="DenCavernsEntrance" unique_id=1010426257 groups=["Connections"]]
 modulate = Color(0.1333332, 0, 1, 1)
 z_index = 1
 position = Vector2(2761, 510.99997)
@@ -427,7 +427,7 @@ connects_to = "DenCentralRailsEast"
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCavernsEntrance" type="Sprite2D" parent="DenCavernsEntrance" unique_id=643638324]
+[node name="ToCavernsEntrance" type="Sprite2D" parent="DenCavernsEntrance" unique_id=643638324 groups=["Connections"]]
 self_modulate = Color(0.25, 0, 1, 1)
 z_index = 1
 position = Vector2(2871.0002, 537)
@@ -445,7 +445,7 @@ polygon = PackedVector2Array(2767, 491, 2713, 491, 2708, 485, 2705, 485, 2705, 5
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenCentralRailsWest" type="Sprite2D" parent="DenCentralRailsEast" unique_id=1141649625]
+[node name="ToDenCentralRailsWest" type="Sprite2D" parent="DenCentralRailsEast" unique_id=1141649625 groups=["Connections"]]
 self_modulate = Color(0, 0.7666669, 1, 1)
 z_index = 1
 position = Vector2(2704, 498.00003)
@@ -457,7 +457,7 @@ bidirectional = true
 rule = "RailPlatforms & Porcupines"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToDenCanvernsEntrance" type="Sprite2D" parent="DenCentralRailsEast" unique_id=1904639953]
+[node name="ToDenCanvernsEntrance" type="Sprite2D" parent="DenCentralRailsEast" unique_id=1904639953 groups=["Connections"]]
 modulate = Color(0.6833334, 0, 1, 1)
 position = Vector2(2858, 513)
 rotation = 1.5660138
@@ -475,7 +475,7 @@ script = ExtResource("8_ec2un")
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToDenEastOfBench" type="Sprite2D" parent="DenCentralRailsEast" unique_id=668429404]
+[node name="ToDenEastOfBench" type="Sprite2D" parent="DenCentralRailsEast" unique_id=668429404 groups=["Connections"]]
 editor_description = "Depends on implementation of Pulleys"
 modulate = Color(1, 0, 0, 1)
 position = Vector2(2797, 478)
@@ -492,7 +492,7 @@ polygon = PackedVector2Array(2705, 485, 2705, 510, 2552, 510, 2552, 509, 2526, 5
 script = ExtResource("2_hdaxq")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToDenCentralLowPath" type="Sprite2D" parent="DenCentralRailsWest" unique_id=527462262]
+[node name="ToDenCentralLowPath" type="Sprite2D" parent="DenCentralRailsWest" unique_id=527462262 groups=["Connections"]]
 modulate = Color(0.17480001, 0.95, 0.03800002, 1)
 z_index = 1
 position = Vector2(2542, 508.00003)

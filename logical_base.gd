@@ -1,6 +1,10 @@
 class_name LogicalBase
 extends Sprite2D
 
+func _ready():
+	if self.get_groups().is_empty():
+		print("invalid logical ", get_parent().name, "/", self.name)
+
 ##SYNTAX:[br]
 ##* True[br]
 ##For places that can always be reached[br]

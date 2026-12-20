@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://v2v3241bfmf5" path="res://connection.png" id="1_glxpn"]
 [ext_resource type="Script" uid="uid://djqwu0wreu0k2" path="res://connection.gd" id="2_qnsj0"]
 
-[node name="Connection" type="Sprite2D" unique_id=1020294716]
+[node name="Connection" type="Sprite2D" unique_id=1020294716 groups=["Connections"]]
 z_index = 1
 texture_filter = 1
 texture = ExtResource("1_glxpn")

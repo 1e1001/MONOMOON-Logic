@@ -74,7 +74,7 @@ rotation = 6.279388
 connects_to = "SwampAboveLever"
 rule = "SwampAboveLeverButton"
 
-[node name="Swamp Checkpoint (6,9)" type="Sprite2D" parent="SwampLeverZone" unique_id=1500614458]
+[node name="Swamp Checkpoint (6,9)" type="Sprite2D" parent="SwampLeverZone" unique_id=1500614458 groups=["Locations"]]
 position = Vector2(-31.000008, -51.999996)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("7_gp1x3")
@@ -84,7 +84,7 @@ location_id = 10030
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="Swamp Checkpoint (5,8)" type="Sprite2D" parent="SwampLeverZone" unique_id=1103057327]
+[node name="Swamp Checkpoint (5,8)" type="Sprite2D" parent="SwampLeverZone" unique_id=1103057327 groups=["Locations"]]
 position = Vector2(-107, 8.000004)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("7_gp1x3")
@@ -139,7 +139,7 @@ rotation = 3.7947211
 connects_to = "SwampLongPlatformStart"
 rule = "SpringPlatforms & SwampAboveLeverButton"
 
-[node name="Swamp Quill (7,9)" type="Sprite2D" parent="SwampAboveLever" unique_id=1762413996]
+[node name="Swamp Quill (7,9)" type="Sprite2D" parent="SwampAboveLever" unique_id=1762413996 groups=["Locations"]]
 position = Vector2(-24.000008, 21)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("9_xprck")
@@ -162,7 +162,7 @@ rotation = 1.5675254
 connects_to = "SwampLeverZone"
 rule = "True"
 
-[node name="Swamp Checkpoint (4,10)" type="Sprite2D" parent="SwampLongPlatformStart" unique_id=754362369]
+[node name="Swamp Checkpoint (4,10)" type="Sprite2D" parent="SwampLongPlatformStart" unique_id=754362369 groups=["Locations"]]
 position = Vector2(-107.99999, -49)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("7_gp1x3")
@@ -318,7 +318,7 @@ connects_to = "SwampNearCoastArmadilloWall"
 bidirectional = true
 rule = "SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & SpringPlatforms & AbilitySoulBond"
 
-[node name="Swamp Quill (3,9)" type="Sprite2D" parent="SwampNearCoastFeather" unique_id=1480007528]
+[node name="Swamp Quill (3,9)" type="Sprite2D" parent="SwampNearCoastFeather" unique_id=1480007528 groups=["Locations"]]
 position = Vector2(-265, -10.999998)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("9_xprck")
@@ -355,7 +355,7 @@ polygon = PackedVector2Array(-251, -116, -251, -83, -248, -83, -230, -101, -212,
 script = ExtResource("2_xulup")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="Swamp Blue Orb (4,11)" type="Sprite2D" parent="SwampFireGravOrb" unique_id=1866812633]
+[node name="Swamp Blue Orb (4,11)" type="Sprite2D" parent="SwampFireGravOrb" unique_id=1866812633 groups=["Locations"]]
 position = Vector2(-165, -120)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("11_6dbar")
@@ -372,7 +372,7 @@ polygon = PackedVector2Array(164, -67, 164, -42, 262, -41, 280, -59, 324, -59, 3
 script = ExtResource("2_xulup")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="Swamp Checkpoint (7,10)" type="Sprite2D" parent="SwampBelowFrogVase" unique_id=1226457116]
+[node name="Swamp Checkpoint (7,10)" type="Sprite2D" parent="SwampBelowFrogVase" unique_id=1226457116 groups=["Locations"]]
 position = Vector2(236, -48)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("7_gp1x3")

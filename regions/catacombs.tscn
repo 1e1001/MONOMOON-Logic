@@ -52,7 +52,7 @@ script = ExtResource("9_u61jm")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="SkullRelic" type="Sprite2D" parent="CatacombsEntrance" unique_id=1831424606]
+[node name="SkullRelic" type="Sprite2D" parent="CatacombsEntrance" unique_id=1831424606 groups=["Locations"]]
 position = Vector2(2968, 680)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_gp06o")
@@ -62,7 +62,7 @@ location_id = 5000
 rule = "Braziers & LabBrazierAccess & LabLiftButton1 & LabLiftButton2 & Catacombs20;10Gear"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToDenCentralLowPath" type="Sprite2D" parent="CatacombsEntrance" unique_id=1904639953]
+[node name="ToDenCentralLowPath" type="Sprite2D" parent="CatacombsEntrance" unique_id=1904639953 groups=["Connections"]]
 position = Vector2(2748.9995, 544.00006)
 rotation = -0.0051784515
 scale = Vector2(0.6447754, 0.64019394)
@@ -73,7 +73,7 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsEntrance" unique_id=1032548201]
+[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsEntrance" unique_id=1032548201 groups=["Connections"]]
 z_index = 1
 position = Vector2(2664, 593.00006)
 rotation = -0.0051784515
@@ -85,7 +85,7 @@ bidirectional = true
 rule = "Catacombs20;10Gear"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsDenShortcut" type="Sprite2D" parent="CatacombsEntrance" unique_id=2027990697]
+[node name="ToCatacombsDenShortcut" type="Sprite2D" parent="CatacombsEntrance" unique_id=2027990697 groups=["Connections"]]
 z_index = 1
 position = Vector2(2752.0002, 580.99994)
 rotation = -0.010320107
@@ -97,7 +97,7 @@ connects_to = "CatacombsDenShortcut"
 rule = "SlidingTiles & CatacombsEntranceSecretButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CatacombsCheckpoint23;9" type="Sprite2D" parent="CatacombsEntrance" unique_id=1324856489]
+[node name="CatacombsCheckpoint23;9" type="Sprite2D" parent="CatacombsEntrance" unique_id=1324856489 groups=["Locations"]]
 position = Vector2(2930.0002, 690.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_8t4ic")
@@ -107,7 +107,7 @@ location_id = 10007
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCatacombsWestOfReaperNook" type="Sprite2D" parent="CatacombsEntrance" unique_id=1195432192]
+[node name="ToCatacombsWestOfReaperNook" type="Sprite2D" parent="CatacombsEntrance" unique_id=1195432192 groups=["Connections"]]
 z_index = 1
 position = Vector2(2853.0002, 658)
 rotation = 3.1415927
@@ -143,7 +143,7 @@ script = ExtResource("9_u61jm")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToDenCentralLowPath" type="Sprite2D" parent="CatacombsDenShortcut" unique_id=349820390]
+[node name="ToDenCentralLowPath" type="Sprite2D" parent="CatacombsDenShortcut" unique_id=349820390 groups=["Connections"]]
 position = Vector2(2718.0002, 549)
 rotation = -3.141774
 scale = Vector2(0.6447754, 0.64019394)
@@ -154,7 +154,7 @@ bidirectional = true
 rule = "CatacombsDenShortcutButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsEntrance" type="Sprite2D" parent="CatacombsDenShortcut" unique_id=1952943178]
+[node name="ToCatacombsEntrance" type="Sprite2D" parent="CatacombsDenShortcut" unique_id=1952943178 groups=["Connections"]]
 position = Vector2(2667.0002, 552.99994)
 rotation = 3.130716
 scale = Vector2(0.41573524, 0.40984836)
@@ -165,7 +165,7 @@ connects_to = "CatacombsEntrance"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CatacombsCheckpoint21;10" type="Sprite2D" parent="CatacombsDenShortcut" unique_id=1951297000]
+[node name="CatacombsCheckpoint21;10" type="Sprite2D" parent="CatacombsDenShortcut" unique_id=1951297000 groups=["Locations"]]
 position = Vector2(2680.0002, 553)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_8t4ic")
@@ -182,7 +182,7 @@ polygon = PackedVector2Array(2684, 541, 2667, 541, 2667, 528, 2679, 528, 2679, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsWestOfReaperNook" unique_id=753219035]
+[node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsWestOfReaperNook" unique_id=753219035 groups=["Connections"]]
 z_index = 1
 position = Vector2(2684.0002, 550.00006)
 rotation = 3.1415927
@@ -194,7 +194,7 @@ connects_to = "CatacombsSouthOfEntrance"
 rule = "SlidingTiles & ButtonNearReaper"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsEntrance2" type="Sprite2D" parent="CatacombsWestOfReaperNook" unique_id=311261795]
+[node name="ToCatacombsEntrance2" type="Sprite2D" parent="CatacombsWestOfReaperNook" unique_id=311261795 groups=["Connections"]]
 z_index = 1
 position = Vector2(2706, 558)
 rotation = 1.5714545
@@ -221,7 +221,7 @@ script = ExtResource("9_u61jm")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsCatacombsCorridorNearEntrance" type="Sprite2D" parent="CatacombsSouthOfEntrance" unique_id=1319410821]
+[node name="ToCatacombsCatacombsCorridorNearEntrance" type="Sprite2D" parent="CatacombsSouthOfEntrance" unique_id=1319410821 groups=["Connections"]]
 z_index = 1
 position = Vector2(2620.0002, 558)
 rotation = 3.1415927
@@ -233,7 +233,7 @@ connects_to = "CatacombsCorridorNearEntrance"
 rule = "(SlidingTiles & CatacombsSouthOfEntranceButton) | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsWestOfReaperNook" type="Sprite2D" parent="CatacombsSouthOfEntrance" unique_id=905363426]
+[node name="ToCatacombsWestOfReaperNook" type="Sprite2D" parent="CatacombsSouthOfEntrance" unique_id=905363426 groups=["Connections"]]
 z_index = 1
 position = Vector2(2740, 563)
 rotation = 6.270334
@@ -245,7 +245,7 @@ connects_to = "CatacombsWestOfReaperNook"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsSecretButtonRoom" type="Sprite2D" parent="CatacombsSouthOfEntrance" unique_id=887303829]
+[node name="ToCatacombsSecretButtonRoom" type="Sprite2D" parent="CatacombsSouthOfEntrance" unique_id=887303829 groups=["Connections"]]
 z_index = 1
 position = Vector2(2625.0002, 527)
 rotation = 3.1415927
@@ -272,7 +272,7 @@ script = ExtResource("9_u61jm")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsSecretButtonRoom" unique_id=244753774]
+[node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsSecretButtonRoom" unique_id=244753774 groups=["Connections"]]
 z_index = 1
 position = Vector2(2625, 533)
 rotation = 6.2775683
@@ -291,7 +291,7 @@ polygon = PackedVector2Array(2620, 558, 2620, 565, 2596, 565, 2578, 547, 2578, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsCorridorNearEntrance" unique_id=968727729]
+[node name="ToCatacombsSouthOfEntrance" type="Sprite2D" parent="CatacombsCorridorNearEntrance" unique_id=968727729 groups=["Connections"]]
 z_index = 1
 position = Vector2(2620, 563)
 rotation = 6.2775683
@@ -303,7 +303,7 @@ connects_to = "CatacombsSouthOfEntrance"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsGrabberButtonRoom" type="Sprite2D" parent="CatacombsCorridorNearEntrance" unique_id=910697022]
+[node name="ToCatacombsGrabberButtonRoom" type="Sprite2D" parent="CatacombsCorridorNearEntrance" unique_id=910697022 groups=["Connections"]]
 z_index = 1
 position = Vector2(2567, 529)
 rotation = 3.1496782
@@ -322,7 +322,7 @@ polygon = PackedVector2Array(2602, 577, 2597, 583, 2579, 583, 2574, 577, 2567, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsCorridorNearEntrance" type="Sprite2D" parent="CatacombsGrabberButtonRoom" unique_id=2045473726]
+[node name="ToCatacombsCorridorNearEntrance" type="Sprite2D" parent="CatacombsGrabberButtonRoom" unique_id=2045473726 groups=["Connections"]]
 z_index = 1
 position = Vector2(2610, 538.00006)
 rotation = 6.2775683
@@ -334,7 +334,7 @@ connects_to = "CatacombsCorridorNearEntrance"
 rule = "Grabbers"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsVerticalCorridor" type="Sprite2D" parent="CatacombsGrabberButtonRoom" unique_id=111253744]
+[node name="ToCatacombsVerticalCorridor" type="Sprite2D" parent="CatacombsGrabberButtonRoom" unique_id=111253744 groups=["Connections"]]
 z_index = 1
 position = Vector2(2556, 542)
 rotation = 3.1496782
@@ -361,7 +361,7 @@ polygon = PackedVector2Array(2612, 582, 2581, 582, 2575, 576, 2533, 576, 2533, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1045705364]
+[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1045705364 groups=["Connections"]]
 z_index = 1
 position = Vector2(2592.9966, 581.49786)
 rotation = 1.5638056
@@ -372,7 +372,7 @@ connects_to = "Catacombs20;10"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsEastOfPotTop" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1818315451]
+[node name="ToCatacombsEastOfPotTop" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1818315451 groups=["Connections"]]
 z_index = 1
 position = Vector2(2573.752, 534.4466)
 rotation = -1.5736935
@@ -383,7 +383,7 @@ connects_to = "CatacombsEastOfPotTop"
 rule = "Moles | (Grabbers & (AbilityFrameLocking & Map))"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsEastOfPotLedge" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1380074093]
+[node name="ToCatacombsEastOfPotLedge" type="Sprite2D" parent="CatacombsEastOfPotBottom" unique_id=1380074093 groups=["Connections"]]
 z_index = 1
 position = Vector2(2540, 534)
 rotation = -1.554425
@@ -401,7 +401,7 @@ polygon = PackedVector2Array(2579, 559, 2573, 559, 2573, 564, 2567, 564, 2567, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsEastOfPotBottom" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=1282136801]
+[node name="ToCatacombsEastOfPotBottom" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=1282136801 groups=["Connections"]]
 z_index = 1
 position = Vector2(2587.0002, 565)
 rotation = -4.6956024
@@ -420,7 +420,7 @@ script = ExtResource("9_u61jm")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsPot" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=1034084121]
+[node name="ToCatacombsPot" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=1034084121 groups=["Connections"]]
 z_index = 1
 position = Vector2(2537, 558)
 rotation = -3.1394567
@@ -431,7 +431,7 @@ connects_to = "CatacombsPot"
 rule = "Grabbers & BoxCrabs"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsEastOfPotTop" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=683042290]
+[node name="ToCatacombsEastOfPotTop" type="Sprite2D" parent="CatacombsEastOfPotLedge" unique_id=683042290 groups=["Connections"]]
 z_index = 1
 position = Vector2(2594.9998, 544)
 rotation = -6.278167
@@ -464,7 +464,7 @@ polygon = PackedVector2Array(2558, 563, 2519, 563, 2519, 538, 2599, 538, 2605, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsEastOfPotBottom" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=1401674436]
+[node name="ToCatacombsEastOfPotBottom" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=1401674436 groups=["Connections"]]
 z_index = 1
 position = Vector2(2540.3774, 563.0063)
 rotation = -4.6956024
@@ -475,7 +475,7 @@ connects_to = "CatacombsEastOfPotBottom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsEastOfPotLedge" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=679942205]
+[node name="ToCatacombsEastOfPotLedge" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=679942205 groups=["Connections"]]
 z_index = 1
 position = Vector2(2519, 550)
 rotation = -3.149514
@@ -494,7 +494,7 @@ script = ExtResource("9_u61jm")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToDenCentralHighPath" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=201129493]
+[node name="ToDenCentralHighPath" type="Sprite2D" parent="CatacombsEastOfPotTop" unique_id=201129493 groups=["Connections"]]
 z_index = 1
 position = Vector2(2650, 538.99994)
 rotation = -3.149514
@@ -513,7 +513,7 @@ polygon = PackedVector2Array(2599, 563, 2586, 563, 2586, 557, 2580, 557, 2580, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsrGrabberButtonRoom" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=1638220444]
+[node name="ToCatacombsrGrabberButtonRoom" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=1638220444 groups=["Connections"]]
 z_index = 1
 position = Vector2(2610, 538.00006)
 rotation = 6.2775683
@@ -525,7 +525,7 @@ connects_to = "CatacombsGrabberButtonRoom"
 rule = "CatacombsGrabberButtonRoomButton & SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsAboveRitualBedLower" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=671714208]
+[node name="ToCatacombsAboveRitualBedLower" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=671714208 groups=["Connections"]]
 z_index = 1
 position = Vector2(2647, 610.0001)
 rotation = 7.008214
@@ -538,7 +538,7 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=226305388]
+[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsVerticalCorridor" unique_id=226305388 groups=["Connections"]]
 z_index = 1
 position = Vector2(2633.9998, 609.99994)
 rotation = 8.642245
@@ -558,7 +558,7 @@ polygon = PackedVector2Array(2644, 590, 2644, 595, 2655, 595, 2655, 601, 2614, 6
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CatacombsCheckpoint20;10" type="Sprite2D" parent="Catacombs20;10" unique_id=372379989]
+[node name="CatacombsCheckpoint20;10" type="Sprite2D" parent="Catacombs20;10" unique_id=372379989 groups=["Locations"]]
 position = Vector2(2596.0002, 600.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_8t4ic")
@@ -577,7 +577,7 @@ script = ExtResource("9_u61jm")
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsEastOfPotBottom" type="Sprite2D" parent="Catacombs20;10" unique_id=916162463]
+[node name="ToCatacombsEastOfPotBottom" type="Sprite2D" parent="Catacombs20;10" unique_id=916162463 groups=["Connections"]]
 z_index = 1
 position = Vector2(2617.0002, 589)
 rotation = -1.5650427
@@ -604,7 +604,7 @@ script = ExtResource("9_u61jm")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsLabShortcut" unique_id=1558112663]
+[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsLabShortcut" unique_id=1558112663 groups=["Connections"]]
 z_index = 1
 position = Vector2(2599, 635)
 rotation = -0.5439301
@@ -616,7 +616,7 @@ bidirectional = true
 rule = "CatacombsLabShortcutButton & SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CatacombsSlidingPuzzleBottom" type="Sprite2D" parent="CatacombsLabShortcut" unique_id=1510708066]
+[node name="CatacombsSlidingPuzzleBottom" type="Sprite2D" parent="CatacombsLabShortcut" unique_id=1510708066 groups=["Connections"]]
 z_index = 1
 position = Vector2(2599.0002, 657)
 rotation = 1.5143619
@@ -628,7 +628,7 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToLabCatacombsPath" type="Sprite2D" parent="CatacombsLabShortcut" unique_id=2063372242]
+[node name="ToLabCatacombsPath" type="Sprite2D" parent="CatacombsLabShortcut" unique_id=2063372242 groups=["Connections"]]
 z_index = 1
 position = Vector2(2538.0002, 630.99994)
 rotation = -3.1529028
@@ -646,7 +646,7 @@ polygon = PackedVector2Array(2621, 549, 2561, 549, 2561, 536, 2620, 536, 2632, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=14374681]
+[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=14374681 groups=["Connections"]]
 z_index = 1
 position = Vector2(2555, 545.00006)
 rotation = 9.397959
@@ -659,7 +659,7 @@ bidirectional = true
 rule = "CatacombsVerticalCorridorSlidingTileButton & SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=1230431162]
+[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=1230431162 groups=["Connections"]]
 z_index = 1
 position = Vector2(2652, 548)
 rotation = -1.574164
@@ -671,7 +671,7 @@ connects_to = "CatacombsAboveRitualBedUpperLeft"
 rule = "Grabbers"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CatacombsCheckpoint20;8" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=954277913]
+[node name="CatacombsCheckpoint20;8" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=954277913 groups=["Locations"]]
 position = Vector2(2575, 543.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_8t4ic")
@@ -681,7 +681,7 @@ location_id = 10009
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCatacombsGrabberPrison" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=1213672607]
+[node name="ToCatacombsGrabberPrison" type="Sprite2D" parent="CatacombsAboveRitualBedLower" unique_id=1213672607 groups=["Connections"]]
 z_index = 2
 position = Vector2(2861, 554)
 rotation = 0.0048321486
@@ -710,7 +710,7 @@ polygon = PackedVector2Array(2609, 549, 2567, 549, 2561, 544, 2550, 544, 2550, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsYellowOrbRoom" type="Sprite2D" parent="Catacombs19;8" unique_id=977263238]
+[node name="ToCatacombsYellowOrbRoom" type="Sprite2D" parent="Catacombs19;8" unique_id=977263238 groups=["Connections"]]
 z_index = 1
 position = Vector2(2561, 532)
 rotation = -1.574164
@@ -739,7 +739,7 @@ rule = "AbilityProgressiveRoll
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsSlidingPuzzleBottom" type="Sprite2D" parent="Catacombs19;8" unique_id=1376632999]
+[node name="ToCatacombsSlidingPuzzleBottom" type="Sprite2D" parent="Catacombs19;8" unique_id=1376632999 groups=["Connections"]]
 z_index = 1
 position = Vector2(2623, 465.00006)
 rotation = 11.005551
@@ -758,7 +758,7 @@ polygon = PackedVector2Array(2550, 532, 2550, 519, 2556, 513, 2574, 513, 2574, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsYellowOrbRoom" unique_id=1419295605]
+[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsYellowOrbRoom" unique_id=1419295605 groups=["Connections"]]
 z_index = 1
 position = Vector2(2554, 531.99994)
 rotation = -4.710274
@@ -770,7 +770,7 @@ connects_to = "Catacombs19;8"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="YellowOrb18;8" type="Sprite2D" parent="CatacombsYellowOrbRoom" unique_id=1043118092]
+[node name="YellowOrb18;8" type="Sprite2D" parent="CatacombsYellowOrbRoom" unique_id=1043118092 groups=["Locations"]]
 position = Vector2(2568, 520)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_gp06o")
@@ -787,7 +787,7 @@ polygon = PackedVector2Array(2534, 543, 2534, 549, 2564, 549, 2564, 568, 2539, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsSlidingPuzzleBottom" unique_id=1466255834]
+[node name="ToCatacombs19;8" type="Sprite2D" parent="CatacombsSlidingPuzzleBottom" unique_id=1466255834 groups=["Connections"]]
 z_index = 1
 position = Vector2(2506, 562)
 rotation = 14.135004
@@ -799,7 +799,7 @@ connects_to = "Catacombs19;8"
 rule = "SlidingTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsSlidingPuzzleBottom" unique_id=375339722]
+[node name="ToCatacombs20;10" type="Sprite2D" parent="CatacombsSlidingPuzzleBottom" unique_id=375339722 groups=["Connections"]]
 z_index = 1
 position = Vector2(2581.9998, 507)
 rotation = -0.0051784515
@@ -819,7 +819,7 @@ script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 metadata/_edit_lock_ = true
 
-[node name="ToCatacombsAboveRitualBedLower" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1186532282]
+[node name="ToCatacombsAboveRitualBedLower" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1186532282 groups=["Connections"]]
 z_index = 1
 position = Vector2(2688.0002, 541.00006)
 rotation = -4.69521
@@ -831,7 +831,7 @@ connects_to = "CatacombsAboveRitualBedLower"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsVerticalCorridorSlidingTileButtonRoom" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1945807783]
+[node name="ToCatacombsVerticalCorridorSlidingTileButtonRoom" type="Sprite2D" parent="CatacombsAboveRitualBedUpperLeft" unique_id=1945807783 groups=["Connections"]]
 z_index = 1
 position = Vector2(2647, 522.00006)
 rotation = -2.3833306
@@ -877,7 +877,7 @@ rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsVerticalCorridorSlidingTileButtonRoom" unique_id=950094356]
+[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsVerticalCorridorSlidingTileButtonRoom" unique_id=950094356 groups=["Connections"]]
 z_index = 1
 position = Vector2(2652.0002, 517.0001)
 rotation = -5.6058593
@@ -896,7 +896,7 @@ polygon = PackedVector2Array(2629, 541, 2618, 529, 2599, 529, 2593, 523, 2581, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CatacombsCheckpoint22;8" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=347927388]
+[node name="CatacombsCheckpoint22;8" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=347927388 groups=["Locations"]]
 position = Vector2(2606.0002, 522.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_8t4ic")
@@ -906,7 +906,7 @@ location_id = 10053
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=1038030686]
+[node name="ToCatacombsAboveRitualBedUpperLeft" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=1038030686 groups=["Connections"]]
 z_index = 1
 position = Vector2(2569.9998, 517.99994)
 rotation = 9.4315405
@@ -928,7 +928,7 @@ rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsGrabberPrisonExitButtonRoom" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=1394950103]
+[node name="ToCatacombsGrabberPrisonExitButtonRoom" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=1394950103 groups=["Connections"]]
 z_index = 1
 position = Vector2(2743, 537)
 rotation = 11.632627
@@ -940,7 +940,7 @@ connects_to = "CatacombsGrabberPrisonExitButtonRoom"
 rule = "SlidingTiles & CatacombsGrabberPrisonButton & Grabbers"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsSlopeRoom" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=91276708]
+[node name="ToCatacombsSlopeRoom" type="Sprite2D" parent="CatacombsGrabberPrison" unique_id=91276708 groups=["Connections"]]
 z_index = 1
 position = Vector2(2763, 549.99994)
 rotation = -0.01617837
@@ -978,7 +978,7 @@ rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsGrabberPrison" type="Sprite2D" parent="CatacombsGrabberPrisonExitButtonRoom" unique_id=1354692886]
+[node name="ToCatacombsGrabberPrison" type="Sprite2D" parent="CatacombsGrabberPrisonExitButtonRoom" unique_id=1354692886 groups=["Connections"]]
 z_index = 1
 position = Vector2(2735.0002, 534.0001)
 rotation = 8.586248
@@ -1006,7 +1006,7 @@ rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsSlopeRoom" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=2018107536]
+[node name="ToCatacombsSlopeRoom" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=2018107536 groups=["Connections"]]
 z_index = 1
 position = Vector2(2768.0002, 516)
 rotation = 10.987457
@@ -1019,7 +1019,7 @@ bidirectional = true
 rule = "SlidingTiles & CatacombsAboveCityEntranceShortcutButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsGreenOrbNook" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=1778880908]
+[node name="ToCatacombsGreenOrbNook" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=1778880908 groups=["Connections"]]
 z_index = 1
 position = Vector2(2609.9998, 552)
 rotation = 9.427637
@@ -1031,7 +1031,7 @@ connects_to = "CatacombsGreenOrbNook"
 rule = "BoxCrabs & Pulleys & AbilityProgressiveRoll*2"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=1673968107]
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=1673968107 groups=["Connections"]]
 z_index = 1
 position = Vector2(2616, 559.00006)
 rotation = 7.8618646
@@ -1050,7 +1050,7 @@ polygon = PackedVector2Array(2643, 553, 2643, 576, 2637, 576, 2637, 546, 2643, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=2085468582]
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=2085468582 groups=["Connections"]]
 z_index = 1
 position = Vector2(2640.0002, 572.00006)
 rotation = 7.858713
@@ -1062,7 +1062,7 @@ connects_to = "CatacombsCityEntranceAndRitualRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="GreenOrb23;7" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=1057823124]
+[node name="GreenOrb23;7" type="Sprite2D" parent="CatacombsGreenOrbNook" unique_id=1057823124 groups=["Locations"]]
 position = Vector2(2655, 548)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_gp06o")
@@ -1079,7 +1079,7 @@ polygon = PackedVector2Array(2662, 552, 2649, 552, 2631, 552, 2637, 546, 2637, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=296691458]
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=296691458 groups=["Connections"]]
 z_index = 1
 position = Vector2(2645.0002, 553)
 rotation = 1.5689344
@@ -1091,7 +1091,7 @@ connects_to = "CatacombsCityEntranceAndRitualRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsDeepEntrance" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=1921231964]
+[node name="ToCatacombsDeepEntrance" type="Sprite2D" parent="CatacombsWestOfRitualBed" unique_id=1921231964 groups=["Connections"]]
 z_index = 1
 position = Vector2(2613.0002, 547)
 rotation = 1.5689344
@@ -1111,7 +1111,7 @@ polygon = PackedVector2Array(2650, 541, 2650, 528, 2716, 528, 2716, 541, 2716, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsCheckpointLedge" unique_id=1080857996]
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsCheckpointLedge" unique_id=1080857996 groups=["Connections"]]
 z_index = 1
 position = Vector2(2706.0002, 551)
 rotation = 1.5689344
@@ -1123,7 +1123,7 @@ connects_to = "CatacombsCityEntranceAndRitualRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CatacombsCheckpoint23;7" type="Sprite2D" parent="CatacombsCheckpointLedge" unique_id=442519031]
+[node name="CatacombsCheckpoint23;7" type="Sprite2D" parent="CatacombsCheckpointLedge" unique_id=442519031 groups=["Locations"]]
 position = Vector2(2680.0002, 535.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_8t4ic")
@@ -1133,7 +1133,7 @@ location_id = 10021
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCatacombsWestOfRitualBed" type="Sprite2D" parent="CatacombsCheckpointLedge" unique_id=309734053]
+[node name="ToCatacombsWestOfRitualBed" type="Sprite2D" parent="CatacombsCheckpointLedge" unique_id=309734053 groups=["Connections"]]
 z_index = 1
 position = Vector2(2650, 535)
 rotation = 3.1342223
@@ -1168,7 +1168,7 @@ polygon = PackedVector2Array(2703, 537, 2703, 531, 2722, 531, 2722, 536, 2727, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CatacombsCheckpoint23;7" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=696913646]
+[node name="CatacombsCheckpoint23;7" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=696913646 groups=["Locations"]]
 position = Vector2(2756.0002, 559.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("3_8t4ic")
@@ -1195,7 +1195,7 @@ script = ExtResource("9_u61jm")
 rule = "AbilitySleep & PageChestRitualBed"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsWestOfRitualBed" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=1925984170]
+[node name="ToCatacombsWestOfRitualBed" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=1925984170 groups=["Connections"]]
 z_index = 1
 position = Vector2(2234.0002, 543.00006)
 rotation = 4.7025285
@@ -1216,7 +1216,7 @@ script = ExtResource("9_u61jm")
 rule = "AbilityProgressiveRoll*2"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsAboveCityEntrance" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=27057813]
+[node name="ToCatacombsAboveCityEntrance" type="Sprite2D" parent="CatacombsCityEntranceAndRitualRoom" unique_id=27057813 groups=["Connections"]]
 z_index = 1
 position = Vector2(2715, 531)
 rotation = 10.98926
@@ -1253,7 +1253,7 @@ rule = "AbilityProgressiveRoll
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCatacombsPulleySmashRoom" type="Sprite2D" parent="CatacombsSlopeRoom" unique_id=359092453]
+[node name="ToCatacombsPulleySmashRoom" type="Sprite2D" parent="CatacombsSlopeRoom" unique_id=359092453 groups=["Connections"]]
 z_index = 1
 position = Vector2(2960, 524)
 rotation = 6.2920337
@@ -1279,7 +1279,7 @@ polygon = PackedVector2Array(2854, 475, 2860, 469, 2920, 469, 2927, 475, 2927, 5
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsSlopeRoom" type="Sprite2D" parent="CatacombsPulleySmashRoom" unique_id=1872092596]
+[node name="ToCatacombsSlopeRoom" type="Sprite2D" parent="CatacombsPulleySmashRoom" unique_id=1872092596 groups=["Connections"]]
 z_index = 1
 position = Vector2(2854.0002, 490.00012)
 rotation = 3.3780339
@@ -1291,7 +1291,7 @@ connects_to = "CatacombsSlopeRoom"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCatacombsCrystalTilesRoom" type="Sprite2D" parent="CatacombsPulleySmashRoom" unique_id=168334563]
+[node name="ToCatacombsCrystalTilesRoom" type="Sprite2D" parent="CatacombsPulleySmashRoom" unique_id=168334563 groups=["Connections"]]
 z_index = 1
 position = Vector2(2871.0002, 504.00006)
 rotation = 1.5786732
@@ -1303,7 +1303,7 @@ connects_to = "CatacombsCrystalTilesRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="GreenOrb26;8" type="Sprite2D" parent="CatacombsPulleySmashRoom" unique_id=1655542362]
+[node name="GreenOrb26;8" type="Sprite2D" parent="CatacombsPulleySmashRoom" unique_id=1655542362 groups=["Locations"]]
 position = Vector2(2930, 498)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("7_gp06o")
@@ -1320,7 +1320,7 @@ polygon = PackedVector2Array(2846, 469, 2853, 475, 2937, 475, 2937, 488, 2876, 4
 script = ExtResource("2_mufsp")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsPulleySmashRoom" type="Sprite2D" parent="CatacombsCrystalTilesRoom" unique_id=416312879]
+[node name="ToCatacombsPulleySmashRoom" type="Sprite2D" parent="CatacombsCrystalTilesRoom" unique_id=416312879 groups=["Connections"]]
 z_index = 1
 position = Vector2(2920.0002, 474.99988)
 rotation = 4.712989
@@ -1332,7 +1332,7 @@ connects_to = "CatacombsPulleySmashRoom"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CatacombsQuill25;8" type="Sprite2D" parent="CatacombsCrystalTilesRoom" unique_id=51412593]
+[node name="CatacombsQuill25;8" type="Sprite2D" parent="CatacombsCrystalTilesRoom" unique_id=51412593 groups=["Locations"]]
 position = Vector2(2766, 476)
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("13_ureep")

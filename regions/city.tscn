@@ -52,7 +52,7 @@ polygon = PackedVector2Array(2901, 524, 2901, 555, 2931, 555, 2931, 524)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CityCatacombsEntrance" unique_id=1925984170]
+[node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CityCatacombsEntrance" unique_id=1925984170 groups=["Connections"]]
 z_index = 1
 position = Vector2(2900, 545.00006)
 rotation = 3.1370394
@@ -65,7 +65,7 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection" type="Sprite2D" parent="CityCatacombsEntrance" unique_id=2089775457]
+[node name="connection" type="Sprite2D" parent="CityCatacombsEntrance" unique_id=2089775457 groups=["Connections"]]
 z_index = 1
 position = Vector2(2931.0002, 550.00006)
 rotation = -0.009655554
@@ -89,7 +89,7 @@ polygon = PackedVector2Array(2901, 524, 2901, 566, 2901, 612, 2913, 612, 2913, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1113192680]
+[node name="connection2" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1113192680 groups=["Connections"]]
 z_index = 1
 position = Vector2(2901, 527.00006)
 rotation = -3.157162
@@ -101,7 +101,7 @@ connects_to = "CityDiamondGrid"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1386528336]
+[node name="connection4" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1386528336 groups=["Connections"]]
 z_index = 1
 position = Vector2(2946.0002, 560)
 rotation = -3.157162
@@ -114,7 +114,7 @@ bidirectional = true
 rule = "CityRailPulleyRoomButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1290892712]
+[node name="connection3" type="Sprite2D" parent="CityRailPulleyRoom" unique_id=1290892712 groups=["Connections"]]
 z_index = 1
 position = Vector2(2906, 617)
 rotation = -4.734727
@@ -141,7 +141,7 @@ polygon = PackedVector2Array(2872, 547, 2872, 565, 2919, 565, 2919, 558, 3004, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1465550485]
+[node name="connection2" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1465550485 groups=["Connections"]]
 z_index = 1
 position = Vector2(2955.9998, 531)
 rotation = 3.1261454
@@ -153,7 +153,7 @@ connects_to = "CityHourglassDoor"
 rule = "GreenCrystalTiles & BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1216226749]
+[node name="connection5" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1216226749 groups=["Connections"]]
 z_index = 1
 position = Vector2(2865.0002, 549)
 rotation = 3.1261454
@@ -165,7 +165,7 @@ connects_to = "CityRailPulleyRoom"
 rule = "GreenCrystalTiles & BlueCrystalTiles & AbilitySoulBond & Pulleys & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=649784986]
+[node name="connection3" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=649784986 groups=["Connections"]]
 z_index = 1
 position = Vector2(2873, 565)
 rotation = 1.571591
@@ -177,7 +177,7 @@ connects_to = "CityElevatorBottom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1222172208]
+[node name="connection4" type="Sprite2D" parent="CityBelowHourglassCheckpoint" unique_id=1222172208 groups=["Connections"]]
 z_index = 1
 position = Vector2(3003.9998, 548)
 rotation = 0.017162442
@@ -196,7 +196,7 @@ polygon = PackedVector2Array(3001, 555, 2916, 555, 2911, 561, 2886, 561, 2886, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="checkpoint" type="Sprite2D" parent="CityHourglassDoor" unique_id=152556025]
+[node name="checkpoint" type="Sprite2D" parent="CityHourglassDoor" unique_id=152556025 groups=["Locations"]]
 position = Vector2(2951, 567.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -206,7 +206,7 @@ location_id = 10079
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection2" type="Sprite2D" parent="CityHourglassDoor" unique_id=425791699]
+[node name="connection2" type="Sprite2D" parent="CityHourglassDoor" unique_id=425791699 groups=["Connections"]]
 z_index = 1
 position = Vector2(2941.9998, 603.00006)
 rotation = 1.5651413
@@ -218,7 +218,7 @@ connects_to = "CityBelowHourglassCheckpoint"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CityHourglassDoor" unique_id=706420728]
+[node name="connection3" type="Sprite2D" parent="CityHourglassDoor" unique_id=706420728 groups=["Connections"]]
 z_index = 1
 position = Vector2(3006, 564.00006)
 rotation = 0.019586444
@@ -238,7 +238,7 @@ polygon = PackedVector2Array(2938, 541, 2933, 547, 2933, 553, 2927, 559, 2885, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityBelowHourglass" unique_id=1698425669]
+[node name="connection2" type="Sprite2D" parent="CityBelowHourglass" unique_id=1698425669 groups=["Connections"]]
 z_index = 1
 position = Vector2(2937, 567)
 rotation = 1.5651413
@@ -264,7 +264,7 @@ polygon = PackedVector2Array(2927, 559, 2885, 559, 2885, 571, 2904, 571, 2916, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection3" type="Sprite2D" parent="CityTrackMiddle" unique_id=1713656299]
+[node name="connection3" type="Sprite2D" parent="CityTrackMiddle" unique_id=1713656299 groups=["Connections"]]
 z_index = 1
 position = Vector2(2930, 558)
 rotation = 0.02101624
@@ -276,7 +276,7 @@ connects_to = "CityTrackEast"
 rule = "BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="CityTrackMiddle" unique_id=219302393]
+[node name="connection4" type="Sprite2D" parent="CityTrackMiddle" unique_id=219302393 groups=["Connections"]]
 z_index = 1
 position = Vector2(2882, 567)
 rotation = -3.101894
@@ -303,7 +303,7 @@ script = ExtResource("4_ofpae")
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection3" type="Sprite2D" parent="CitySouthDistrict" unique_id=1966991511]
+[node name="connection3" type="Sprite2D" parent="CitySouthDistrict" unique_id=1966991511 groups=["Connections"]]
 z_index = 1
 position = Vector2(3106, 543)
 rotation = -1.5709679
@@ -315,7 +315,7 @@ connects_to = "CityClimbToUndergroundDrop"
 rule = "GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="CitySouthDistrict" unique_id=1432444779]
+[node name="connection4" type="Sprite2D" parent="CitySouthDistrict" unique_id=1432444779 groups=["Connections"]]
 z_index = 1
 position = Vector2(3086.0002, 539)
 rotation = 4.694829
@@ -334,7 +334,7 @@ polygon = PackedVector2Array(2927, 559, 2885, 559, 2885, 565, 2922, 565, 2939, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection3" type="Sprite2D" parent="CityTrackEast" unique_id=467897587]
+[node name="connection3" type="Sprite2D" parent="CityTrackEast" unique_id=467897587 groups=["Connections"]]
 z_index = 1
 position = Vector2(2882, 567)
 rotation = -3.101894
@@ -346,7 +346,7 @@ connects_to = "CityTrackMiddle"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="CityTrackEast" unique_id=1355174412]
+[node name="connection4" type="Sprite2D" parent="CityTrackEast" unique_id=1355174412 groups=["Connections"]]
 z_index = 1
 position = Vector2(2951.0005, 558)
 rotation = -1.5892369
@@ -358,7 +358,7 @@ connects_to = "CityTrackAlcove"
 rule = "BlueCrystalTiles & GreenCrystalTiles & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CityTrackEast" unique_id=699086508]
+[node name="connection5" type="Sprite2D" parent="CityTrackEast" unique_id=699086508 groups=["Connections"]]
 z_index = 1
 position = Vector2(2990.0002, 545.00006)
 rotation = -1.5892369
@@ -377,7 +377,7 @@ polygon = PackedVector2Array(2900, 563, 2894, 569, 2894, 576, 2912.4863, 576.000
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection5" type="Sprite2D" parent="CityTrackAlcove" unique_id=1823418970]
+[node name="connection5" type="Sprite2D" parent="CityTrackAlcove" unique_id=1823418970 groups=["Connections"]]
 z_index = 1
 position = Vector2(2940, 592)
 rotation = -4.715841
@@ -389,7 +389,7 @@ connects_to = "CityTrackEast"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="location" type="Sprite2D" parent="CityTrackAlcove" unique_id=1203066297]
+[node name="location" type="Sprite2D" parent="CityTrackAlcove" unique_id=1203066297 groups=["Locations"]]
 position = Vector2(2902.0002, 571.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("11_otf5x")
@@ -406,7 +406,7 @@ polygon = PackedVector2Array(2934, 561, 2916, 579, 2909, 579, 2909, 586, 2916, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection3" type="Sprite2D" parent="CityClimbToUndergroundDrop" unique_id=2054409732]
+[node name="connection3" type="Sprite2D" parent="CityClimbToUndergroundDrop" unique_id=2054409732 groups=["Connections"]]
 z_index = 1
 position = Vector2(2916, 588)
 rotation = 1.558538
@@ -418,7 +418,7 @@ connects_to = "CitySouthDistrict"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="CityClimbToUndergroundDrop" unique_id=1637236635]
+[node name="connection4" type="Sprite2D" parent="CityClimbToUndergroundDrop" unique_id=1637236635 groups=["Connections"]]
 z_index = 1
 position = Vector2(2918.9998, 540)
 rotation = -1.5709679
@@ -445,7 +445,7 @@ script = ExtResource("4_ofpae")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection4" type="Sprite2D" parent="CityUndergroundDropEntrance" unique_id=1272674726]
+[node name="connection4" type="Sprite2D" parent="CityUndergroundDropEntrance" unique_id=1272674726 groups=["Connections"]]
 z_index = 1
 position = Vector2(2958, 556)
 rotation = 0.013263226
@@ -464,7 +464,7 @@ polygon = PackedVector2Array(2915, 562, 2915, 599, 2915, 718, 2921, 718, 2921, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection4" type="Sprite2D" parent="CityUndergroundDrop" unique_id=220620220]
+[node name="connection4" type="Sprite2D" parent="CityUndergroundDrop" unique_id=220620220 groups=["Connections"]]
 z_index = 1
 position = Vector2(2914.0002, 711.99994)
 rotation = 3.1564822
@@ -483,7 +483,7 @@ polygon = PackedVector2Array(2861, 718, 2915, 718, 2915, 710.5644, 2915, 705, 29
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="checkpoint" type="Sprite2D" parent="CityUndergoundEast" unique_id=1043475399]
+[node name="checkpoint" type="Sprite2D" parent="CityUndergoundEast" unique_id=1043475399 groups=["Locations"]]
 position = Vector2(2870, 710.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -493,7 +493,7 @@ location_id = 10109
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection4" type="Sprite2D" parent="CityUndergoundEast" unique_id=748140333]
+[node name="connection4" type="Sprite2D" parent="CityUndergoundEast" unique_id=748140333 groups=["Connections"]]
 z_index = 1
 position = Vector2(2842.0002, 682.99994)
 rotation = 4.7187805
@@ -520,7 +520,7 @@ script = ExtResource("4_ofpae")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection4" type="Sprite2D" parent="CityUndergroundEastCorridor" unique_id=55868445]
+[node name="connection4" type="Sprite2D" parent="CityUndergroundEastCorridor" unique_id=55868445 groups=["Connections"]]
 z_index = 1
 position = Vector2(2926.0002, 675.99994)
 rotation = 0.017189264
@@ -539,7 +539,7 @@ polygon = PackedVector2Array(2721, 668, 2721, 699, 2889, 699, 2901, 687, 2926, 6
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection4" type="Sprite2D" parent="CityUndergoundMain" unique_id=279751113]
+[node name="connection4" type="Sprite2D" parent="CityUndergoundMain" unique_id=279751113 groups=["Connections"]]
 z_index = 1
 position = Vector2(2928, 672.0001)
 rotation = 0.017189264
@@ -552,7 +552,7 @@ bidirectional = true
 rule = "CityUndergroundEastButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CityUndergoundMain" unique_id=749792040]
+[node name="connection5" type="Sprite2D" parent="CityUndergoundMain" unique_id=749792040 groups=["Connections"]]
 z_index = 1
 position = Vector2(2928, 683.0001)
 rotation = 0.017189264
@@ -565,7 +565,7 @@ bidirectional = true
 rule = "CityUndergroundEastButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection6" type="Sprite2D" parent="CityUndergoundMain" unique_id=1502016372]
+[node name="connection6" type="Sprite2D" parent="CityUndergoundMain" unique_id=1502016372 groups=["Connections"]]
 z_index = 1
 position = Vector2(2721, 681.00006)
 rotation = -3.1452796
@@ -585,7 +585,7 @@ polygon = PackedVector2Array(2791, 666, 2791, 690, 2887, 690, 2887, 666)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection6" type="Sprite2D" parent="CityUndergoundPlatform" unique_id=752154959]
+[node name="connection6" type="Sprite2D" parent="CityUndergoundPlatform" unique_id=752154959 groups=["Connections"]]
 z_index = 1
 position = Vector2(2791, 679.00006)
 rotation = -3.1452796
@@ -605,7 +605,7 @@ polygon = PackedVector2Array(2791, 666, 2791, 690, 2804.9067, 690, 2846, 690, 28
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection8" type="Sprite2D" parent="CityMechTrialStart" unique_id=1436314358]
+[node name="connection8" type="Sprite2D" parent="CityMechTrialStart" unique_id=1436314358 groups=["Connections"]]
 z_index = 1
 position = Vector2(2916.9998, 670)
 rotation = -6.2897415
@@ -625,7 +625,7 @@ polygon = PackedVector2Array(2791, 653, 2791, 689, 2804, 689, 2822, 689, 2839, 6
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection8" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=1988356182]
+[node name="connection8" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=1988356182 groups=["Connections"]]
 z_index = 1
 position = Vector2(2798.0002, 692.00006)
 rotation = -4.715474
@@ -637,7 +637,7 @@ connects_to = "CityMechRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="checkpoint" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=1188211173]
+[node name="checkpoint" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=1188211173 groups=["Locations"]]
 position = Vector2(2858.0002, 653.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -647,7 +647,7 @@ location_id = 10074
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection9" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=690840173]
+[node name="connection9" type="Sprite2D" parent="CityMechTrialPulleyRoom" unique_id=690840173 groups=["Connections"]]
 z_index = 1
 position = Vector2(2769, 622)
 rotation = -3.1473823
@@ -666,7 +666,7 @@ polygon = PackedVector2Array(2791, 656, 2779, 656, 2779, 675, 2742, 675, 2742, 6
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection8" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=432190410]
+[node name="connection8" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=432190410 groups=["Connections"]]
 z_index = 1
 position = Vector2(2857, 657.99994)
 rotation = -4.715474
@@ -678,7 +678,7 @@ connects_to = "CityMechTrialPulleyRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection9" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=336906799]
+[node name="connection9" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=336906799 groups=["Connections"]]
 z_index = 1
 position = Vector2(2779.0002, 665)
 rotation = -3.142219
@@ -698,7 +698,7 @@ script = ExtResource("4_ofpae")
 rule = "AbilitySoulBond & RideMech & Pulleys & YellowCrystalTiles & GreenCrystalTiles & BlueCrystalTiles"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection10" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=1815615204]
+[node name="connection10" type="Sprite2D" parent="CityMechTrialMiddle" unique_id=1815615204 groups=["Connections"]]
 modulate = Color(0.98039216, 0, 0.9254902, 1)
 z_index = 1
 position = Vector2(2835.165, 623.5326)
@@ -718,7 +718,7 @@ polygon = PackedVector2Array(2785, 670, 2797, 670, 2797, 682, 2834, 682, 2834, 6
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection8" type="Sprite2D" parent="CityMechTrialMiddleAlcove" unique_id=2128399837]
+[node name="connection8" type="Sprite2D" parent="CityMechTrialMiddleAlcove" unique_id=2128399837 groups=["Connections"]]
 z_index = 1
 position = Vector2(2804, 680.99994)
 rotation = -4.715474
@@ -745,7 +745,7 @@ polygon = PackedVector2Array(2810, 668, 2810, 675, 2816, 681, 2841, 681, 2847, 6
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="location" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=410405314]
+[node name="location" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=410405314 groups=["Locations"]]
 position = Vector2(2828.0002, 675.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("5_amggv")
@@ -755,7 +755,7 @@ location_id = 3205
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=369474059]
+[node name="connection" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=369474059 groups=["Connections"]]
 z_index = 1
 position = Vector2(2808.0002, 672)
 rotation = 3.1370394
@@ -768,7 +768,7 @@ bidirectional = true
 rule = "CityMechTrialRewardButton & AboveCrystalGeneratorsEastButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection2" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=505213932]
+[node name="connection2" type="Sprite2D" parent="CityAboveCrystalMachine" unique_id=505213932 groups=["Connections"]]
 z_index = 1
 position = Vector2(2849.0002, 671)
 rotation = 3.1370394
@@ -788,7 +788,7 @@ polygon = PackedVector2Array(2810, 668, 2810, 675, 2810, 722, 2894, 722, 2912, 7
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="location" type="Sprite2D" parent="CityAboveCrystalMachine2" unique_id=453224445]
+[node name="location" type="Sprite2D" parent="CityAboveCrystalMachine2" unique_id=453224445 groups=["Locations"]]
 position = Vector2(2819, 710)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("5_amggv")
@@ -798,7 +798,7 @@ location_id = 5006
 rule = "FixMoon"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection2" type="Sprite2D" parent="CityAboveCrystalMachine2" unique_id=809637971]
+[node name="connection2" type="Sprite2D" parent="CityAboveCrystalMachine2" unique_id=809637971 groups=["Connections"]]
 z_index = 1
 position = Vector2(2935, 703)
 rotation = 3.1370394
@@ -818,7 +818,7 @@ polygon = PackedVector2Array(2827, 669, 2827, 650, 2785, 650, 2785, 669)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection8" type="Sprite2D" parent="CityMechTrialEnd" unique_id=378195250]
+[node name="connection8" type="Sprite2D" parent="CityMechTrialEnd" unique_id=378195250 groups=["Connections"]]
 modulate = Color(0.6784314, 0.4627451, 1, 1)
 z_index = 1
 position = Vector2(2796.0754, 678.1259)
@@ -839,7 +839,7 @@ script = ExtResource("4_ofpae")
 rule = "BringMechThroughPulleyRoom & RailPlatforms"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection9" type="Sprite2D" parent="CityMechTrialEnd" unique_id=420225862]
+[node name="connection9" type="Sprite2D" parent="CityMechTrialEnd" unique_id=420225862 groups=["Connections"]]
 z_index = 1
 position = Vector2(2836.0002, 654)
 rotation = -0.020516157
@@ -858,7 +858,7 @@ polygon = PackedVector2Array(2809, 663, 2857, 662, 2904, 614, 2941, 614, 2965, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="checkpoint" type="Sprite2D" parent="CityMechTrialReward" unique_id=1893885774]
+[node name="checkpoint" type="Sprite2D" parent="CityMechTrialReward" unique_id=1893885774 groups=["Locations"]]
 position = Vector2(2869.0002, 608)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -868,7 +868,7 @@ location_id = 10103
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="location" type="Sprite2D" parent="CityMechTrialReward" unique_id=1425658131]
+[node name="location" type="Sprite2D" parent="CityMechTrialReward" unique_id=1425658131 groups=["Locations"]]
 position = Vector2(2922, 608)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("5_amggv")
@@ -893,7 +893,7 @@ polygon = PackedVector2Array(2798, 690, 2792, 696, 2672, 696, 2672, 715, 2697, 7
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection8" type="Sprite2D" parent="CityMechRoom" unique_id=241094765]
+[node name="connection8" type="Sprite2D" parent="CityMechRoom" unique_id=241094765 groups=["Connections"]]
 z_index = 1
 position = Vector2(2891, 679.00006)
 rotation = -4.715474
@@ -905,7 +905,7 @@ connects_to = "CityYellowCrystalGenerator"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection9" type="Sprite2D" parent="CityMechRoom" unique_id=480547649]
+[node name="connection9" type="Sprite2D" parent="CityMechRoom" unique_id=480547649 groups=["Connections"]]
 z_index = 1
 position = Vector2(2863.0002, 773.00006)
 scale = Vector2(0.6, 0.6)
@@ -916,7 +916,7 @@ connects_to = "Cenote"
 rule = "AbilityProgressiveRoll*3"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="checkpoint" type="Sprite2D" parent="CityMechRoom" unique_id=980408851]
+[node name="checkpoint" type="Sprite2D" parent="CityMechRoom" unique_id=980408851 groups=["Locations"]]
 position = Vector2(2830.0002, 774.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -934,7 +934,7 @@ script = ExtResource("4_ofpae")
 rule = "Mech"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection10" type="Sprite2D" parent="CityMechRoom" unique_id=1638223702]
+[node name="connection10" type="Sprite2D" parent="CityMechRoom" unique_id=1638223702 groups=["Connections"]]
 z_index = 1
 position = Vector2(2685, 696.00006)
 rotation = -1.5763531
@@ -953,7 +953,7 @@ polygon = PackedVector2Array(2791, 666, 2791, 690, 2857, 690, 2857, 696, 2846, 7
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection7" type="Sprite2D" parent="CityBlueAndGreenCrystalGenerators" unique_id=1872787229]
+[node name="connection7" type="Sprite2D" parent="CityBlueAndGreenCrystalGenerators" unique_id=1872787229 groups=["Connections"]]
 z_index = 1
 position = Vector2(2965.0034, 666.9794)
 rotation = -1.5707964
@@ -990,7 +990,7 @@ polygon = PackedVector2Array(2790.9998, 656.07153, 2767.4895, 656.07153, 2745.93
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection6" type="Sprite2D" parent="CityEntranceToIndustrialZone" unique_id=1710811239]
+[node name="connection6" type="Sprite2D" parent="CityEntranceToIndustrialZone" unique_id=1710811239 groups=["Connections"]]
 z_index = 1
 position = Vector2(2908.551, 709.6429)
 rotation = -3.1452796
@@ -1011,7 +1011,7 @@ polygon = PackedVector2Array(2790.9998, 656.07153, 2767.4895, 656.07153, 2745.93
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection6" type="Sprite2D" parent="CityMechPreview" unique_id=1244777626]
+[node name="connection6" type="Sprite2D" parent="CityMechPreview" unique_id=1244777626 groups=["Connections"]]
 z_index = 1
 position = Vector2(2908.551, 709.6429)
 rotation = -3.1452796
@@ -1040,7 +1040,7 @@ polygon = PackedVector2Array(2745.9382, 634.64294, 2708.714, 634.64294, 2708.714
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection6" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=1195102856]
+[node name="connection6" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=1195102856 groups=["Connections"]]
 z_index = 1
 position = Vector2(2738.1023, 634.643)
 rotation = -1.5709634
@@ -1053,7 +1053,7 @@ bidirectional = true
 rule = "ActivateMech & BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="checkpoint" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=191978592]
+[node name="checkpoint" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=191978592 groups=["Locations"]]
 position = Vector2(2983.9795, 590.8928)
 scale = Vector2(0.9796237, 0.8928646)
 texture = ExtResource("10_m4ljj")
@@ -1071,7 +1071,7 @@ script = ExtResource("4_ofpae")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection7" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=740093743]
+[node name="connection7" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=740093743 groups=["Connections"]]
 z_index = 1
 position = Vector2(2883.0815, 557.8572)
 rotation = -3.1452796
@@ -1084,7 +1084,7 @@ bidirectional = true
 rule = "CrystalGeneratorShortcutButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection8" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=338429229]
+[node name="connection8" type="Sprite2D" parent="CityYellowCrystalGenerator" unique_id=338429229 groups=["Connections"]]
 z_index = 1
 position = Vector2(2828.224, 543.5716)
 rotation = -3.1452796
@@ -1127,7 +1127,7 @@ script = ExtResource("4_ofpae")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection6" type="Sprite2D" parent="CityUndergoundWest" unique_id=1374028300]
+[node name="connection6" type="Sprite2D" parent="CityUndergoundWest" unique_id=1374028300 groups=["Connections"]]
 z_index = 1
 position = Vector2(2710, 676.00006)
 rotation = -3.1452796
@@ -1147,7 +1147,7 @@ polygon = PackedVector2Array(2924, 567, 2924, 613, 2936, 613, 2935.693, 591.9567
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection4" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=667688160]
+[node name="connection4" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=667688160 groups=["Connections"]]
 z_index = 1
 position = Vector2(2947.0002, 546.00006)
 rotation = -0.010350347
@@ -1160,7 +1160,7 @@ bidirectional = true
 rule = "CityUndergroundDropEntranceButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=743140314]
+[node name="connection5" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=743140314 groups=["Connections"]]
 z_index = 1
 position = Vector2(2917.9998, 546)
 rotation = -0.010350347
@@ -1180,7 +1180,7 @@ polygon = PackedVector2Array(2903, 565, 2896, 565, 2891, 559, 2885, 559, 2885, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityOrbTower" unique_id=1312254973]
+[node name="connection2" type="Sprite2D" parent="CityOrbTower" unique_id=1312254973 groups=["Connections"]]
 z_index = 1
 position = Vector2(2886, 568)
 rotation = 3.1365137
@@ -1192,7 +1192,7 @@ connects_to = "CityEastDistrict"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="location" type="Sprite2D" parent="CityOrbTower" unique_id=418648562]
+[node name="location" type="Sprite2D" parent="CityOrbTower" unique_id=418648562 groups=["Locations"]]
 position = Vector2(2941, 525.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("5_amggv")
@@ -1209,7 +1209,7 @@ polygon = PackedVector2Array(2925, 547, 2765, 547, 2710, 547, 2663, 547, 2619, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection4" type="Sprite2D" parent="CityConstellationSlab" unique_id=411094884]
+[node name="connection4" type="Sprite2D" parent="CityConstellationSlab" unique_id=411094884 groups=["Connections"]]
 z_index = 1
 position = Vector2(2956, 561)
 rotation = -1.555517
@@ -1221,7 +1221,7 @@ connects_to = "CityEastDistrict"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="checkpoint" type="Sprite2D" parent="CityConstellationSlab" unique_id=491656953]
+[node name="checkpoint" type="Sprite2D" parent="CityConstellationSlab" unique_id=491656953 groups=["Locations"]]
 position = Vector2(2939.0002, 576.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -1231,7 +1231,7 @@ location_id = 10026
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection5" type="Sprite2D" parent="CityConstellationSlab" unique_id=2045916045]
+[node name="connection5" type="Sprite2D" parent="CityConstellationSlab" unique_id=2045916045 groups=["Connections"]]
 z_index = 1
 position = Vector2(2967.0002, 578)
 rotation = -0.0038764477
@@ -1256,7 +1256,7 @@ polygon = PackedVector2Array(2883, 546, 2883, 559, 2883, 571, 2911, 571, 2919, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityHourglassRoomEscape" unique_id=967974390]
+[node name="connection2" type="Sprite2D" parent="CityHourglassRoomEscape" unique_id=967974390 groups=["Connections"]]
 z_index = 1
 position = Vector2(2902, 571)
 rotation = 1.5651413
@@ -1268,7 +1268,7 @@ connects_to = "CityEastDistrict"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CityHourglassRoomEscape" unique_id=463270781]
+[node name="connection3" type="Sprite2D" parent="CityHourglassRoomEscape" unique_id=463270781 groups=["Connections"]]
 z_index = 1
 position = Vector2(2883.0002, 555.00006)
 rotation = 3.140596
@@ -1288,7 +1288,7 @@ polygon = PackedVector2Array(2883, 546, 2883, 559, 2883, 563, 2877, 569, 2869, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection3" type="Sprite2D" parent="CityEastDistrict" unique_id=226300196]
+[node name="connection3" type="Sprite2D" parent="CityEastDistrict" unique_id=226300196 groups=["Connections"]]
 z_index = 1
 position = Vector2(2890, 546)
 rotation = 4.7326307
@@ -1300,7 +1300,7 @@ connects_to = "CityBelowHourglass"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CityEastDistrict" unique_id=524611920]
+[node name="connection5" type="Sprite2D" parent="CityEastDistrict" unique_id=524611920 groups=["Connections"]]
 z_index = 1
 position = Vector2(2872, 668)
 rotation = -4.7226777
@@ -1312,7 +1312,7 @@ connects_to = "CityTrackEast"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="checkpoint" type="Sprite2D" parent="CityEastDistrict" unique_id=1891735198]
+[node name="checkpoint" type="Sprite2D" parent="CityEastDistrict" unique_id=1891735198 groups=["Locations"]]
 position = Vector2(2642.0002, 629)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -1322,7 +1322,7 @@ location_id = 10034
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection2" type="Sprite2D" parent="CityEastDistrict" unique_id=1342041145]
+[node name="connection2" type="Sprite2D" parent="CityEastDistrict" unique_id=1342041145 groups=["Connections"]]
 z_index = 1
 position = Vector2(2898, 595)
 rotation = 0.02101624
@@ -1334,7 +1334,7 @@ connects_to = "CityOrbTower"
 rule = "YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="CityEastDistrict" unique_id=880338876]
+[node name="connection4" type="Sprite2D" parent="CityEastDistrict" unique_id=880338876 groups=["Connections"]]
 z_index = 1
 position = Vector2(2724.0002, 686)
 rotation = 0.02101624
@@ -1346,7 +1346,7 @@ connects_to = "CityTrackMiddle"
 rule = "YellowCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection6" type="Sprite2D" parent="CityEastDistrict" unique_id=618278968]
+[node name="connection6" type="Sprite2D" parent="CityEastDistrict" unique_id=618278968 groups=["Connections"]]
 z_index = 1
 position = Vector2(2673, 729)
 rotation = -3.158144
@@ -1365,7 +1365,7 @@ polygon = PackedVector2Array(2938, 541, 2933, 541, 2933, 552, 2895, 552, 2895, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityHourglassRoom" unique_id=470399397]
+[node name="connection2" type="Sprite2D" parent="CityHourglassRoom" unique_id=470399397 groups=["Connections"]]
 z_index = 1
 position = Vector2(3007, 588)
 rotation = 1.5651413
@@ -1377,7 +1377,7 @@ connects_to = "CityHourglassRoomEscape"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="location" type="Sprite2D" parent="CityHourglassRoom" unique_id=490636576]
+[node name="location" type="Sprite2D" parent="CityHourglassRoom" unique_id=490636576 groups=["Locations"]]
 position = Vector2(2962, 558.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("5_amggv")
@@ -1394,7 +1394,7 @@ polygon = PackedVector2Array(2846, 526, 2846, 555, 2935, 555, 2924, 566, 2918, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityCrystalGenerators" unique_id=405618479]
+[node name="connection2" type="Sprite2D" parent="CityCrystalGenerators" unique_id=405618479 groups=["Connections"]]
 z_index = 1
 position = Vector2(2934, 539)
 rotation = -1.5905987
@@ -1406,7 +1406,7 @@ connects_to = "CityElevatorBottom"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CityCrystalGenerators" unique_id=166262820]
+[node name="connection3" type="Sprite2D" parent="CityCrystalGenerators" unique_id=166262820 groups=["Connections"]]
 z_index = 1
 position = Vector2(2842, 539)
 rotation = -1.5905987
@@ -1470,7 +1470,7 @@ polygon = PackedVector2Array(2713, 526, 2713, 537, 2708, 541, 2697, 542, 2697, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="CityWestOfGenerators" unique_id=372085496]
+[node name="connection" type="Sprite2D" parent="CityWestOfGenerators" unique_id=372085496 groups=["Connections"]]
 z_index = 1
 position = Vector2(2844, 529)
 rotation = -0.004583597
@@ -1489,7 +1489,7 @@ polygon = PackedVector2Array(2901, 524, 2901, 548, 2901, 565.85284, 2889, 566, 2
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="CityElevatorTop" unique_id=1465377231]
+[node name="connection" type="Sprite2D" parent="CityElevatorTop" unique_id=1465377231 groups=["Connections"]]
 z_index = 1
 position = Vector2(2901, 539)
 rotation = -3.1286514
@@ -1501,7 +1501,7 @@ connects_to = "CityCatacombsEntrance"
 rule = "(AbilityProgressiveRoll*2 & YellowCrystalTiles) | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection2" type="Sprite2D" parent="CityElevatorTop" unique_id=907382179]
+[node name="connection2" type="Sprite2D" parent="CityElevatorTop" unique_id=907382179 groups=["Connections"]]
 z_index = 1
 position = Vector2(2928.0002, 572.99994)
 rotation = -1.5717951
@@ -1529,7 +1529,7 @@ polygon = PackedVector2Array(2938, 693, 2920, 693, 2920, 687, 2854, 687, 2854, 6
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="checkpoint" type="Sprite2D" parent="CityElevatorBottom" unique_id=1236522692]
+[node name="checkpoint" type="Sprite2D" parent="CityElevatorBottom" unique_id=1236522692 groups=["Locations"]]
 position = Vector2(2901.0002, 680.00006)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -1539,7 +1539,7 @@ location_id = 10042
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection" type="Sprite2D" parent="CityElevatorBottom" unique_id=1395174844]
+[node name="connection" type="Sprite2D" parent="CityElevatorBottom" unique_id=1395174844 groups=["Connections"]]
 z_index = 1
 position = Vector2(2852, 680.99994)
 rotation = -3.1286514
@@ -1551,7 +1551,7 @@ connects_to = "CityCrystalGenerators"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection2" type="Sprite2D" parent="CityElevatorBottom" unique_id=1665975662]
+[node name="connection2" type="Sprite2D" parent="CityElevatorBottom" unique_id=1665975662 groups=["Connections"]]
 z_index = 1
 position = Vector2(3086.9998, 688)
 rotation = 4.715846
@@ -1570,7 +1570,7 @@ polygon = PackedVector2Array(3015, 540, 3015, 546, 3052, 546, 3052, 534, 3046, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityEastOfElevator" unique_id=1731557263]
+[node name="connection2" type="Sprite2D" parent="CityEastOfElevator" unique_id=1731557263 groups=["Connections"]]
 z_index = 1
 position = Vector2(3015, 547.0001)
 rotation = -3.656973
@@ -1590,7 +1590,7 @@ polygon = PackedVector2Array(3015, 540, 3051, 540, 3051, 533, 3046, 528, 3046, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="CityEntranceLedge" unique_id=1413293289]
+[node name="connection" type="Sprite2D" parent="CityEntranceLedge" unique_id=1413293289 groups=["Connections"]]
 z_index = 1
 position = Vector2(2991.9998, 536)
 rotation = -3.1608129
@@ -1609,7 +1609,7 @@ polygon = PackedVector2Array(3069, 529, 3069, 524, 3063, 523, 3063, 517, 3051, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityEastOfEntranceCorridorLower" unique_id=1723690272]
+[node name="connection2" type="Sprite2D" parent="CityEastOfEntranceCorridorLower" unique_id=1723690272 groups=["Connections"]]
 z_index = 1
 position = Vector2(2991, 523.00006)
 rotation = -5.385186
@@ -1629,7 +1629,7 @@ polygon = PackedVector2Array(3098, 517, 3098, 511, 3104, 511, 3104, 506, 3110, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=1504771835]
+[node name="connection" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=1504771835 groups=["Connections"]]
 z_index = 1
 position = Vector2(3038.0002, 515)
 rotation = 1.581097
@@ -1641,7 +1641,7 @@ connects_to = "CityEntranceLedge"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection2" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=231445939]
+[node name="connection2" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=231445939 groups=["Connections"]]
 z_index = 1
 position = Vector2(3051.0002, 497.99994)
 rotation = 4.44877
@@ -1653,7 +1653,7 @@ connects_to = "EngineerTowerOutside"
 rule = "BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Quill" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=2108865445]
+[node name="Quill" type="Sprite2D" parent="CityEastOfEntranceCorridorUpper" unique_id=2108865445 groups=["Locations"]]
 position = Vector2(3058, 509.99997)
 scale = Vector2(0.5000013, 0.47916627)
 texture = ExtResource("11_otf5x")
@@ -1670,7 +1670,7 @@ polygon = PackedVector2Array(3212, 516, 3212, 491, 3110, 490, 3043, 490, 2996, 4
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="EngineerTowerOutside" unique_id=270921782]
+[node name="connection" type="Sprite2D" parent="EngineerTowerOutside" unique_id=270921782 groups=["Connections"]]
 z_index = 1
 position = Vector2(3075.0002, 529)
 rotation = 1.182285
@@ -1682,7 +1682,7 @@ connects_to = "CityEastOfEntranceCorridorUpper"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="EngineerTowerOutside" unique_id=1292917516]
+[node name="connection3" type="Sprite2D" parent="EngineerTowerOutside" unique_id=1292917516 groups=["Connections"]]
 modulate = Color(0, 0.45472437, 0.14522028, 1)
 z_index = 1
 position = Vector2(3156, 510)
@@ -1696,7 +1696,7 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection4" type="Sprite2D" parent="EngineerTowerOutside" unique_id=1460399227]
+[node name="connection4" type="Sprite2D" parent="EngineerTowerOutside" unique_id=1460399227 groups=["Connections"]]
 z_index = 1
 position = Vector2(3013, 488.99997)
 rotation = -1.5892429
@@ -1715,7 +1715,7 @@ polygon = PackedVector2Array(3155, 517, 3155, 490, 3120, 490, 3120, 439, 3117.18
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection4" type="Sprite2D" parent="CityTelescopeArea" unique_id=830198469]
+[node name="connection4" type="Sprite2D" parent="CityTelescopeArea" unique_id=830198469 groups=["Connections"]]
 modulate = Color(0.56078434, 0, 0.7254902, 1)
 z_index = 1
 position = Vector2(3131.9998, 511.99988)
@@ -1729,7 +1729,7 @@ bidirectional = true
 rule = "SolvedTowerPassword"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CityTelescopeArea" unique_id=563609153]
+[node name="connection5" type="Sprite2D" parent="CityTelescopeArea" unique_id=563609153 groups=["Connections"]]
 z_index = 1
 position = Vector2(3154, 504.00003)
 rotation = 0.020551443
@@ -1741,7 +1741,7 @@ connects_to = "EngineerTowerPulley"
 rule = "ActivateTowerPulley & AbilitySoulBond & Map & SolvedTowerPassword"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="location" type="Sprite2D" parent="CityTelescopeArea" unique_id=446707804]
+[node name="location" type="Sprite2D" parent="CityTelescopeArea" unique_id=446707804 groups=["Locations"]]
 position = Vector2(3079, 506.99997)
 scale = Vector2(0.66667104, 0.6666677)
 texture = ExtResource("5_amggv")
@@ -1751,7 +1751,7 @@ location_id = 6001
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection2" type="Sprite2D" parent="CityTelescopeArea" unique_id=670817452]
+[node name="connection2" type="Sprite2D" parent="CityTelescopeArea" unique_id=670817452 groups=["Connections"]]
 z_index = 1
 position = Vector2(3119.1167, 439.72592)
 rotation = -1.578723
@@ -1770,7 +1770,7 @@ polygon = PackedVector2Array(3070, 620, 3069, 517, 3039, 517, 3039.0002, 568.985
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection5" type="Sprite2D" parent="EngineerTowerPulley" unique_id=1169607167]
+[node name="connection5" type="Sprite2D" parent="EngineerTowerPulley" unique_id=1169607167 groups=["Connections"]]
 z_index = 1
 position = Vector2(3051.264, 615.9621)
 rotation = -4.7148914
@@ -1782,7 +1782,7 @@ connects_to = "EngineerTowerOutside"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection6" type="Sprite2D" parent="EngineerTowerPulley" unique_id=891086422]
+[node name="connection6" type="Sprite2D" parent="EngineerTowerPulley" unique_id=891086422 groups=["Connections"]]
 z_index = 1
 position = Vector2(3036.6292, 557.446)
 rotation = -3.1417937
@@ -1809,7 +1809,7 @@ polygon = PackedVector2Array(3004, 503, 3004, 496, 3010, 496, 3010, 490, 2997, 4
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CavernsOrbNook" unique_id=1088488402]
+[node name="connection2" type="Sprite2D" parent="CavernsOrbNook" unique_id=1088488402 groups=["Connections"]]
 z_index = 1
 position = Vector2(2997.0508, 503.7781)
 rotation = -4.7015095
@@ -1821,7 +1821,7 @@ connects_to = "CityTelescopeArea"
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CavernsOrbNook" unique_id=324648740]
+[node name="connection3" type="Sprite2D" parent="CavernsOrbNook" unique_id=324648740 groups=["Connections"]]
 modulate = Color(0.85882354, 0.49411765, 0.101960786, 1)
 z_index = 1
 position = Vector2(3016, 494.00003)
@@ -1848,7 +1848,7 @@ polygon = PackedVector2Array(3039, 503, 3045, 497, 3081, 497, 3087, 491, 3111, 4
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="CityStatueArea" unique_id=1130992768]
+[node name="connection2" type="Sprite2D" parent="CityStatueArea" unique_id=1130992768 groups=["Connections"]]
 z_index = 1
 position = Vector2(2986.7969, 504.89594)
 rotation = -4.7015095
@@ -1860,7 +1860,7 @@ connects_to = "EngineerTowerOutside"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="location" type="Sprite2D" parent="CityStatueArea" unique_id=181451919]
+[node name="location" type="Sprite2D" parent="CityStatueArea" unique_id=181451919 groups=["Locations"]]
 position = Vector2(3099.0002, 483)
 scale = Vector2(0.66667104, 0.6666677)
 texture = ExtResource("5_amggv")
@@ -1877,7 +1877,7 @@ polygon = PackedVector2Array(3134, 525, 3134.143, 491.00003, 3128, 491, 3128, 49
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="EngineerTowerGF" unique_id=520796037]
+[node name="connection2" type="Sprite2D" parent="EngineerTowerGF" unique_id=520796037 groups=["Connections"]]
 z_index = 1
 position = Vector2(3130, 490.99997)
 rotation = -4.717385
@@ -1897,7 +1897,7 @@ polygon = PackedVector2Array(3134, 525, 3134, 513, 3122, 513, 3105, 495, 3110, 4
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection2" type="Sprite2D" parent="EngineerTowerF1" unique_id=949360869]
+[node name="connection2" type="Sprite2D" parent="EngineerTowerF1" unique_id=949360869 groups=["Connections"]]
 z_index = 1
 position = Vector2(3129, 459.99997)
 rotation = -4.717385
@@ -1925,7 +1925,7 @@ polygon = PackedVector2Array(3140, 525, 3140, 513, 3116, 513, 3104, 501, 3140, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="checkpoint" type="Sprite2D" parent="EngineerTowerF2" unique_id=540935940]
+[node name="checkpoint" type="Sprite2D" parent="EngineerTowerF2" unique_id=540935940 groups=["Locations"]]
 position = Vector2(3092.0002, 494.00003)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -1951,7 +1951,7 @@ rule = "True
 "
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection2" type="Sprite2D" parent="EngineerTowerOutsideLedge" unique_id=135175153]
+[node name="connection2" type="Sprite2D" parent="EngineerTowerOutsideLedge" unique_id=135175153 groups=["Connections"]]
 z_index = 1
 position = Vector2(3029.264, 489.00375)
 rotation = -4.717385
@@ -1970,7 +1970,7 @@ polygon = PackedVector2Array(3073, 528, 3088, 528, 3088, 518, 3088, 508, 3070, 5
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection4" type="Sprite2D" parent="CitySidePathCorner" unique_id=607202759]
+[node name="connection4" type="Sprite2D" parent="CitySidePathCorner" unique_id=607202759 groups=["Connections"]]
 z_index = 1
 position = Vector2(3042.0002, 484.0001)
 rotation = -5.5630884
@@ -1990,7 +1990,7 @@ polygon = PackedVector2Array(3119, 504, 3125, 498, 3132, 498, 3132, 491, 3118, 4
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="CityTopCorridor" unique_id=1980874717]
+[node name="connection" type="Sprite2D" parent="CityTopCorridor" unique_id=1980874717 groups=["Connections"]]
 z_index = 1
 position = Vector2(3008.9998, 526.00006)
 rotation = -4.717385
@@ -2002,7 +2002,7 @@ connects_to = "CityPit"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection2" type="Sprite2D" parent="CityTopCorridor" unique_id=2058233588]
+[node name="connection2" type="Sprite2D" parent="CityTopCorridor" unique_id=2058233588 groups=["Connections"]]
 z_index = 1
 position = Vector2(3022, 514)
 rotation = -4.717385
@@ -2029,7 +2029,7 @@ polygon = PackedVector2Array(3025, 541, 3006, 541, 3006, 528, 3025, 528)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection3" type="Sprite2D" parent="CityPit" unique_id=451302367]
+[node name="connection3" type="Sprite2D" parent="CityPit" unique_id=451302367 groups=["Connections"]]
 z_index = 1
 position = Vector2(3017.0002, 525.00006)
 rotation = -1.5512985
@@ -2041,7 +2041,7 @@ connects_to = "CityCheckpointSlide"
 rule = "BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CityPit" unique_id=1832627351]
+[node name="connection5" type="Sprite2D" parent="CityPit" unique_id=1832627351 groups=["Connections"]]
 z_index = 1
 position = Vector2(3004, 537.00006)
 rotation = -6.2866654
@@ -2069,7 +2069,7 @@ script = ExtResource("4_ofpae")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="checkpoint" type="Sprite2D" parent="CityCheckpointSlide" unique_id=2024576332]
+[node name="checkpoint" type="Sprite2D" parent="CityCheckpointSlide" unique_id=2024576332 groups=["Locations"]]
 position = Vector2(3059, 534)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -2079,7 +2079,7 @@ location_id = 10025
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection" type="Sprite2D" parent="CityCheckpointSlide" unique_id=984790420]
+[node name="connection" type="Sprite2D" parent="CityCheckpointSlide" unique_id=984790420 groups=["Connections"]]
 z_index = 1
 position = Vector2(3003, 520.00006)
 rotation = -4.717385
@@ -2091,7 +2091,7 @@ connects_to = "CityPit"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CityCheckpointSlide" unique_id=1378624870]
+[node name="connection3" type="Sprite2D" parent="CityCheckpointSlide" unique_id=1378624870 groups=["Connections"]]
 z_index = 1
 position = Vector2(2998.0002, 508)
 rotation = -1.5512985
@@ -2103,7 +2103,7 @@ connects_to = "CityTopCorridor"
 rule = "BlueCrystalTiles & GreenCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection5" type="Sprite2D" parent="CityCheckpointSlide" unique_id=427716971]
+[node name="connection5" type="Sprite2D" parent="CityCheckpointSlide" unique_id=427716971 groups=["Connections"]]
 z_index = 1
 position = Vector2(3104.9998, 569)
 rotation = -4.698279
@@ -2138,7 +2138,7 @@ script = ExtResource("4_ofpae")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="connection5" type="Sprite2D" parent="CityDiamondGrid" unique_id=337675766]
+[node name="connection5" type="Sprite2D" parent="CityDiamondGrid" unique_id=337675766 groups=["Connections"]]
 z_index = 1
 position = Vector2(2903.0078, 584.44476)
 rotation = -4.698279
@@ -2151,7 +2151,7 @@ bidirectional = true
 rule = "CityDiamondGridShortcutButton & RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection6" type="Sprite2D" parent="CityDiamondGrid" unique_id=1209535862]
+[node name="connection6" type="Sprite2D" parent="CityDiamondGrid" unique_id=1209535862 groups=["Connections"]]
 z_index = 1
 position = Vector2(3139.9998, 568)
 rotation = -1.5697036
@@ -2163,7 +2163,7 @@ connects_to = "CityCheckpointSlide"
 rule = "(GreenCrystalTiles & BlueCrystalTiles) | ((PullDownCityPulley & AbilitySoulBond) & BlueCrystalTiles)"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection7" type="Sprite2D" parent="CityDiamondGrid" unique_id=297240354]
+[node name="connection7" type="Sprite2D" parent="CityDiamondGrid" unique_id=297240354 groups=["Connections"]]
 modulate = Color(0.12156863, 0.36862746, 0.67058825, 1)
 z_index = 1
 position = Vector2(3142.0002, 509)
@@ -2184,7 +2184,7 @@ script = ExtResource("4_ofpae")
 rule = "Map & MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding & PageConstellationOwl"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="checkpoint" type="Sprite2D" parent="CityDiamondGrid" unique_id=2030429252]
+[node name="checkpoint" type="Sprite2D" parent="CityDiamondGrid" unique_id=2030429252 groups=["Locations"]]
 position = Vector2(2930.0002, 599)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -2207,7 +2207,7 @@ polygon = PackedVector2Array(2979, 510, 2986, 510, 2998, 498, 3027, 498, 3010, 4
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="connection" type="Sprite2D" parent="CityEntrance" unique_id=1313780736]
+[node name="connection" type="Sprite2D" parent="CityEntrance" unique_id=1313780736 groups=["Connections"]]
 z_index = 1
 position = Vector2(3010.0002, 454)
 rotation = -6.280514
@@ -2219,7 +2219,7 @@ connects_to = "CityEntranceLedge"
 rule = "BlueCrystalTiles"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection2" type="Sprite2D" parent="CityEntrance" unique_id=1762776378]
+[node name="connection2" type="Sprite2D" parent="CityEntrance" unique_id=1762776378 groups=["Connections"]]
 z_index = 1
 position = Vector2(3000, 514.99994)
 rotation = -4.701433
@@ -2232,7 +2232,7 @@ bidirectional = true
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="connection3" type="Sprite2D" parent="CityEntrance" unique_id=2024502052]
+[node name="connection3" type="Sprite2D" parent="CityEntrance" unique_id=2024502052 groups=["Connections"]]
 z_index = 1
 position = Vector2(2971, 460)
 rotation = 3.1302385
@@ -2260,7 +2260,7 @@ script = ExtResource("4_ofpae")
 rule = "Map & MapMarkers"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="checkpoint" type="Sprite2D" parent="CityGates" unique_id=1397816541]
+[node name="checkpoint" type="Sprite2D" parent="CityGates" unique_id=1397816541 groups=["Locations"]]
 position = Vector2(2898, 467)
 scale = Vector2(0.53846157, 0.53846157)
 texture = ExtResource("10_m4ljj")
@@ -2270,7 +2270,7 @@ location_id = 10023
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="connection" type="Sprite2D" parent="CityGates" unique_id=726932273]
+[node name="connection" type="Sprite2D" parent="CityGates" unique_id=726932273 groups=["Connections"]]
 z_index = 1
 position = Vector2(2836, 456)
 rotation = 3.1302385

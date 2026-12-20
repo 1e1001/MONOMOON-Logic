@@ -44,7 +44,7 @@ polygon = PackedVector2Array(792, 234, 780, 234, 780, 228, 768.0048, 228.00476, 
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CheckpointCliffsEntrance" type="Sprite2D" parent="CliffsIntro1" unique_id=1020213034]
+[node name="CheckpointCliffsEntrance" type="Sprite2D" parent="CliffsIntro1" unique_id=1020213034 groups=["Locations"]]
 position = Vector2(697, 247)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -53,7 +53,7 @@ location_id = 10060
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsIntro2" type="Sprite2D" parent="CliffsIntro1" unique_id=1828725603]
+[node name="ToCliffsIntro2" type="Sprite2D" parent="CliffsIntro1" unique_id=1828725603 groups=["Connections"]]
 position = Vector2(796, 240)
 texture = ExtResource("7_wmnnp")
 script = ExtResource("8_gr5p3")
@@ -61,7 +61,7 @@ connects_to = "CliffsIntro2"
 rule = "DirectionalBlocks"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToTundraPainting" type="Sprite2D" parent="CliffsIntro1" unique_id=76613027]
+[node name="ToTundraPainting" type="Sprite2D" parent="CliffsIntro1" unique_id=76613027 groups=["Connections"]]
 position = Vector2(526, 248)
 rotation = 1.5707964
 texture = ExtResource("7_wmnnp")
@@ -76,7 +76,7 @@ polygon = PackedVector2Array(780, 234, 780, 222, 774, 222, 774, 210, 780, 204, 7
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CheckpointCliffsEntrance2" type="Sprite2D" parent="CliffsIntro2" unique_id=402386857]
+[node name="CheckpointCliffsEntrance2" type="Sprite2D" parent="CliffsIntro2" unique_id=402386857 groups=["Locations"]]
 position = Vector2(872, 236)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -85,7 +85,7 @@ location_id = 10061
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsIntro1" type="Sprite2D" parent="CliffsIntro2" unique_id=305278152]
+[node name="ToCliffsIntro1" type="Sprite2D" parent="CliffsIntro2" unique_id=305278152 groups=["Connections"]]
 position = Vector2(780, 223)
 rotation = -3.1415927
 texture = ExtResource("7_wmnnp")
@@ -94,7 +94,7 @@ connects_to = "CliffsIntro1"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCliffsIntro3" type="Sprite2D" parent="CliffsIntro2" unique_id=1198009754]
+[node name="ToCliffsIntro3" type="Sprite2D" parent="CliffsIntro2" unique_id=1198009754 groups=["Connections"]]
 position = Vector2(880, 215)
 rotation = -1.5707964
 texture = ExtResource("7_wmnnp")
@@ -116,7 +116,7 @@ script = ExtResource("10_latmx")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCliffsIntro2" type="Sprite2D" parent="CliffsIntro3" unique_id=154841372]
+[node name="ToCliffsIntro2" type="Sprite2D" parent="CliffsIntro3" unique_id=154841372 groups=["Connections"]]
 position = Vector2(857, 211)
 rotation = 1.5707964
 texture = ExtResource("7_wmnnp")
@@ -132,7 +132,7 @@ script = ExtResource("10_latmx")
 rule = "DirectionalBlocks"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCliffsEastHubLower" type="Sprite2D" parent="CliffsIntro3" unique_id=1452013989]
+[node name="ToCliffsEastHubLower" type="Sprite2D" parent="CliffsIntro3" unique_id=1452013989 groups=["Connections"]]
 position = Vector2(857, 183)
 rotation = 3.1415927
 texture = ExtResource("7_wmnnp")
@@ -147,7 +147,7 @@ polygon = PackedVector2Array(858, 180, 822, 180, 810, 192, 786, 192, 780, 186, 7
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CheckpointCliffsEntrance3" type="Sprite2D" parent="CliffsEastHubLower" unique_id=562132982]
+[node name="CheckpointCliffsEntrance3" type="Sprite2D" parent="CliffsEastHubLower" unique_id=562132982 groups=["Locations"]]
 position = Vector2(807, 187)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -156,7 +156,7 @@ location_id = 10062
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsIntro3" type="Sprite2D" parent="CliffsEastHubLower" unique_id=1761855617]
+[node name="ToCliffsIntro3" type="Sprite2D" parent="CliffsEastHubLower" unique_id=1761855617 groups=["Connections"]]
 position = Vector2(858, 167)
 rotation = 6.2831855
 texture = ExtResource("7_wmnnp")
@@ -165,7 +165,7 @@ connects_to = "CliffsIntro3"
 rule = "CliffsIntro3ButtonAndBlock"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCliffsEastHubUpper" type="Sprite2D" parent="CliffsEastHubLower" unique_id=2089091645]
+[node name="ToCliffsEastHubUpper" type="Sprite2D" parent="CliffsEastHubLower" unique_id=2089091645 groups=["Connections"]]
 position = Vector2(763, 146)
 rotation = 4.712389
 texture = ExtResource("7_wmnnp")
@@ -178,7 +178,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 position = Vector2(501, 148)
 rule = "DirectionalBlocks"
 
-[node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsEastHubLower" unique_id=1555321568]
+[node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsEastHubLower" unique_id=1555321568 groups=["Connections"]]
 position = Vector2(440, 174)
 rotation = 9.424778
 texture = ExtResource("10_5k3l3")
@@ -188,7 +188,7 @@ bidirectional = true
 rule = "CliffsBlock1ButtonAndBlock"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCliffsPower" type="Sprite2D" parent="CliffsEastHubLower" unique_id=2021935591]
+[node name="ToCliffsPower" type="Sprite2D" parent="CliffsEastHubLower" unique_id=2021935591 groups=["Connections"]]
 position = Vector2(430, 213)
 rotation = 7.853982
 texture = ExtResource("10_5k3l3")
@@ -211,7 +211,7 @@ script = ExtResource("10_latmx")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="CheckpointCliffsNorthWest2" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=324469640]
+[node name="CheckpointCliffsNorthWest2" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=324469640 groups=["Locations"]]
 position = Vector2(661, 122)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -220,7 +220,7 @@ location_id = 10067
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="CollectablePageT" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=88739466]
+[node name="CollectablePageT" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=88739466 groups=["Locations"]]
 position = Vector2(790, 80)
 texture = ExtResource("10_kyvoy")
 script = ExtResource("6_qsvhl")
@@ -229,7 +229,7 @@ location_id = 2013
 rule = "DirectionalBlocks"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsEastHubLower" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1870116966]
+[node name="ToCliffsEastHubLower" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1870116966 groups=["Connections"]]
 position = Vector2(741, 148)
 rotation = 1.5707964
 texture = ExtResource("7_wmnnp")
@@ -238,7 +238,7 @@ connects_to = "CliffsEastHubLower"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCliffsBird" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1876972050]
+[node name="ToCliffsBird" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1876972050 groups=["Connections"]]
 position = Vector2(907, 90)
 rotation = -1.5707964
 texture = ExtResource("7_wmnnp")
@@ -255,7 +255,7 @@ rule = "CliffsBirdButton"
 position = Vector2(619, 74)
 rule = "DirectionalBlocks"
 
-[node name="ToGladeWestCliffsOutlook" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1052465471]
+[node name="ToGladeWestCliffsOutlook" type="Sprite2D" parent="CliffsEastHubUpper" unique_id=1052465471 groups=["Connections"]]
 position = Vector2(963, 108)
 texture = ExtResource("10_5k3l3")
 script = ExtResource("8_gr5p3")
@@ -274,7 +274,7 @@ metadata/_custom_type_script = "uid://byfgifvau4wpi"
 position = Vector2(911, 17)
 rule = "DirectionalBlocks & AbilityProgressiveRoll*2"
 
-[node name="AmuletRelic" type="Sprite2D" parent="CliffsBird" unique_id=1139712764]
+[node name="AmuletRelic" type="Sprite2D" parent="CliffsBird" unique_id=1139712764 groups=["Locations"]]
 position = Vector2(517, 44)
 texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
@@ -283,7 +283,7 @@ location_id = 5001
 rule = "AbilityDizzy & AbilityProgressiveRoll*3"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="CheckpointCliffsNorthEast" type="Sprite2D" parent="CliffsBird" unique_id=2125200081]
+[node name="CheckpointCliffsNorthEast" type="Sprite2D" parent="CliffsBird" unique_id=2125200081 groups=["Locations"]]
 position = Vector2(877, 79)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -292,7 +292,7 @@ location_id = 10068
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsEastHubUpper" type="Sprite2D" parent="CliffsBird" unique_id=943386218]
+[node name="ToCliffsEastHubUpper" type="Sprite2D" parent="CliffsBird" unique_id=943386218 groups=["Connections"]]
 position = Vector2(884, 89)
 rotation = 1.5707964
 texture = ExtResource("7_wmnnp")
@@ -307,7 +307,7 @@ polygon = PackedVector2Array(432, 180, 396, 180, 390, 186, 390, 192, 216, 192, 2
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CliffsTelescope" type="Sprite2D" parent="CliffsObservatory" unique_id=1602713663]
+[node name="CliffsTelescope" type="Sprite2D" parent="CliffsObservatory" unique_id=1602713663 groups=["Locations"]]
 position = Vector2(319, 182)
 texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
@@ -316,7 +316,7 @@ location_id = 6003
 rule = "CliffsBlock1ButtonAndBlock & CliffsBlock2ToPower & CliffsBlock3ToPower & CliffsBlocks45ToPower"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsBlockShuffle" type="Sprite2D" parent="CliffsObservatory" unique_id=1903681490]
+[node name="ToCliffsBlockShuffle" type="Sprite2D" parent="CliffsObservatory" unique_id=1903681490 groups=["Connections"]]
 position = Vector2(385, 161)
 rotation = 10.995575
 texture = ExtResource("10_5k3l3")
@@ -326,7 +326,7 @@ bidirectional = true
 rule = "Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCliffsPower" type="Sprite2D" parent="CliffsObservatory" unique_id=1435332199]
+[node name="ToCliffsPower" type="Sprite2D" parent="CliffsObservatory" unique_id=1435332199 groups=["Connections"]]
 position = Vector2(408, 197)
 rotation = 1.5707964
 texture = ExtResource("7_wmnnp")
@@ -335,7 +335,7 @@ connects_to = "CliffsPower"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCliffsSouthwestPuzzles" type="Sprite2D" parent="CliffsObservatory" unique_id=1496043096]
+[node name="ToCliffsSouthwestPuzzles" type="Sprite2D" parent="CliffsObservatory" unique_id=1496043096 groups=["Connections"]]
 position = Vector2(29, 223)
 rotation = 1.5707964
 texture = ExtResource("10_5k3l3")
@@ -345,7 +345,7 @@ bidirectional = true
 rule = "DirectionalBlocks & Pulleys"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="CliffsBlueOrb" type="Sprite2D" parent="CliffsObservatory" unique_id=1231730555]
+[node name="CliffsBlueOrb" type="Sprite2D" parent="CliffsObservatory" unique_id=1231730555 groups=["Locations"]]
 position = Vector2(53, 146)
 texture = ExtResource("12_kyvoy")
 region_enabled = true
@@ -391,7 +391,7 @@ rule = "CliffsBlock2ButtonAndBlock"
 position = Vector2(440, 83)
 rule = "CliffsBlock3"
 
-[node name="ToCliffsAboveObservatory" type="Sprite2D" parent="CliffsBlockShuffle" unique_id=314202263]
+[node name="ToCliffsAboveObservatory" type="Sprite2D" parent="CliffsBlockShuffle" unique_id=314202263 groups=["Connections"]]
 position = Vector2(327, 96)
 rotation = 9.424778
 texture = ExtResource("10_5k3l3")
@@ -407,7 +407,7 @@ polygon = PackedVector2Array(414, 210, 378, 210, 372, 216, 372, 222, 366, 228, 3
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CheckpointCliffsNearPower" type="Sprite2D" parent="CliffsPower" unique_id=833266989]
+[node name="CheckpointCliffsNearPower" type="Sprite2D" parent="CliffsPower" unique_id=833266989 groups=["Locations"]]
 position = Vector2(445, 241)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -416,7 +416,7 @@ location_id = 10064
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsSouthwestPuzzles" type="Sprite2D" parent="CliffsPower" unique_id=1441512721]
+[node name="ToCliffsSouthwestPuzzles" type="Sprite2D" parent="CliffsPower" unique_id=1441512721 groups=["Connections"]]
 position = Vector2(275, 239)
 rotation = 9.424778
 texture = ExtResource("10_5k3l3")
@@ -432,7 +432,7 @@ polygon = PackedVector2Array(12, 222, 6, 222, 6, 258, 252, 258, 264, 246, 270, 2
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CheckpointCliffsNearPower2" type="Sprite2D" parent="CliffsSouthwestPuzzles" unique_id=152805187]
+[node name="CheckpointCliffsNearPower2" type="Sprite2D" parent="CliffsSouthwestPuzzles" unique_id=152805187 groups=["Locations"]]
 position = Vector2(26, 253)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -451,7 +451,7 @@ polygon = PackedVector2Array(210, 126, 150, 126, 150, 114, 156, 114, 156, 90, 21
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCliffsFountain" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=1470637659]
+[node name="ToCliffsFountain" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=1470637659 groups=["Connections"]]
 position = Vector2(184, 96)
 rotation = 10.995575
 texture = ExtResource("10_5k3l3")
@@ -465,7 +465,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 position = Vector2(387, 51)
 rule = "DirectionalBlocks"
 
-[node name="CheckpointCliffsNorthWest" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=811190452]
+[node name="CheckpointCliffsNorthWest" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=811190452 groups=["Locations"]]
 position = Vector2(259, 104)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")
@@ -474,7 +474,7 @@ location_id = 10066
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="CliffsTelescope" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=574637331]
+[node name="CliffsTelescope" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=574637331 groups=["Locations"]]
 position = Vector2(286, -27)
 texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
@@ -483,7 +483,7 @@ location_id = 8001
 rule = "DirectionalBlocks & AbilityFrameLocking & Map & OrbBlue*7 & OrbGreen*7 & OrbYellow*7 & OrbRed*7"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=1336808131]
+[node name="ToCliffsObservatory" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=1336808131 groups=["Connections"]]
 position = Vector2(178, 127)
 rotation = 7.853982
 texture = ExtResource("7_wmnnp")
@@ -502,7 +502,7 @@ polygon = PackedVector2Array(234, 60, 234, 6, 228, 0, 0, 0, 0, 18, 6, 24, 6, 36,
 script = ExtResource("4_75gr4")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="CheckpointCliffsSprings" type="Sprite2D" parent="CliffsFountain" unique_id=561884729]
+[node name="CheckpointCliffsSprings" type="Sprite2D" parent="CliffsFountain" unique_id=561884729 groups=["Locations"]]
 position = Vector2(39, 56)
 texture = ExtResource("5_0j3bu")
 script = ExtResource("6_qsvhl")

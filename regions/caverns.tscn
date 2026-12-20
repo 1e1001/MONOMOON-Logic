@@ -35,7 +35,7 @@ polygon = PackedVector2Array(2878, 533, 2878, 542, 2898, 542, 2887, 553, 2887, 5
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="Caverns Checkpoint (25,10)" type="Sprite2D" parent="CavernsEntrance" unique_id=1661838530]
+[node name="Caverns Checkpoint (25,10)" type="Sprite2D" parent="CavernsEntrance" unique_id=1661838530 groups=["Locations"]]
 position = Vector2(-4.7683716e-07, 0.9999995)
 scale = Vector2(0.61538464, 0.61538464)
 texture = ExtResource("3_r6wxp")
@@ -45,7 +45,7 @@ location_id = 10015
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCavernsLowRailRoom" type="Sprite2D" parent="CavernsEntrance" unique_id=1674963829]
+[node name="ToCavernsLowRailRoom" type="Sprite2D" parent="CavernsEntrance" unique_id=1674963829 groups=["Connections"]]
 modulate = Color(1, 0.12156863, 0.12156863, 1)
 z_index = 1
 position = Vector2(10, -8)
@@ -78,7 +78,7 @@ polygon = PackedVector2Array(2928, 529, 2928, 553, 2922, 558, 2922, 571, 2922, 5
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsEntrance" type="Sprite2D" parent="CavernsLowRailRoom" unique_id=1822753540]
+[node name="ToCavernsEntrance" type="Sprite2D" parent="CavernsLowRailRoom" unique_id=1822753540 groups=["Connections"]]
 modulate = Color(0.14963982, 0.13760002, 0.86, 1)
 z_index = 1
 position = Vector2(-6, 23)
@@ -89,7 +89,7 @@ connects_to = "CavernsEntrance"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCavernsMoleBounce" type="Sprite2D" parent="CavernsLowRailRoom" unique_id=367988443]
+[node name="ToCavernsMoleBounce" type="Sprite2D" parent="CavernsLowRailRoom" unique_id=367988443 groups=["Connections"]]
 modulate = Color(1, 0.85, 0, 1)
 z_index = 1
 position = Vector2(-17, -51)
@@ -100,7 +100,7 @@ connects_to = "CavernsMoleBounce"
 rule = "RailPlatforms & Pulleys & CavernsMBPulleyButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCavernsWormIntro" type="Sprite2D" parent="CavernsLowRailRoom" unique_id=126199972]
+[node name="ToCavernsWormIntro" type="Sprite2D" parent="CavernsLowRailRoom" unique_id=126199972 groups=["Connections"]]
 modulate = Color(0.86, 0.86, 0.86, 1)
 z_index = 1
 position = Vector2(15, 8)
@@ -119,7 +119,7 @@ polygon = PackedVector2Array(2954, 504, 2946, 504, 2946, 475, 2935, 475, 2910, 4
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsLowRailRoom" type="Sprite2D" parent="CavernsMoleBounce" unique_id=1894483071]
+[node name="ToCavernsLowRailRoom" type="Sprite2D" parent="CavernsMoleBounce" unique_id=1894483071 groups=["Connections"]]
 modulate = Color(1, 0.12156863, 0.12156863, 1)
 z_index = 1
 position = Vector2(-42, 17)
@@ -138,7 +138,7 @@ script = ExtResource("8_awt3r")
 rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="Caverns Green Orb (25,12)" type="Sprite2D" parent="CavernsMoleBounce" unique_id=31020842]
+[node name="Caverns Green Orb (25,12)" type="Sprite2D" parent="CavernsMoleBounce" unique_id=31020842 groups=["Locations"]]
 position = Vector2(-30, -74)
 texture = ExtResource("9_vo5eh")
 hframes = 4
@@ -149,7 +149,7 @@ location_id = 3102
 rule = "Moles"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCavernsWormIntro" type="Sprite2D" parent="CavernsMoleBounce" unique_id=1966855107]
+[node name="ToCavernsWormIntro" type="Sprite2D" parent="CavernsMoleBounce" unique_id=1966855107 groups=["Connections"]]
 z_index = 1
 position = Vector2(11, 14)
 rotation = 1.5825015
@@ -167,7 +167,7 @@ polygon = PackedVector2Array(2979, 533, 2979, 569, 3098, 569, 3098, 571, 3116, 5
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsMoleBounce" type="Sprite2D" parent="CavernsWormIntro" unique_id=897773098]
+[node name="ToCavernsMoleBounce" type="Sprite2D" parent="CavernsWormIntro" unique_id=897773098 groups=["Connections"]]
 modulate = Color(1, 0.924, 0.24000001, 1)
 z_index = 1
 position = Vector2(-43, 0)
@@ -178,7 +178,7 @@ connects_to = "CavernsMoleBounce"
 rule = "AbilitySelfInfusion | Worms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Caverns Checkpoint (26,11)" type="Sprite2D" parent="CavernsWormIntro" unique_id=1475946469]
+[node name="Caverns Checkpoint (26,11)" type="Sprite2D" parent="CavernsWormIntro" unique_id=1475946469 groups=["Locations"]]
 position = Vector2(24.999998, 9.999998)
 scale = Vector2(0.61538464, 0.61538464)
 texture = ExtResource("3_r6wxp")
@@ -188,7 +188,7 @@ location_id = 10104
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCavernsWormTunnel" type="Sprite2D" parent="CavernsWormIntro" unique_id=25330041]
+[node name="ToCavernsWormTunnel" type="Sprite2D" parent="CavernsWormIntro" unique_id=25330041 groups=["Connections"]]
 modulate = Color(0.55666655, 0.24000001, 1, 1)
 z_index = 1
 position = Vector2(-14, -73)
@@ -199,7 +199,7 @@ connects_to = "CavernsWormTunnel"
 rule = "Worms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCavernsLowRailRoom" type="Sprite2D" parent="CavernsWormIntro" unique_id=136268940]
+[node name="ToCavernsLowRailRoom" type="Sprite2D" parent="CavernsWormIntro" unique_id=136268940 groups=["Connections"]]
 modulate = Color(1, 0.24000001, 0.24000001, 1)
 z_index = 1
 position = Vector2(-43, 84)
@@ -210,7 +210,7 @@ connects_to = "CavernsLowRailRoom"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCavernsRailRoom" type="Sprite2D" parent="CavernsWormIntro" unique_id=1350285011]
+[node name="ToCavernsRailRoom" type="Sprite2D" parent="CavernsWormIntro" unique_id=1350285011 groups=["Connections"]]
 modulate = Color(1, 0.60733336, 0.24000001, 1)
 z_index = 1
 position = Vector2(146, -36)
@@ -229,7 +229,7 @@ polygon = PackedVector2Array(3037, 402, 3055, 402, 3055, 414, 3049, 420, 3031, 4
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsWormIntro" type="Sprite2D" parent="CavernsWormTunnel" unique_id=797988282]
+[node name="ToCavernsWormIntro" type="Sprite2D" parent="CavernsWormTunnel" unique_id=797988282 groups=["Connections"]]
 z_index = 1
 position = Vector2(8, 29)
 rotation = 1.5825015
@@ -239,7 +239,7 @@ connects_to = "CavernsWormIntro"
 rule = "True"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="ToCavernsWormLift" type="Sprite2D" parent="CavernsWormTunnel" unique_id=728625049]
+[node name="ToCavernsWormLift" type="Sprite2D" parent="CavernsWormTunnel" unique_id=728625049 groups=["Connections"]]
 modulate = Color(0, 1, 0.14999986, 1)
 z_index = 1
 position = Vector2(28, -20)
@@ -258,7 +258,7 @@ polygon = PackedVector2Array(3028, 347, 3028, 361, 3067, 361, 3073, 367, 3096, 3
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsWormTunnel" type="Sprite2D" parent="CavernsWormLift" unique_id=1069803214]
+[node name="ToCavernsWormTunnel" type="Sprite2D" parent="CavernsWormLift" unique_id=1069803214 groups=["Connections"]]
 modulate = Color(0.55666655, 0.24000001, 1, 1)
 z_index = 1
 position = Vector2(-36, 25)
@@ -285,7 +285,7 @@ polygon = PackedVector2Array(3028, 347, 3019, 347, 3008, 336, 2967, 336, 2967, 3
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsWormLift" type="Sprite2D" parent="CavernsCrossroads" unique_id=1808390821]
+[node name="ToCavernsWormLift" type="Sprite2D" parent="CavernsCrossroads" unique_id=1808390821 groups=["Connections"]]
 modulate = Color(0.65999997, 1, 0.71099997, 1)
 z_index = 1
 position = Vector2(42, 13)
@@ -320,7 +320,7 @@ polygon = PackedVector2Array(3144, 438, 3167, 438, 3175, 446, 3224, 446, 3224, 4
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsRailRoom" type="Sprite2D" parent="CavernsHighRailRoom" unique_id=335931903]
+[node name="ToCavernsRailRoom" type="Sprite2D" parent="CavernsHighRailRoom" unique_id=335931903 groups=["Connections"]]
 z_index = 1
 position = Vector2(-3, 22)
 rotation = 7.8492713
@@ -338,7 +338,7 @@ script = ExtResource("8_awt3r")
 rule = "RailPlatforms & Pulleys"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCavernsLowWormJump" type="Sprite2D" parent="CavernsHighRailRoom" unique_id=321694563]
+[node name="ToCavernsLowWormJump" type="Sprite2D" parent="CavernsHighRailRoom" unique_id=321694563 groups=["Connections"]]
 modulate = Color(1, 0, 0, 1)
 z_index = 1
 position = Vector2(-47, -23)
@@ -357,7 +357,7 @@ polygon = PackedVector2Array(3141, 415, 3139, 415, 3133, 409, 3126, 409, 3126, 3
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsRailRoom" type="Sprite2D" parent="CavernsLowWormJump" unique_id=610670590]
+[node name="ToCavernsRailRoom" type="Sprite2D" parent="CavernsLowWormJump" unique_id=610670590 groups=["Connections"]]
 modulate = Color(1, 0.60733336, 0.24000001, 1)
 z_index = 1
 position = Vector2(-4, 40)
@@ -368,7 +368,7 @@ connects_to = "CavernsHighRailRoom"
 rule = "RailPlatforms"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
-[node name="Caverns Checkpoint (27,13)" type="Sprite2D" parent="CavernsLowWormJump" unique_id=910355303]
+[node name="Caverns Checkpoint (27,13)" type="Sprite2D" parent="CavernsLowWormJump" unique_id=910355303 groups=["Locations"]]
 position = Vector2(19.999998, 2.9999986)
 scale = Vector2(0.61538464, 0.61538464)
 texture = ExtResource("3_r6wxp")
@@ -378,7 +378,7 @@ location_id = 10039
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="ToCavernsHighWormJump" type="Sprite2D" parent="CavernsLowWormJump" unique_id=1677550974]
+[node name="ToCavernsHighWormJump" type="Sprite2D" parent="CavernsLowWormJump" unique_id=1677550974 groups=["Connections"]]
 modulate = Color(0.19, 0.29799992, 1, 1)
 z_index = 1
 position = Vector2(-4, -24)
@@ -397,7 +397,7 @@ polygon = PackedVector2Array(3182, 373, 3182, 359, 3157, 359, 3152, 353, 3132, 3
 script = ExtResource("2_kl4jm")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToCavernsLowWormJump" type="Sprite2D" parent="CavernsHighWormJump" unique_id=92088042]
+[node name="ToCavernsLowWormJump" type="Sprite2D" parent="CavernsHighWormJump" unique_id=92088042 groups=["Connections"]]
 modulate = Color(1, 0, 0, 1)
 z_index = 1
 position = Vector2(6.0000076, 20.000004)
@@ -416,7 +416,7 @@ script = ExtResource("8_awt3r")
 rule = "Worms | AbilitySelfInfusion"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCavernsFountainRoom" type="Sprite2D" parent="CavernsHighWormJump" unique_id=531185648]
+[node name="ToCavernsFountainRoom" type="Sprite2D" parent="CavernsHighWormJump" unique_id=531185648 groups=["Connections"]]
 modulate = Color(0.39360026, 0.16399999, 0.82, 1)
 z_index = 1
 position = Vector2(41.000008, -12.999996)
