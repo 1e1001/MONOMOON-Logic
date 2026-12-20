@@ -2,39 +2,147 @@
 
 [ext_resource type="Script" uid="uid://b0fy73jqybgqx" path="res://visualizer/map.gd" id="1_701ly"]
 [ext_resource type="PackedScene" uid="uid://dm7ovtry64ts" path="res://mainmain.tscn" id="1_o4in6"]
-[ext_resource type="Script" uid="uid://5u7fdma2fqn5" path="res://visualizer/inventory.gd" id="3_ex5g4"]
+[ext_resource type="Script" uid="uid://boemimov6ocmc" path="res://visualizer/visualizer.gd" id="1_rlvcg"]
+[ext_resource type="Script" uid="uid://cda7xwmo0a8n3" path="res://visualizer/ap_websocket/ap_websocket.gd" id="2_rlvcg"]
 
-[node name="Visualizer" type="TabContainer" unique_id=1276322766]
+[node name="Visualizer" type="HSplitContainer" unique_id=900217374]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-current_tab = 1
+split_offsets = PackedInt32Array(149)
+split_offset = 149
+script = ExtResource("1_rlvcg")
 
-[node name="Map" type="ScrollContainer" parent="." unique_id=553252398]
+[node name="Tabs" type="TabContainer" parent="." unique_id=1458437078]
+layout_mode = 2
+current_tab = 3
+
+[node name="Path" type="ScrollContainer" parent="Tabs" unique_id=1406988713]
 visible = false
+layout_mode = 2
+horizontal_scroll_mode = 0
+metadata/_tab_index = 0
+
+[node name="Label" type="RichTextLabel" parent="Tabs/Path" unique_id=1574879866]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "No target"
+
+[node name="Items" type="ScrollContainer" parent="Tabs" unique_id=1688224398]
+visible = false
+layout_mode = 2
+horizontal_scroll_mode = 0
+metadata/_tab_index = 1
+
+[node name="GridContainer" type="GridContainer" parent="Tabs/Items" unique_id=2001909366]
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 2
+
+[node name="Config" type="ScrollContainer" parent="Tabs" unique_id=59561943]
+visible = false
+layout_mode = 2
+horizontal_scroll_mode = 0
+metadata/_tab_index = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Tabs/Config" unique_id=1979361806]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="shuffle_abilities" type="CheckButton" parent="Tabs/Config/VBoxContainer" unique_id=136209788]
+layout_mode = 2
+text = "Ability Shuffle"
+
+[node name="shuffle_mechanisms" type="CheckButton" parent="Tabs/Config/VBoxContainer" unique_id=1760147982]
+layout_mode = 2
+text = "Mechanism Shuffle"
+
+[node name="shuffle_creatures" type="CheckButton" parent="Tabs/Config/VBoxContainer" unique_id=1202546534]
+layout_mode = 2
+text = "Creature Shuffle"
+
+[node name="split_crystal_tiles" type="CheckButton" parent="Tabs/Config/VBoxContainer" unique_id=902830111]
+layout_mode = 2
+text = "Split Crystal Tiles"
+
+[node name="progressive_roll" type="CheckButton" parent="Tabs/Config/VBoxContainer" unique_id=455731035]
+layout_mode = 2
+text = "Progressive Roll"
+
+[node name="start_region" type="OptionButton" parent="Tabs/Config/VBoxContainer" unique_id=1885246637]
+layout_mode = 2
+
+[node name="LogicFilter" type="CheckButton" parent="Tabs/Config/VBoxContainer" unique_id=2036820048]
+layout_mode = 2
+button_pressed = true
+text = "Hide OoL"
+
+[node name="Server" type="ScrollContainer" parent="Tabs" unique_id=888814915]
+layout_mode = 2
+horizontal_scroll_mode = 0
+metadata/_tab_index = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Tabs/Server" unique_id=399295387]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Address" type="LineEdit" parent="Tabs/Server/VBoxContainer" unique_id=2040679286]
+layout_mode = 2
+placeholder_text = "host:port"
+
+[node name="Slot" type="LineEdit" parent="Tabs/Server/VBoxContainer" unique_id=834739039]
+layout_mode = 2
+placeholder_text = "slot name"
+
+[node name="Password" type="LineEdit" parent="Tabs/Server/VBoxContainer" unique_id=2011322283]
+layout_mode = 2
+placeholder_text = "password"
+secret = true
+
+[node name="Connect" type="Button" parent="Tabs/Server/VBoxContainer" unique_id=1395773150]
+layout_mode = 2
+text = "Connect"
+
+[node name="Disconnect" type="Button" parent="Tabs/Server/VBoxContainer" unique_id=1613314109]
+visible = false
+layout_mode = 2
+text = "Disconnect"
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Tabs/Server/VBoxContainer" unique_id=75640050]
+layout_mode = 2
+text = "Waiting for something to happen?"
+fit_content = true
+
+[node name="AP" type="Node" parent="Tabs/Server/VBoxContainer" unique_id=1857481004]
+script = ExtResource("2_rlvcg")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1440739649]
+layout_mode = 2
+mouse_filter = 1
+
+[node name="Map" type="ScrollContainer" parent="PanelContainer" unique_id=553252398]
 layout_mode = 2
 size_flags_vertical = 3
 mouse_force_pass_scroll_events = false
 horizontal_scroll_mode = 2
 vertical_scroll_mode = 2
 script = ExtResource("1_701ly")
-metadata/_tab_index = 0
-metadata/_tab_name = "Map"
 
-[node name="Root" type="Control" parent="Map" unique_id=1961029159]
+[node name="Root" type="Control" parent="PanelContainer/Map" unique_id=1961029159]
 custom_minimum_size = Vector2(3848, 1510)
 layout_mode = 2
 mouse_filter = 2
 
-[node name="Scaler" type="Control" parent="Map/Root" unique_id=759380265]
+[node name="Scaler" type="Control" parent="PanelContainer/Map/Root" unique_id=759380265]
 anchors_preset = 0
 offset_right = 3848.0
 offset_bottom = 1510.0
 mouse_filter = 2
 
-[node name="Main" parent="Map/Root/Scaler" unique_id=224307317 instance=ExtResource("1_o4in6")]
+[node name="Main" parent="PanelContainer/Map/Root/Scaler" unique_id=224307317 instance=ExtResource("1_o4in6")]
 layout_mode = 0
 anchors_preset = 0
 anchor_right = 0.0
@@ -47,47 +155,24 @@ grow_horizontal = 1
 grow_vertical = 1
 mouse_filter = 2
 
-[node name="IndicatorBox" type="PanelContainer" parent="Map/Root" unique_id=1493096261]
+[node name="Arrow" type="Line2D" parent="PanelContainer/Map/Root/Scaler" unique_id=1768517039]
+z_index = 5
+position = Vector2(315, 270)
+width = 2.0
+
+[node name="IndicatorBox" type="PanelContainer" parent="PanelContainer/Map/Root" unique_id=1493096261]
+z_index = 10
 layout_mode = 0
 offset_right = 1.0
 offset_bottom = 23.0
 mouse_filter = 2
 
-[node name="Indicator" type="Label" parent="Map/Root/IndicatorBox" unique_id=1620160238]
-z_index = 10
+[node name="Indicator" type="RichTextLabel" parent="PanelContainer/Map/Root/IndicatorBox" unique_id=746336370]
 layout_mode = 2
+mouse_filter = 2
+text = "hi :3"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
 vertical_alignment = 2
 justification_flags = 160
-
-[node name="Inventory" type="ScrollContainer" parent="." unique_id=1735727482]
-layout_mode = 2
-script = ExtResource("3_ex5g4")
-metadata/_tab_index = 1
-
-[node name="GridContainer" type="GridContainer" parent="Inventory" unique_id=460543763]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-columns = 2
-
-[node name="Label" type="Label" parent="Inventory/GridContainer" unique_id=2033879259]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Item 1"
-
-[node name="TextEdit" type="TextEdit" parent="Inventory/GridContainer" unique_id=1201877839]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "0"
-tab_input_mode = false
-
-[node name="Label2" type="Label" parent="Inventory/GridContainer" unique_id=1911319045]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "Item 2"
-
-[node name="TextEdit2" type="TextEdit" parent="Inventory/GridContainer" unique_id=1966887290]
-layout_mode = 2
-size_flags_horizontal = 3
-text = "0"
-tab_input_mode = false

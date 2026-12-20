@@ -19,11 +19,6 @@ config/icon="res://icon.svg"
 
 gdscript/warnings/incompatible_ternary=0
 
-[display]
-
-window/size/viewport_width=640
-window/size/viewport_height=360
-
 [global_group]
 
 Events=""

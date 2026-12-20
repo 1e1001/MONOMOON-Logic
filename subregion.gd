@@ -13,7 +13,7 @@ func _ready():
 		bounds_min.y = min(bounds_min.y, vertex.y)
 		bounds_max.x = max(bounds_max.x, vertex.x)
 		bounds_max.y = max(bounds_max.y, vertex.y)
-	center = (bounds_max + bounds_min) / 2
+	center = (bounds_max + bounds_min) / 2 + offset + position + get_parent().position
 
 func to_json() -> Dictionary:
 	var data = {

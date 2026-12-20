@@ -97,7 +97,7 @@ enum Item {
 	AbilitySleep,
 	AbilityRoll,
 	AbilityProgressiveRoll,
-	AbilitySelfInfusion,
+	AbilitySelfInfusion = 12005,
 	AbilityFrameLocking,
 	AbilitySoulBond
 }

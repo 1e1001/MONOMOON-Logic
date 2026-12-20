@@ -1,9 +1,12 @@
 class_name LogicalBase
 extends Sprite2D
 
+var full_map_position: Vector2
+
 func _ready():
 	if self.get_groups().is_empty():
 		print("invalid logical ", get_parent().name, "/", self.name)
+	full_map_position = self.position + get_parent().position + get_parent().get_parent().position
 
 ##SYNTAX:[br]
 ##* True[br]
