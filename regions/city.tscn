@@ -1199,7 +1199,7 @@ texture = ExtResource("5_amggv")
 script = ExtResource("6_wor10")
 location_name = "City Red Orb (28,5)"
 location_id = 3201
-rule = "CrystalTiles | (YellowCrystalTiles & GreenCrystalTiles & BlueCrystalTiles)"
+rule = "YellowCrystalTiles & GreenCrystalTiles & BlueCrystalTiles & CitySouthDistrictGear"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="CityConstellationSlab" type="Polygon2D" parent="." unique_id=672601622 groups=["Regions"]]

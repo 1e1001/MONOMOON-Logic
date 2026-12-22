@@ -14,7 +14,6 @@
 [node name="Forest" type="Node2D" unique_id=310576387]
 
 [node name="MAP" type="TextureRect" parent="." unique_id=1950656694]
-visible = false
 z_index = -1
 z_as_relative = false
 offset_left = -3146.0002
@@ -301,10 +300,8 @@ rule = "ProgressiveAcornsSquirrels & AbilitySoulBond"
 
 [node name="ToCavernsCrossroads" parent="ForestPainting" unique_id=2134381213 instance=ExtResource("3_kt866")]
 position = Vector2(-10, 2)
-texture = ExtResource("7_0afre")
 connects_to = "CavernsCrossroads"
-bidirectional = true
-rule = "(CrossroadsPulleyButton & Pulleys) | AbilitySelfInfusion"
+rule = "(CrossroadsPulleyButton & Pulleys) | AbilitySelfInfusion | AbilityProgressiveRoll"
 
 [node name="ToForestPorcupineHole" parent="ForestPainting" unique_id=195344792 instance=ExtResource("3_kt866")]
 self_modulate = Color(0, 1, 0, 1)

@@ -535,10 +535,8 @@ color = Color(0.49803922, 0.7490196, 1, 0.41960785)
 polygon = PackedVector2Array(47, 125, 78, 125, 78, 112, 73, 118, 56, 118, 73, 101, 83, 101, 83, 104, 103, 104, 103, 57, 66, 57, 49, 76, 42, 76, 36, 83, 36, 101, 49, 101, 54, 107, 47, 112)
 
 [node name="ToSwampBottomRightLake" parent="SwampBottomLake" unique_id=1543378095 instance=ExtResource("5_guqmt")]
-position = Vector2(98, 121)
-texture = ExtResource("9_7ggw6")
+position = Vector2(105, 107)
 connects_to = "SwampBottomRightLake"
-bidirectional = true
 rule = "(SpringPlatforms & SwampBelowElevatorButton & AbilitySoulBond) | AbilitySelfInfusion"
 
 [node name="SwampBottomRightLake" parent="." unique_id=251733502 instance=ExtResource("2_fsgfc")]
@@ -549,6 +547,12 @@ polygon = PackedVector2Array(102, 112, 108, 112, 108, 106, 114, 100, 120, 100, 1
 position = Vector2(163, 114)
 connects_to = "SwampCoastJunction"
 rule = "(Frogs & Pulleys & AbilitySoulBond) | (Frogs & AbilitySelfInfusion)"
+
+[node name="ToSwampBottomLake" parent="SwampBottomRightLake" unique_id=701284547 instance=ExtResource("5_guqmt")]
+position = Vector2(91, 123)
+rotation = 3.1415927
+connects_to = "SwampBottomLake"
+rule = "AbilitySelfInfusion"
 
 [node name="SwampCoastJunction" parent="." unique_id=1161206092 instance=ExtResource("2_fsgfc")]
 color = Color(0, 1, 0, 0.41960785)
