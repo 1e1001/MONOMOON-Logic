@@ -537,7 +537,6 @@ polygon = PackedVector2Array(47, 125, 78, 125, 78, 112, 73, 118, 56, 118, 73, 10
 [node name="ToSwampBottomRightLake" parent="SwampBottomLake" unique_id=1543378095 instance=ExtResource("5_guqmt")]
 position = Vector2(105, 107)
 connects_to = "SwampBottomRightLake"
-bidirectional = true
 rule = "(SpringPlatforms & SwampBelowElevatorButton & AbilitySoulBond) | AbilitySelfInfusion"
 
 [node name="SwampBottomRightLake" parent="." unique_id=251733502 instance=ExtResource("2_fsgfc")]
@@ -553,7 +552,6 @@ rule = "(Frogs & Pulleys & AbilitySoulBond) | (Frogs & AbilitySelfInfusion)"
 position = Vector2(91, 123)
 rotation = 3.1415927
 connects_to = "SwampBottomLake"
-bidirectional = true
 rule = "AbilitySelfInfusion"
 
 [node name="SwampCoastJunction" parent="." unique_id=1161206092 instance=ExtResource("2_fsgfc")]
