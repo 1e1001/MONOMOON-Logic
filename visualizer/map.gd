@@ -92,7 +92,7 @@ func _ready() -> void:
 	for region in get_tree().get_nodes_in_group("Regions"):
 		register_region(region)
 	for connection in get_tree().get_nodes_in_group("Connections"):
-		register_logical(connection, "%s>%s" % [connection.get_parent().name, connection.connects_to], ("2%s↔%s" % [connection.get_parent().name, connection.connects_to]) if connection.bidirectional else ("2→%s" % connection.connects_to))
+		register_logical(connection, "%s>%s" % [connection.get_parent().name, connection.connects_to], ("2%s <-> %s" % [connection.get_parent().name, connection.connects_to]) if connection.bidirectional else ("2 -> %s" % connection.connects_to))
 	for event in get_tree().get_nodes_in_group("Events"):
 		register_logical(event, "%s/%s" % [event.get_parent().name, event.name], "3%s" % event.name)
 	for location in get_tree().get_nodes_in_group("Locations"):

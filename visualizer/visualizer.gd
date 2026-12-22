@@ -359,7 +359,7 @@ func do_refresh() -> void:
 			for next_region in region_path:
 				map_arrow.add_point(visuals[next_region].center)
 				path_list.push_color(Color.CYAN)
-				path_list.add_text("→")
+				path_list.add_text("-> ")
 				path_list.add_text(next_region)
 				path_list.pop()
 				path_rule(resolved_rule_ast(connections[at_region][next_region]))
@@ -367,7 +367,11 @@ func do_refresh() -> void:
 				at_region = next_region
 		if target.size() > 1:
 			map_arrow.add_point(visuals[map.selected_end].full_map_position)
-			path_list.push_color(Color.CYAN if target[1] == ">" else Color.MAGENTA)
+			if target[1] == ">":
+				path_list.push_color(Color.CYAN)
+				path_list.add_text("-> ")
+			else:
+				path_list.push_color(Color.MAGENTA)
 			path_list.add_text(target[2])
 			path_list.pop()
 			path_rule(resolved_rule_ast(connections[target[0]][target[2]] if target[1] == ">" else locations[target[0]][target[2]]))
