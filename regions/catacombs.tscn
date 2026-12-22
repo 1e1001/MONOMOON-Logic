@@ -1028,7 +1028,7 @@ skew = -7.390976e-05
 texture = ExtResource("5_ureep")
 script = ExtResource("6_x15s0")
 connects_to = "CatacombsGreenOrbNook"
-rule = "BoxCrabs & Pulleys & AbilityProgressiveRoll*2"
+rule = "BoxCrabs & Pulleys & AbilityProgressiveRoll & AbilitySoulBond"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToCatacombsCityEntranceAndRitualRoom" type="Sprite2D" parent="CatacombsAboveCityEntrance" unique_id=1673968107]

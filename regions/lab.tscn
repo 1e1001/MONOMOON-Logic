@@ -125,7 +125,7 @@ texture = ExtResource("10_q8gqm")
 script = ExtResource("8_5s1nb")
 connects_to = "GladeCastleEntrance"
 bidirectional = true
-rule = "LabGladeDoorSwitch"
+rule = "LabGladeDoorSwitch & AbilitySoulBond"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="ToLabMoonResearch" type="Sprite2D" parent="LabMoonshardMap" unique_id=259461577]
@@ -420,7 +420,7 @@ rotation = -1.5888816
 texture = ExtResource("7_bfjdx")
 script = ExtResource("8_5s1nb")
 connects_to = "LabCatacombsPath"
-rule = "Pulleys"
+rule = "Pulleys & LabPulleyButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="LabMoonCrateStorage" type="Polygon2D" parent="." unique_id=974283271 groups=["Regions"]]

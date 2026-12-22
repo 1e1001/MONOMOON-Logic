@@ -312,6 +312,13 @@ rotation = 2.3561945
 connects_to = "ForestPorcupineHole"
 rule = "True"
 
+[node name="Connection" parent="CavernsCrossroads" unique_id=465324048 instance=ExtResource("11_hsn7b")]
+self_modulate = Color(1, 0, 0, 1)
+position = Vector2(-16, -14)
+scale = Vector2(-1, -1)
+connects_to = "ForestPainting"
+rule = "(CrossroadsPulleyButton & Pulleys) | AbilitySelfInfusion"
+
 [node name="CavernsHighRailRoom" type="Polygon2D" parent="." unique_id=698777828 groups=["Regions"]]
 position = Vector2(3191, 424)
 color = Color(0.86, 0.4942133, 0.1032, 0.5372549)
