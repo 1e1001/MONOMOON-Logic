@@ -420,7 +420,7 @@ modulate = Color(1, 0, 1, 1)
 position = Vector2(-41, -51)
 scale = Vector2(-1, -1)
 connects_to = "ForestVaseAcorn"
-rule = "AbilityRoll | AbilityProgressiveRoll"
+rule = "AbilityProgressiveRoll"
 
 [node name="GladeWestCastle" parent="." unique_id=213201027 instance=ExtResource("1_4b1yi")]
 position = Vector2(-1261, -344)
