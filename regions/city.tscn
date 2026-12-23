@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://cxux74aobbdl5" path="res://crystal_sea_tile.png" id="2_yw8yc"]
 [ext_resource type="Texture2D" uid="uid://gbsts2ui03ph" path="res://event.png" id="3_8wfmw"]
 [ext_resource type="Texture2D" uid="uid://d3jtxvwqqhgy6" path="res://crystal_earth_tile.png" id="3_gs58u"]
+[ext_resource type="Texture2D" uid="uid://jdoy2sh4xc5c" path="res://grid.png" id="3_rxww5"]
+[ext_resource type="FontFile" uid="uid://be3e1iu25kl16" path="res://SpaceMono-Regular.ttf" id="4_30h6m"]
 [ext_resource type="Script" uid="uid://cq2udgef86y2m" path="res://event.gd" id="4_ofpae"]
 [ext_resource type="Texture2D" uid="uid://44qgxudb1ecj" path="res://ap_marker.png" id="5_amggv"]
 [ext_resource type="Script" uid="uid://we2471vk1xsa" path="res://location.gd" id="6_wor10"]
@@ -43,6 +45,62 @@ metadata/_edit_lock_ = true
 position = Vector2(5667.2026, 1519.2927)
 scale = Vector2(0.32688543, 0.32688537)
 texture = ExtResource("2_gs58u")
+metadata/_edit_lock_ = true
+
+[node name="Grid" type="TextureRect" parent="." unique_id=610514771]
+self_modulate = Color(1, 1, 1, 0.41960785)
+texture_filter = 1
+offset_left = -120.0
+offset_top = -66.0
+offset_right = 3483.0
+offset_bottom = 1191.0
+texture = ExtResource("3_rxww5")
+stretch_mode = 1
+metadata/_edit_lock_ = true
+
+[node name="NumbersX" type="RichTextLabel" parent="Grid" unique_id=656672256]
+layout_mode = 0
+offset_left = 42.0
+offset_top = 1257.0
+offset_right = 3563.0
+offset_bottom = 1305.0
+theme_override_fonts/normal_font = ExtResource("4_30h6m")
+theme_override_font_sizes/normal_font_size = 32
+text = "00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 3
+metadata/_edit_lock_ = true
+
+[node name="NumbersY" type="RichTextLabel" parent="Grid" unique_id=1837378366]
+layout_mode = 0
+offset_left = -47.0
+offset_top = 9.0
+offset_right = -7.0
+offset_bottom = 1243.0
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("4_30h6m")
+theme_override_font_sizes/normal_font_size = 32
+text = "19
+18
+17
+16
+15
+14
+13
+12
+11
+10
+09
+08
+07
+06
+05
+04
+03
+02
+01"
+vertical_alignment = 3
 metadata/_edit_lock_ = true
 
 [node name="CityCatacombsEntrance" type="Polygon2D" parent="." unique_id=723195089 groups=["Regions"]]
@@ -433,7 +491,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 [node name="CityUndergroundDropEntrance" type="Polygon2D" parent="." unique_id=807566479 groups=["Regions"]]
 position = Vector2(389, 459)
 color = Color(0.31874275, 0.4109833, 9.62615e-08, 0.4862745)
-polygon = PackedVector2Array(2918, 562, 2913, 567, 2918, 567, 2925, 567, 2930, 562, 2955, 562, 2955, 549, 2949, 543, 2915, 543, 2915, 549, 2925, 549, 2930, 555, 2924, 555)
+polygon = PackedVector2Array(2918, 562, 2913, 567, 2918, 567, 2925, 567, 2930, 562, 2955, 562, 2955, 549, 2949, 543, 2924, 543, 2924, 549, 2925, 549, 2930, 555, 2924, 555)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -1143,32 +1201,19 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 [node name="CitySouthDistrictElevator" type="Polygon2D" parent="." unique_id=1490228957 groups=["Regions"]]
 position = Vector2(354, 459)
 color = Color(0.48250103, 0.0028387518, 0.8340048, 0.4862745)
-polygon = PackedVector2Array(2924, 567, 2924, 613, 2936, 613, 2935.693, 591.9567, 2942, 586, 2942, 550, 2945, 550, 2945, 543, 2920, 543, 2920, 549, 2924, 549)
+polygon = PackedVector2Array(2924, 567, 2924, 613, 2936, 613, 2936, 586, 2936, 561, 2942, 555, 2947, 555, 2953, 550, 2953, 543, 2924, 543, 2924, 549)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
 [node name="connection4" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=667688160]
 z_index = 1
-position = Vector2(2947.0002, 546.00006)
+position = Vector2(2955.9998, 546)
 rotation = -0.010350347
 scale = Vector2(0.33800796, 0.33800793)
 skew = -7.390976e-05
 texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityUndergroundDropEntrance"
-bidirectional = true
-rule = "CityUndergroundDropEntranceButton"
-metadata/_custom_type_script = "uid://djqwu0wreu0k2"
-
-[node name="connection5" type="Sprite2D" parent="CitySouthDistrictElevator" unique_id=743140314]
-z_index = 1
-position = Vector2(2917.9998, 546)
-rotation = -0.010350347
-scale = Vector2(0.33800796, 0.33800793)
-skew = -7.390976e-05
-texture = ExtResource("7_2tn0d")
-script = ExtResource("8_she80")
-connects_to = "CityEastDistrict"
 bidirectional = true
 rule = "CityUndergroundDropEntranceButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
@@ -1284,7 +1329,7 @@ metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 [node name="CityEastDistrict" type="Polygon2D" parent="." unique_id=1881858035 groups=["Regions"]]
 position = Vector2(382, 343)
 color = Color(1, 1, 1, 0.2901961)
-polygon = PackedVector2Array(2883, 546, 2883, 559, 2883, 563, 2877, 569, 2869, 569, 2835, 569, 2817, 587, 2811, 587, 2799, 600, 2788, 599, 2788, 587, 2685, 587, 2667, 587, 2667, 611, 2679, 611, 2680, 606, 2685, 600, 2721, 600, 2726, 606, 2806, 606, 2811, 600, 2817, 600, 2817, 606, 2833.9922, 606, 2824, 617, 2763, 617, 2763, 629, 2763, 642, 2752, 653, 2710, 653, 2703, 659, 2644, 659, 2661, 642, 2662, 636, 2662, 623, 2631, 623, 2631, 636, 2654, 636, 2638, 653, 2590, 653, 2590, 695, 2595, 690, 2602, 690, 2602, 684, 2632, 684, 2643, 695, 2650, 695, 2656, 702, 2680, 702, 2680, 696, 2704, 696, 2709, 702, 2691, 720, 2674, 720, 2674, 738, 2685, 738, 2685, 731, 2692, 731, 2716, 707, 2722, 707, 2722, 702, 2722, 677, 2614, 677, 2614, 672, 2625, 660, 2631, 660, 2631, 666, 2710, 666, 2715, 660, 2759, 660, 2781, 636, 2799, 635, 2800, 630, 2817, 630, 2817, 635, 2823, 642, 2830, 642, 2847, 659, 2871, 659, 2871, 666, 2887, 666, 2887, 659, 2878, 659, 2878, 653, 2853, 653, 2836, 635, 2829, 635, 2824, 629, 2824, 624, 2829, 624, 2846.7622, 606, 2860, 606, 2877, 623, 2896, 623, 2896, 605, 2896, 593, 2872, 593, 2866, 599, 2824, 599, 2824, 593, 2841, 576, 2883, 576, 2925, 576, 2925, 546)
+polygon = PackedVector2Array(2883, 546, 2883, 559, 2883, 563, 2877, 569, 2869, 569, 2835, 569, 2817, 587, 2811, 587, 2799, 600, 2788, 599, 2788, 587, 2685, 587, 2667, 587, 2667, 611, 2679, 611, 2680, 606, 2685, 600, 2721, 600, 2726, 606, 2806, 606, 2811, 600, 2817, 600, 2817, 606, 2833.9922, 606, 2824, 617, 2763, 617, 2763, 629, 2763, 642, 2752, 653, 2710, 653, 2703, 659, 2644, 659, 2661, 642, 2662, 636, 2662, 623, 2631, 623, 2631, 636, 2654, 636, 2638, 653, 2590, 653, 2590, 695, 2595, 690, 2602, 690, 2602, 684, 2632, 684, 2643, 695, 2650, 695, 2656, 702, 2680, 702, 2680, 696, 2704, 696, 2709, 702, 2691, 720, 2674, 720, 2674, 738, 2685, 738, 2685, 731, 2692, 731, 2716, 707, 2722, 707, 2722, 702, 2722, 677, 2614, 677, 2614, 672, 2625, 660, 2631, 660, 2631, 666, 2710, 666, 2715, 660, 2759, 660, 2781, 636, 2799, 635, 2800, 630, 2817, 630, 2817, 635, 2823, 642, 2830, 642, 2847, 659, 2871, 659, 2871, 666, 2878, 666, 2878, 653, 2853, 653, 2836, 635, 2829, 635, 2824, 629, 2824, 624, 2829, 624, 2846.7622, 606, 2860, 606, 2877, 623, 2896, 623, 2896, 605, 2896, 593, 2872, 593, 2866, 599, 2824, 599, 2824, 593, 2841, 576, 2883, 576, 2925, 576, 2925, 546)
 script = ExtResource("2_qkp1m")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
