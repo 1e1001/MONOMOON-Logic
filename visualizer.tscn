@@ -158,6 +158,7 @@ mouse_filter = 2
 [node name="Arrow" type="Line2D" parent="PanelContainer/Map/Root/Scaler" unique_id=1768517039]
 z_index = 5
 position = Vector2(315, 270)
+points = PackedVector2Array(333, 480)
 width = 2.0
 
 [node name="IndicatorBox" type="PanelContainer" parent="PanelContainer/Map/Root" unique_id=1493096261]

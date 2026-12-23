@@ -376,6 +376,10 @@ func do_refresh() -> void:
 			path_list.pop()
 			path_rule(resolved_rule_ast(connections[target[0]][target[2]] if target[1] == ">" else locations[target[0]][target[2]]))
 			path_list.newline()
+		var visual = visuals.get(map.selected_end)
+		if visual is LogicalBase:
+			path_list.add_text("Raw rule: %s" % visual.rule)
+			path_list.newline()
 		if map_arrow.points.size() >= 2:
 			var arrow_tip = map_arrow.points[map_arrow.points.size() - 1]
 			var arrow_normal = (arrow_tip - map_arrow.points[map_arrow.points.size() - 2]).normalized()
