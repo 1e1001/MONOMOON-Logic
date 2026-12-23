@@ -565,7 +565,7 @@ rule = "CoastBubbleLakeButton"
 modulate = Color(1, 0.91, 0.100000024, 1)
 position = Vector2(-1145, 60)
 rotation = -1.5641073
-connects_to = "SwampCoastArmadilloWall"
+connects_to = "SwampCoastArmadilloWallLeft"
 rule = "Lyre & Grapplers"
 
 [node name="CoastUnderwater" parent="." unique_id=697037780 instance=ExtResource("2_j6dh7")]
