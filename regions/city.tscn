@@ -228,7 +228,7 @@ texture = ExtResource("7_2tn0d")
 script = ExtResource("8_she80")
 connects_to = "CityHourglassRoom"
 bidirectional = true
-rule = "SwampHourglassLever & SwampPainting & (UnlockCatacombsPainting | (UnlockCityPainting & (CrystalTiles | YellowCrystalTiles))) & CityDiamondGridShortcutButton & RailPlatforms & CityRailPulleyRoomButton"
+rule = "SwampHourglassLever & SwampPainting & (UnlockCatacombsPainting | (UnlockCityPainting & YellowCrystalTiles)) & CityDiamondGridShortcutButton & RailPlatforms & CityRailPulleyRoomButton"
 metadata/_custom_type_script = "uid://djqwu0wreu0k2"
 
 [node name="CityBelowHourglass" type="Polygon2D" parent="." unique_id=1379287901 groups=["Regions"]]

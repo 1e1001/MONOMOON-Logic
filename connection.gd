@@ -11,8 +11,12 @@ var connection_name: String:
 		return get_parent().name + " -> " + connects_to if connects_to else "UNDEFINED"
 
 func to_json() -> Dictionary:
+	Main.parser.current_node = self
+	var r = Main.parser.parse(rule)
+	if r.is_empty():
+		push_error(get_path())
 	return {
 		"name": connection_name,
 		"connects": connects_to if connects_to else "UNDEFINED",
-		"access_rule": Main.parser.parse(rule)
+		"access_rule": r
 	}

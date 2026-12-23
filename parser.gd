@@ -187,6 +187,9 @@ func _parse_ast() -> AST:
 	return null
 
 func _flattened_rule(rule: Dictionary, term: String) -> Array:
+	if rule.is_empty():
+		push_error("Empty rule (cascading error)")
+		return []
 	if rule.rule == term and rule.options.is_empty():
 		return rule.children
 	return [rule]
@@ -349,6 +352,9 @@ static var item_to_name = {
 #	"worlds.monomoon.options.ProgressiveRoll"
 func compress_item(ast: ASTItem) -> Dictionary:
 	var item: Item = Item[ast.word]
+	if item == Item.AbilityRoll or item == Item.CrystalTiles:
+		push_error("%s: Unexpected %s in rule (use the split version instead)" % [current_node.get_path(), item])
+		return {}
 	if item == Item.AbilityProgressiveRoll:
 		return {
 			"rule": "Or",
