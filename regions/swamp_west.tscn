@@ -363,6 +363,7 @@ rotation = 3.1417594
 scale = Vector2(0.59772116, 0.5352942)
 texture = ExtResource("6_xd2u5")
 connects_to = "CoastAboveBubbleLake"
+bidirectional = true
 rule = "SwampCoastArmadilloWallBrokenFromLeft | SwampCoastArmadilloWallBrokenFromRight"
 
 [node name="SwampFireGravOrb" type="Polygon2D" parent="." unique_id=841934230 groups=["Regions"]]
