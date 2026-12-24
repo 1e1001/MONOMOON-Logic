@@ -52,7 +52,7 @@ rule = "LowGravityWands | (RepelStones & AbilitySoulBond & AbilitySelfInfusion &
 
 [node name="TundraPillar" parent="TundraPainting" unique_id=660489408 instance=ExtResource("4_g0ecf")]
 position = Vector2(896, 620)
-rule = "TundraBlock & DirectionalBlocks & AbilityFrameLocking & Map & AbilityProgressiveRoll*2"
+rule = "TundraBlock & DirectionalBlocks & AbilityFrameLocking & AbilityProgressiveRoll*2"
 
 [node name="TundraPainting" parent="TundraPainting" unique_id=118260714 instance=ExtResource("4_g0ecf")]
 position = Vector2(837, 647)

@@ -2181,7 +2181,7 @@ position = Vector2(3023, 588)
 scale = Vector2(0.8697888, 0.9062506)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "Map & MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding & PageConstellationOwl"
+rule = "MapMarkers & PageChestDiamondsWall & PageTelescopes & PageWaterworksWaterWheel & PageSlide & PageEnding & PageConstellationOwl"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="checkpoint" type="Sprite2D" parent="CityDiamondGrid" unique_id=2030429252]
@@ -2257,7 +2257,7 @@ position = Vector2(2937, 466)
 scale = Vector2(0.625, 0.625)
 texture = ExtResource("3_8wfmw")
 script = ExtResource("4_ofpae")
-rule = "Map & MapMarkers"
+rule = "MapMarkers"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="checkpoint" type="Sprite2D" parent="CityGates" unique_id=1397816541]
