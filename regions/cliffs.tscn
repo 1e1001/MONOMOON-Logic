@@ -474,7 +474,7 @@ location_id = 10066
 rule = "True"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="CliffsDragonStatue" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=574637331]
+[node name="CliffsDragonStatue" type="Sprite2D" parent="CliffsAboveObservatory" unique_id=574637331 groups=["Locations"]]
 position = Vector2(286, -27)
 texture = ExtResource("11_5k3l3")
 script = ExtResource("6_qsvhl")
