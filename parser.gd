@@ -355,6 +355,46 @@ func compress_item(ast: ASTItem) -> Dictionary:
 	if item == Item.AbilityRoll or item == Item.CrystalTiles:
 		push_error("%s: Unexpected %s in rule (use the split version instead)" % [current_node.get_path(), item])
 		return {}
+	if item == Item.MapMarkers:
+		return {
+			"rule": "And",
+			"options": [],
+			"filtered_resolution": false,
+			"children": [
+				{
+					"rule": "Has",
+					"options": [],
+					"filtered_resolution": false,
+					"args": {"item_name": "Map Markers", "count": 1}
+				},
+				{
+					"rule": "Has",
+					"options": [],
+					"filtered_resolution": false,
+					"args": {"item_name": "Map", "count": 1}
+				}
+			]
+		}
+	if item == Item.AbilityFrameLocking:
+		return {
+			"rule": "And",
+			"options": [],
+			"filtered_resolution": false,
+			"children": [
+				{
+					"rule": "Has",
+					"options": [{"option": "worlds.monomoon.options.ShuffleAbilities", "value": 1, "operator": "eq"}],
+					"filtered_resolution": true,
+					"args": {"item_name": "Ability: Frame Locking", "count": 1}
+				},
+				{
+					"rule": "Has",
+					"options": [],
+					"filtered_resolution": false,
+					"args": {"item_name": "Map", "count": 1}
+				}
+			]
+		}
 	if item == Item.AbilityProgressiveRoll:
 		return {
 			"rule": "Or",

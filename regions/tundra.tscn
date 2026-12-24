@@ -52,7 +52,7 @@ rule = "LowGravityWands | (RepelStones & AbilitySoulBond & AbilitySelfInfusion &
 
 [node name="TundraPillar" parent="TundraPainting" unique_id=660489408 instance=ExtResource("4_g0ecf")]
 position = Vector2(896, 620)
-rule = "TundraBlock & DirectionalBlocks & AbilityFrameLocking & Map & AbilityProgressiveRoll*2"
+rule = "TundraBlock & DirectionalBlocks & AbilityFrameLocking & AbilityProgressiveRoll*2"
 
 [node name="TundraPainting" parent="TundraPainting" unique_id=118260714 instance=ExtResource("4_g0ecf")]
 position = Vector2(837, 647)
@@ -76,7 +76,7 @@ rotation = 1.5707964
 texture = ExtResource("5_xubqm")
 connects_to = "TundraEntry"
 bidirectional = true
-rule = "Pulleys & TundraLeftIceWall"
+rule = "TundraLeftIceWall"
 
 [node name="ToTundraDizzyRollEast" parent="TundraUpperJunction" unique_id=1368702952 instance=ExtResource("3_3ut71")]
 position = Vector2(554, 612)
@@ -184,7 +184,7 @@ position = Vector2(762, 721)
 texture = ExtResource("5_xubqm")
 connects_to = "TundraShortcutJunction"
 bidirectional = true
-rule = "TundraRightIceWall"
+rule = "True"
 
 [node name="TundraRightIceWall" parent="TundraEntry" unique_id=1804652651 instance=ExtResource("4_g0ecf")]
 position = Vector2(739, 685)
@@ -358,7 +358,7 @@ rule = "TundraShortcutButton"
 
 [node name="TundraGoatPuzzles" parent="." unique_id=2040069348 instance=ExtResource("2_o0sfe")]
 color = Color(0, 0, 1, 0.41960785)
-polygon = PackedVector2Array(378, 450, 348, 450, 306, 492, 306, 480, 312, 474, 312, 468, 318, 468, 330, 456, 336, 456, 336, 450, 324, 438, 288, 438, 288, 444, 282, 450, 282, 456, 264, 456, 258, 450, 246, 450, 228, 432, 216, 432, 216, 438, 204, 438, 198, 444, 198, 450, 162, 450, 156, 444, 150, 444, 150, 432, 156, 426, 156, 420, 132, 420, 132, 414, 126, 414, 126, 408, 204, 408, 204, 420, 210, 426, 216, 426, 216, 420, 222, 420, 228, 414, 234, 414, 258, 438, 270, 438, 276, 432, 282, 432, 288, 426, 252, 390, 234, 390, 228, 384, 192, 384, 192, 378, 204, 366, 204, 360, 210, 354, 216, 354, 222, 348, 228, 348, 228, 354, 234, 360, 234, 366, 246, 378, 282, 378, 288, 384, 300, 384, 306, 390, 306, 396, 318, 408, 342, 408, 348, 402, 354, 402, 354, 408, 360, 414, 372, 414, 378, 420)
+polygon = PackedVector2Array(378, 450, 348, 450, 306, 492, 306, 480, 312, 474, 312, 468, 318, 468, 330, 456, 336, 456, 336, 450, 324, 438, 288, 438, 288, 444, 282, 450, 282, 456, 264, 456, 258, 450, 246, 450, 228, 432, 216, 432, 216, 438, 204, 438, 198, 444, 198, 450, 162, 450, 156, 444, 150, 444, 150, 432, 156, 426, 156, 420, 132, 420, 132, 414, 126, 414, 126, 408, 204, 408, 204, 420, 210, 426, 216, 426, 216, 420, 222, 420, 228, 414, 234, 414, 258, 438, 270, 438, 276, 432, 282, 432, 288, 426, 252, 390, 234, 390, 228, 384, 192, 384, 192, 378, 204, 366, 204, 360, 210, 354, 216, 354, 222, 348, 228, 348, 228, 354, 234, 360, 234, 366, 246, 378, 282, 378, 288, 384, 300, 384, 306, 390, 306, 396, 318, 408, 325, 408, 337, 420, 350, 420, 360, 432, 378, 432)
 
 [node name="TundraLeftButton" parent="TundraGoatPuzzles" unique_id=479634052 instance=ExtResource("4_g0ecf")]
 position = Vector2(130, 411)

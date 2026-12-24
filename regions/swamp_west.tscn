@@ -106,7 +106,7 @@ metadata/_custom_type_script = "uid://cq2udgef86y2m"
 editor_description = "Flower Quest. doing this without coast painting or with any further death warp shenanigans is firmly out of logic and will not be accounted for."
 position = Vector2(-173, -13)
 scale = Vector2(0.5, 0.5)
-rule = "StartFlowerQuest & SwampLongPlatformBottomButton & SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & SwampCoastArmadilloWallBroken & CoastPainting & TundraRollTutorialIceWall & TundraRightIceWall & TundraShortcutIceWall & (TundraPainting | (CliffsPainting & CliffsBlock1ButtonAndBlock & CliffsIntro3ButtonAndBlock))"
+rule = "StartFlowerQuest & SwampLongPlatformBottomButton & SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & (SwampCoastArmadilloWallBrokenFromLeft | SwampCoastArmadilloWallBrokenFromRight) & CoastPainting & TundraRollTutorialIceWall & TundraRightIceWall & TundraShortcutIceWall & (TundraPainting | (CliffsPainting & CliffsBlock1ButtonAndBlock & CliffsIntro3ButtonAndBlock))"
 
 [node name="SwampAboveLever" type="Polygon2D" parent="." unique_id=1398326562 groups=["Regions"]]
 position = Vector2(270, -1)
@@ -151,7 +151,7 @@ metadata/_custom_type_script = "uid://we2471vk1xsa"
 
 [node name="SwampLongPlatformStart" type="Polygon2D" parent="." unique_id=410351787 groups=["Regions"]]
 color = Color(0.13999999, 0.21166658, 1, 0.4)
-polygon = PackedVector2Array(162, -68, 162, -41, 81, -41, 76, -35, 45, -35, 32, -47, 23, -47, 23, -41, -1, -41, -45, -41, -51, -47, -81, -47, -87, -41, -121, -41, -143, -41, -177, -41, -183, -47, -189, -47, -201, -59, -225, -59, -242, -42, -246, -42, -231, -26, -221, -26, -213, -18, -206, -18, -206, -13, -201, -8, -194, -8, -177, 10, -164, 10, -158, 16, -152, 16, -146, 23, -146, 31, -153, 31, -169, 47, -165, 52, -159, 52, -147, 64, -121, 64, -121, 84, -143, 84, -143, 78, -153, 78, -178, 54, -184, 54, -184, 40, -178, 40, -167, 29, -171, 25, -183, 25, -189, 31, -245, 31, -245, 22, -227, 22, -227, 11, -221, 6, -221, 1, -227, 1, -227, -6, -256, -35, -263, -35, -263, -50, -257, -56, -246, -56, -250, -60, -250, -74, -232, -74, -227, -79, -227, -86, -212, -86, -201, -75, -170, -74, -163, -67, -163, -61, -158, -57, -106, -57, -101, -61, -101, -67, -94, -74, -86, -74, -81, -69, -63, -69, -56, -62, -56, -57, -51, -57, -47, -60, 14, -60, 15, -80, 44, -80, 50, -86, 57, -86, 62, -91, 98, -91, 105, -86, 117, -86, 129, -74, 148, -74, 154, -68)
+polygon = PackedVector2Array(162, -68, 162, -41, 81, -41, 76, -35, 45, -35, 32, -47, 23, -47, 23, -41, -1, -41, -45, -41, -51, -47, -81, -47, -87, -41, -121, -41, -143, -41, -177, -41, -183, -47, -189, -47, -201, -59, -225, -59, -242, -42, -246, -42, -231, -26, -221, -26, -213, -18, -206, -18, -206, -13, -201, -8, -194, -8, -177, 10, -164, 10, -158, 16, -152, 16, -146, 23, -146, 31, -153, 31, -169, 47, -165, 52, -159, 52, -147, 64, -121, 64, -121, 84, -143, 84, -143, 78, -153, 78, -178, 54, -184, 54, -184, 40, -178, 40, -167, 29, -171, 25, -183, 25, -189, 31, -227, 31, -227, 22, -227, 11, -221, 6, -221, 1, -227, 1, -227, -6, -256, -35, -263, -35, -263, -50, -257, -56, -246, -56, -250, -60, -250, -74, -232, -74, -227, -79, -227, -86, -212, -86, -201, -75, -170, -74, -163, -67, -163, -61, -158, -57, -106, -57, -101, -61, -101, -67, -94, -74, -86, -74, -81, -69, -63, -69, -56, -62, -56, -57, -51, -57, -47, -60, 14, -60, 15, -80, 44, -80, 50, -86, 57, -86, 62, -91, 98, -91, 105, -86, 117, -86, 129, -74, 148, -74, 154, -68)
 script = ExtResource("2_xulup")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -253,7 +253,7 @@ rule = "True"
 
 [node name="SwampNearCoastArmadilloWall" type="Polygon2D" parent="." unique_id=1722764364 groups=["Regions"]]
 color = Color(0.01666665, 1, 0, 0.38039216)
-polygon = PackedVector2Array(-255, -74, -255, -59, -273, -59, -278, -54, -278, -48, -299, -48, -299, -54, -311, -54, -311, -73, -305, -78, -305, -85, -298, -92, -255, -92, -255, -83, -267, -83, -270, -80, -266, -80, -261, -74)
+polygon = PackedVector2Array(-255, -74, -255, -59, -263, -59, -272, -49, -278, -48, -278, -80, -273, -80, -267, -74)
 script = ExtResource("2_xulup")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
@@ -266,16 +266,28 @@ rule = "True"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
 [node name="ToSwampNearCoastArmadilloWall" parent="SwampNearCoastArmadilloWall" unique_id=1196541656 instance=ExtResource("5_gp1x3")]
-modulate = Color(0.6666666, 1, 0, 1)
-position = Vector2(-319, -63)
+modulate = Color(0.7607843, 1, 0, 1)
+position = Vector2(-279.00003, -56.000004)
 rotation = -3.1449397
 scale = Vector2(0.50295717, 0.50295717)
-texture = ExtResource("6_xd2u5")
-connects_to = "SwampCoastArmadilloWall"
-bidirectional = true
-rule = "SwampCoastArmadilloWallBroken"
+connects_to = "SwampCoastArmadilloWallRight"
+rule = "True"
 
-[node name="ToSwampFireGravOrb" parent="SwampNearCoastArmadilloWall" unique_id=1644130603 instance=ExtResource("5_gp1x3")]
+[node name="ToSwampNearCoastFeather" parent="SwampNearCoastArmadilloWall" unique_id=1856940596 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.92156863, 0.08235294, 0.08235294, 1)
+position = Vector2(-304, -45.999996)
+rotation = 0.9328359
+scale = Vector2(0.50295717, 0.50295717)
+connects_to = "SwampNearCoastFeather"
+rule = "True"
+
+[node name="SwampFireGravOrbAccess" type="Polygon2D" parent="." unique_id=2137469173 groups=["Regions"]]
+color = Color(1, 0.7179457, 0.9721082, 0.38039216)
+polygon = PackedVector2Array(-278, -79, -278, -61, -298, -61, -298, -67, -303, -72, -310, -72, -310, -84, -304, -92, -298, -92, -255, -92, -255, -83, -267, -83, -298, -83, -301, -79)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="ToSwampFireGravOrb" parent="SwampFireGravOrbAccess" unique_id=1714767072 instance=ExtResource("5_gp1x3")]
 modulate = Color(1, 0.8333334, 0, 1)
 position = Vector2(-252.00003, -89)
 rotation = -3.1449397
@@ -285,7 +297,7 @@ connects_to = "SwampFireGravOrb"
 bidirectional = true
 rule = "SwampBurnNorthWestThorns"
 
-[node name="SwampBurnNorthWestThorns" type="Sprite2D" parent="SwampNearCoastArmadilloWall" unique_id=779680476 groups=["Events"]]
+[node name="SwampBurnNorthWestThorns" type="Sprite2D" parent="SwampFireGravOrbAccess" unique_id=1762825893 groups=["Events"]]
 editor_description = "No logic for Candle yet.  If candle is shuffled, this should require the current rule or candle"
 position = Vector2(-267, -87)
 scale = Vector2(0.5833333, 0.5833333)
@@ -295,58 +307,121 @@ rule = "(SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & Braziers)"
 todo = true
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
+[node name="ToSwampCoastArmadilloWallRight" parent="SwampFireGravOrbAccess" unique_id=1641540139 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.7607843, 1, 0, 1)
+position = Vector2(-302, -65.99999)
+rotation = -3.755847
+scale = Vector2(0.50295717, 0.50295717)
+connects_to = "SwampCoastArmadilloWallRight"
+rule = "True"
+
+[node name="ToSwampNearCoastArmadilloWall" parent="SwampFireGravOrbAccess" unique_id=104501542 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.015686275, 1, 0, 1)
+position = Vector2(-279, -75)
+rotation = -6.2869167
+scale = Vector2(0.50295717, 0.50295717)
+connects_to = "SwampNearCoastArmadilloWall"
+rule = "True"
+
 [node name="SwampNearCoastFeather" type="Polygon2D" parent="." unique_id=1019655847 groups=["Regions"]]
 color = Color(0.92, 0.08279998, 0.08279998, 0.47058824)
-polygon = PackedVector2Array(-278, -48, -299, -48, -299, -20, -304, -20, -304, -5, -257, -5, -245, 5, -245, 22, -231, 22, -235, 17, -235, 0, -254, -20, -268, -20, -274, -14, -278, -14)
+polygon = PackedVector2Array(-278, -36, -299, -36, -299, -20, -299, -1, -304, -1, -304, 12, -273, 12, -278, 17, -286, 17, -286, 30, -279, 30, -250, 0, -236, 0, -236, -7, -242, -13, -255, -13, -272, 4, -278, 4, -278, -14)
 script = ExtResource("2_xulup")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="ToSwampLongPlatformStart" parent="SwampNearCoastFeather" unique_id=41106987 instance=ExtResource("5_gp1x3")]
-modulate = Color(0, 0.083333254, 1, 1)
-position = Vector2(-237.99998, 18.000006)
-rotation = 1.577436
-connects_to = "SwampLongPlatformStart"
-rule = "True"
-
-[node name="ToSwampNearCoastArmadilloWall" parent="SwampNearCoastFeather" unique_id=48121519 instance=ExtResource("5_gp1x3")]
-modulate = Color(0.53, 0.24803999, 0.08480001, 1)
-position = Vector2(-288, -48)
+[node name="ToSwampFireGravOrbAccess" parent="SwampNearCoastFeather" unique_id=811795351 instance=ExtResource("5_gp1x3")]
+modulate = Color(1, 0.7176471, 0.972549, 1)
+position = Vector2(-289, -39)
 rotation = -1.5774007
 scale = Vector2(0.50295717, 0.50295717)
-texture = ExtResource("6_xd2u5")
-connects_to = "SwampNearCoastArmadilloWall"
-bidirectional = true
-rule = "SwampNorthWestDoorButtonA & SwampNorthWestDoorButtonB & SpringPlatforms & AbilitySoulBond"
+connects_to = "SwampFireGravOrbAccess"
+rule = "SpringPlatforms & AbilityProgressiveRoll*3"
 
-[node name="Swamp Quill (3,9)" type="Sprite2D" parent="SwampNearCoastFeather" unique_id=1480007528 groups=["Locations"]]
-position = Vector2(-265, -10.999998)
+[node name="ToSwampFireGravOrbAccess2" parent="SwampNearCoastFeather" unique_id=1131381380 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.7607843, 1, 0, 1)
+position = Vector2(-298, -37.000015)
+rotation = -2.1762502
+scale = Vector2(0.50295717, 0.50295717)
+connects_to = "SwampCoastArmadilloWallRight"
+rule = "SpringPlatforms"
+
+[node name="ToSwampNearCoastArmadilloWall" parent="SwampNearCoastFeather" unique_id=1407091389 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.015686275, 1, 0, 1)
+position = Vector2(-280.00003, -37.000015)
+rotation = -0.98316383
+scale = Vector2(0.50295717, 0.50295717)
+connects_to = "SwampNearCoastArmadilloWall"
+rule = "SpringPlatforms"
+
+[node name="Swamp Quill (3,9)" type="Sprite2D" parent="SwampNearCoastFeather" unique_id=1480007528]
+position = Vector2(-246.00003, -6.0000005)
 scale = Vector2(0.5769231, 0.5769231)
 texture = ExtResource("9_xprck")
 script = ExtResource("8_xprck")
 location_name = "Swamp Quill (3,9)"
 location_id = 2012
-rule = "True"
+rule = "SpringPlatforms"
 metadata/_custom_type_script = "uid://we2471vk1xsa"
 
-[node name="SwampCoastArmadilloWall" type="Polygon2D" parent="." unique_id=252769259 groups=["Regions"]]
+[node name="SwampCoastArmadilloWallLeft" type="Polygon2D" parent="." unique_id=252769259 groups=["Regions"]]
 color = Color(1, 0.9183333, 0.01999998, 0.4862745)
-polygon = PackedVector2Array(-495, -6, -550, -6, -550, -67, -544, -72, -544, -86, -538, -92, -423, -92, -417, -86, -386, -86, -380, -80, -339, -80, -326, -67, -326, -53, -339, -53, -357, -35, -387, -35, -418, -65, -435, -65, -453, -47, -459, -47, -488, -18, -488, -12)
+polygon = PackedVector2Array(-495, -6, -550, -6, -550, -67, -544, -72, -544, -79, -442, -79, -422, -79, -422, -60, -442, -60, -453, -47, -459, -47, -488, -18, -488, -12)
 script = ExtResource("2_xulup")
 metadata/_custom_type_script = "uid://byfgifvau4wpi"
 
-[node name="SwampCoastArmadilloWallBroken" type="Sprite2D" parent="SwampCoastArmadilloWall" unique_id=400950435 groups=["Events"]]
-position = Vector2(-333, -61)
+[node name="SwampCoastArmadilloWallBrokenFromLeft" type="Sprite2D" parent="SwampCoastArmadilloWallLeft" unique_id=400950435 groups=["Events"]]
+position = Vector2(-435, -69)
 scale = Vector2(0.5833333, 0.5833333)
 texture = ExtResource("3_xd2u5")
 script = ExtResource("4_ajm5p")
 rule = "Armadillos"
 metadata/_custom_type_script = "uid://cq2udgef86y2m"
 
-[node name="ToCoastAboveBubbleLake" parent="SwampCoastArmadilloWall" unique_id=1734180705 instance=ExtResource("5_gp1x3")]
+[node name="ToCoastAboveBubbleLake" parent="SwampCoastArmadilloWallLeft" unique_id=1734180705 instance=ExtResource("5_gp1x3")]
 modulate = Color(0.39999986, 1, 0, 1)
 position = Vector2(-547, -7.999998)
 rotation = 1.5713099
 connects_to = "CoastAboveBubbleLake"
+rule = "True"
+
+[node name="SwampCoastArmadilloWallRight" type="Polygon2D" parent="." unique_id=1275331402 groups=["Regions"]]
+color = Color(0.7607843, 1, 0, 0.4862745)
+polygon = PackedVector2Array(-412, -79, -332, -79, -314, -60, -298, -60, -298, -36, -309, -36, -320, -48, -326, -48, -334, -48, -334, -54, -340, -60, -340, -66, -351, -66, -381, -35, -399, -35, -412, -49)
+script = ExtResource("2_xulup")
+metadata/_custom_type_script = "uid://byfgifvau4wpi"
+
+[node name="SwampCoastArmadilloWallBrokenFromRight" type="Sprite2D" parent="SwampCoastArmadilloWallRight" unique_id=1199973418 groups=["Events"]]
+position = Vector2(-397.75, -68)
+scale = Vector2(0.60416573, 0.625)
+texture = ExtResource("3_xd2u5")
+script = ExtResource("4_ajm5p")
+rule = "Armadillos | AbilityProgressiveRoll*3"
+metadata/_custom_type_script = "uid://cq2udgef86y2m"
+
+[node name="ToSwampCoastArmadilloWallLeft" parent="SwampCoastArmadilloWallRight" unique_id=1013945940 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.8715744, 0.8880948, 0.012421199, 1)
+position = Vector2(-417.00003, -69)
+rotation = 3.1417594
+scale = Vector2(0.59772116, 0.5352942)
+texture = ExtResource("6_xd2u5")
+connects_to = "CoastAboveBubbleLake"
+bidirectional = true
+rule = "SwampCoastArmadilloWallBrokenFromLeft | SwampCoastArmadilloWallBrokenFromRight"
+
+[node name="ToSwampNearCoastArmadilloWall" parent="SwampCoastArmadilloWallRight" unique_id=2135659687 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.015686275, 1, 0, 1)
+position = Vector2(-298.00003, -56)
+rotation = -0.03416592
+scale = Vector2(0.50295717, 0.50295717)
+connects_to = "SwampNearCoastArmadilloWall"
+rule = "AbilitySelfInfusion"
+
+[node name="ToSwampNearCoastFeather" parent="SwampCoastArmadilloWallRight" unique_id=784882894 instance=ExtResource("5_gp1x3")]
+modulate = Color(0.92156863, 0.08235294, 0.08235294, 1)
+position = Vector2(-276.00003, -45.999992)
+rotation = 2.0254772
+scale = Vector2(0.50295717, 0.50295717)
+connects_to = "SwampNearCoastFeather"
 rule = "True"
 
 [node name="SwampFireGravOrb" type="Polygon2D" parent="." unique_id=841934230 groups=["Regions"]]

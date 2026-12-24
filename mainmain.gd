@@ -100,7 +100,7 @@ func verify() -> bool:
 				all_locations.append(child.location_id)
 			if child is LogicalBase:
 				if child.todo:
-					push_error("%s: TODO '%s'" % [child.get_path(), child.editor_description if child.editor_description else "No reason provided."])
+					push_warning("%s: TODO '%s'" % [child.get_path(), child.editor_description if child.editor_description else "No reason provided."])
 					todos += 1
 					continue
 				
