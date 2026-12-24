@@ -179,6 +179,7 @@ z_index = 5
 position = Vector2(315, 270)
 points = PackedVector2Array(333, 480)
 width = 2.0
+default_color = Color(0, 1, 1, 1)
 
 [node name="IndicatorBox" type="PanelContainer" parent="PanelContainer/Map/Root" unique_id=1493096261]
 z_index = 10

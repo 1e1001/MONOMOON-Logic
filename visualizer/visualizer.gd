@@ -203,7 +203,15 @@ func resolved_rule_ast(rule: Dictionary) -> Array:
 			print("TODO resolve: ", rule)
 			return ["const", false]
 
-func path_rule(resolved: Array, nested: bool = false) -> void:
+func draw_arrowhead(line: Line2D) -> void:
+	if line.points.size() >= 2:
+		var arrow_tip = line.points[line.points.size() - 1]
+		var arrow_normal = (arrow_tip - line.points[line.points.size() - 2]).normalized()
+		line.add_point(arrow_tip + arrow_normal.rotated(TAU * 0.375) * 10)
+		line.add_point(arrow_tip)
+		line.add_point(arrow_tip + arrow_normal.rotated(TAU * -0.375) * 10)
+
+func path_rule(resolved: Array, arrow_target: Vector2, nested: bool = false) -> void:
 	var color = Color.GREEN if resolved[1] else Color.RED
 	match resolved[0]:
 		"const":
@@ -231,7 +239,7 @@ func path_rule(resolved: Array, nested: bool = false) -> void:
 					path_list.push_color(color)
 					path_list.add_text(" | ")
 					path_list.pop()
-				path_rule(term, true)
+				path_rule(term, arrow_target, true)
 				not_first = true
 			if nested:
 				path_list.push_color(color)
@@ -250,13 +258,27 @@ func path_rule(resolved: Array, nested: bool = false) -> void:
 					path_list.push_color(color)
 					path_list.add_text(" & ")
 					path_list.pop()
-				path_rule(term, true)
+				path_rule(term, arrow_target, true)
 				not_first = true
 			if nested:
 				path_list.push_color(color)
 				path_list.add_text(")")
 				path_list.pop()
-		"event", "item":
+		"event":
+			# this is a weird place to draw arrows but whatever
+			var line = Line2D.new()
+			line.width = 2
+			line.default_color = color
+			line.add_point(visuals["%s/%s" % [events[resolved[2]], resolved[2]]].full_map_position)
+			line.add_point(arrow_target)
+			draw_arrowhead(line)
+			map_arrow.add_child(line)
+			if not nested:
+				path_list.add_text(": ")
+			path_list.push_color(color)
+			path_list.add_text(resolved[2])
+			path_list.pop()
+		"item":
 			if not nested:
 				path_list.add_text(": ")
 			path_list.push_color(color)
@@ -350,6 +372,8 @@ func do_refresh() -> void:
 	# logical path
 	path_list.clear()
 	map_arrow.clear_points()
+	for node in map_arrow.get_children():
+		node.queue_free()
 	if selected_start != null:
 		path_list.add_text("From: %s" % selected_start)
 		path_list.newline()
@@ -357,6 +381,7 @@ func do_refresh() -> void:
 		var target = target_parts(selected_end)
 		var search_next_region = target[0]
 		var region_path = [search_next_region]
+		var last_region_point = null
 		while region_parents.get(search_next_region, "!") != "!":
 			search_next_region = region_parents[search_next_region]
 			region_path.append(search_next_region)
@@ -372,16 +397,23 @@ func do_refresh() -> void:
 			path_list.newline()
 			region_path.reverse()
 			for next_region in region_path:
-				map_arrow.add_point(visuals[next_region].center)
+				var connection_visual = visuals.get("%s>%s" % [at_region, next_region])
+				if connection_visual == null:
+					connection_visual = visuals.get("%s>%s" % [next_region, at_region])
+				last_region_point = visuals[next_region].center
+				# FIXME: does this always pass?
+				var path_point = connection_visual.full_map_position if connection_visual != null else last_region_point
+				map_arrow.add_point(path_point)
 				path_list.push_color(Color.CYAN)
 				path_list.add_text("-> ")
 				path_list.add_text(next_region)
 				path_list.pop()
-				path_rule(resolved_rule_ast(connections[at_region][next_region]))
+				path_rule(resolved_rule_ast(connections[at_region][next_region]), path_point)
 				path_list.newline()
 				at_region = next_region
 		if target.size() > 1:
-			map_arrow.add_point(visuals[selected_end].full_map_position)
+			var path_point = visuals[selected_end].full_map_position
+			map_arrow.add_point(path_point)
 			if target[1] == ">":
 				path_list.push_color(Color.CYAN)
 				path_list.add_text("-> ")
@@ -389,18 +421,15 @@ func do_refresh() -> void:
 				path_list.push_color(Color.MAGENTA)
 			path_list.add_text(target[2])
 			path_list.pop()
-			path_rule(resolved_rule_ast(connections[target[0]][target[2]] if target[1] == ">" else locations[target[0]][target[2]]))
+			path_rule(resolved_rule_ast(connections[target[0]][target[2]] if target[1] == ">" else locations[target[0]][target[2]]), path_point)
 			path_list.newline()
+		elif last_region_point != null:
+			map_arrow.add_point(last_region_point)
 		var visual = visuals.get(selected_end)
 		if visual is LogicalBase:
 			path_list.add_text("Raw rule: %s" % visual.rule)
 			path_list.newline()
-		if map_arrow.points.size() >= 2:
-			var arrow_tip = map_arrow.points[map_arrow.points.size() - 1]
-			var arrow_normal = (arrow_tip - map_arrow.points[map_arrow.points.size() - 2]).normalized()
-			map_arrow.add_point(arrow_tip + arrow_normal.rotated(TAU * 0.375) * 10)
-			map_arrow.add_point(arrow_tip)
-			map_arrow.add_point(arrow_tip + arrow_normal.rotated(TAU * -0.375) * 10)
+		draw_arrowhead(map_arrow)
 	else:
 		path_list.add_text("No target")
 	for region in locations:
