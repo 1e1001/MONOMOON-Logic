@@ -6,9 +6,8 @@ extends ScrollContainer
 @onready var indicator: RichTextLabel = $Root/IndicatorBox/Indicator
 @onready var indicator_box: PanelContainer = $Root/IndicatorBox
 
-var selected_start = null
-var selected_end = null
-signal selection_changed()
+signal selection_start(name)
+signal selection_end(name)
 
 var current_scale = 1
 var drag_root = null
@@ -79,12 +78,9 @@ func do_select() -> void:
 	if active_object is bool:
 		active_object = null
 	if active_region == last_clicked_region and last_clicked_timer < 0.5:
-		selected_start = active_region
-		print("start = ", selected_start)
+		selection_start.emit(active_region)
 	else:
-		selected_end = active_object
-		print("end = ", selected_end)
-	selection_changed.emit()
+		selection_end.emit(active_object)
 	last_clicked_region = active_region
 	last_clicked_timer = 0
 

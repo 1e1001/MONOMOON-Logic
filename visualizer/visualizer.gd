@@ -1,7 +1,9 @@
 extends HSplitContainer
 
 # path tab
-@onready var path_list: RichTextLabel = $Tabs/Path/Label
+@onready var path_list: RichTextLabel = $Tabs/Path
+# locations tab
+@onready var location_list: ItemList = $Tabs/Locations/ItemList
 # items tab
 @onready var items_grid: GridContainer = $Tabs/Items/GridContainer
 # config tab
@@ -12,6 +14,9 @@ extends HSplitContainer
 @onready var progressive_roll: CheckButton = $Tabs/Config/VBoxContainer/progressive_roll
 @onready var start_region: OptionButton = $Tabs/Config/VBoxContainer/start_region
 @onready var logic_filter: CheckButton = $Tabs/Config/VBoxContainer/LogicFilter
+@onready var event_filter: CheckButton = $Tabs/Config/VBoxContainer/EventFilter
+@onready var connection_filter: CheckButton = $Tabs/Config/VBoxContainer/ConnectionFilter
+@onready var checked_filter: CheckButton = $Tabs/Config/VBoxContainer/CheckedFilter
 # server tab
 @onready var ap_address: LineEdit = $Tabs/Server/VBoxContainer/Address
 @onready var ap_slot: LineEdit = $Tabs/Server/VBoxContainer/Slot
@@ -63,6 +68,8 @@ var spawnpoint_indices: Dictionary[String, int]
 var name_to_item: Dictionary[String, Item]
 
 var need_refresh = false
+var selected_start = null
+var selected_end = null
 
 # "constants"
 var visuals: Dictionary[String, Node2D]
@@ -71,7 +78,11 @@ var connections: Dictionary
 # dict[region, dict[name, rule]]
 var locations: Dictionary
 var events: Dictionary[String, String]
+var location_id_to_name: Dictionary[int, String]
+var location_name_to_path: Dictionary[String, String]
 
+var checked_locations: Dictionary[String, bool]
+var visible_locations: Dictionary[String, bool]
 var region_parents: Dictionary[String, String]
 var collected_events: Dictionary[String, bool]
 var incomplete_regions: Dictionary[String, bool]
@@ -283,16 +294,19 @@ func sweep_from(sweep_root: String) -> void:
 		for location in region_locations:
 			if test_rule(region_locations[location]):
 				visuals["%s/%s" % [region, location]].self_modulate = Color.WHITE
-				if events.has(location) and not collected_events.has(location):
-					print("found event ", location)
-					collected_events[location] = true
-					another_sphere = true
+				if events.has(location):
+					if not collected_events.has(location):
+						print("found event ", location)
+						collected_events[location] = true
+						another_sphere = true
+				elif not checked_locations.has(location):
+					visible_locations[location] = true
 			else:
 				incomplete_regions[region] = true
 		var region_connections = connections.get(region, {})
 		for target in region_connections:
+			var visual = visuals.get("%s>%s" % [region, target])
 			if test_rule(region_connections[target]):
-				var visual = visuals.get("%s>%s" % [region, target])
 				if visual != null:
 					visual.self_modulate = Color.WHITE
 				if not region_parents.has(target):
@@ -328,18 +342,19 @@ func do_refresh() -> void:
 	region_parents.clear()
 	collected_events.clear()
 	incomplete_regions.clear()
-	if map.selected_start != null:
-		sweep_from(map.selected_start)
+	visible_locations.clear()
+	if selected_start != null:
+		sweep_from(selected_start)
 	if not region_parents.has(start_region_name):
 		sweep_from(start_region_name)
 	# logical path
 	path_list.clear()
 	map_arrow.clear_points()
-	if map.selected_start != null:
-		path_list.add_text("From: %s" % map.selected_start)
+	if selected_start != null:
+		path_list.add_text("From: %s" % selected_start)
 		path_list.newline()
-	if map.selected_end != null:
-		var target = target_parts(map.selected_end)
+	if selected_end != null:
+		var target = target_parts(selected_end)
 		var search_next_region = target[0]
 		var region_path = [search_next_region]
 		while region_parents.get(search_next_region, "!") != "!":
@@ -366,7 +381,7 @@ func do_refresh() -> void:
 				path_list.newline()
 				at_region = next_region
 		if target.size() > 1:
-			map_arrow.add_point(visuals[map.selected_end].full_map_position)
+			map_arrow.add_point(visuals[selected_end].full_map_position)
 			if target[1] == ">":
 				path_list.push_color(Color.CYAN)
 				path_list.add_text("-> ")
@@ -376,7 +391,7 @@ func do_refresh() -> void:
 			path_list.pop()
 			path_rule(resolved_rule_ast(connections[target[0]][target[2]] if target[1] == ">" else locations[target[0]][target[2]]))
 			path_list.newline()
-		var visual = visuals.get(map.selected_end)
+		var visual = visuals.get(selected_end)
 		if visual is LogicalBase:
 			path_list.add_text("Raw rule: %s" % visual.rule)
 			path_list.newline()
@@ -388,6 +403,28 @@ func do_refresh() -> void:
 			map_arrow.add_point(arrow_tip + arrow_normal.rotated(TAU * -0.375) * 10)
 	else:
 		path_list.add_text("No target")
+	for region in locations:
+		var region_locations = locations[region]
+		for location in region_locations:
+			var visual = visuals["%s/%s" % [region, location]]
+			if events.has(location):
+				if event_filter.button_pressed:
+					visual.self_modulate = Color.TRANSPARENT
+			else:
+				if checked_filter.button_pressed and checked_locations.has(location):
+					visual.self_modulate = Color.TRANSPARENT
+	if connection_filter.button_pressed:
+		for region in connections:
+			var region_connections = connections[region]
+			for connection in region_connections:
+				var visual = visuals.get("%s>%s" % [region, connection])
+				if visual != null:
+					visual.self_modulate = Color.TRANSPARENT
+	location_list.clear()
+	var visible_locations_list = visible_locations.keys()
+	visible_locations_list.sort()
+	for location in visible_locations_list:
+		location_list.add_item(location)
 
 func refresh(_ignore = null) -> void:
 	need_refresh = true
@@ -430,6 +467,9 @@ func _ready() -> void:
 		var region = location.get_parent().name
 		locations.get_or_add(region, {})[location.location_name] = parser.parse(location.rule)
 		visuals["%s/%s" % [region, location.location_name]] = location
+		location_id_to_name[location.location_id] = location.location_name
+		#location_name_to_id[location.location_name] = location.location_id
+		location_name_to_path[location.location_name] = "%s/%s" % [region, location.location_name]
 	for event in get_tree().get_nodes_in_group("Events"):
 		var region = event.get_parent().name
 		locations.get_or_add(region, {})[event.name] = parser.parse(event.rule)
@@ -446,8 +486,22 @@ func _ready() -> void:
 	progressive_roll.toggled.connect(refresh)
 	start_region.item_selected.connect(refresh)
 	logic_filter.toggled.connect(refresh)
+	event_filter.toggled.connect(refresh)
+	connection_filter.toggled.connect(refresh)
+	checked_filter.toggled.connect(refresh)
 	
-	map.selection_changed.connect(refresh)
+	map.selection_start.connect(func(selection_name):
+		selected_start = selection_name
+		refresh()
+	)
+	map.selection_end.connect(func(selection_name):
+		selected_end = selection_name
+		refresh()
+	)
+	location_list.item_selected.connect(func(index):
+		selected_end = location_name_to_path[location_list.get_item_text(index)]
+		refresh()
+	)
 	
 	ap_connect.pressed.connect(func():
 		ap_status.text = "Connecting..."
@@ -472,6 +526,10 @@ func _ready() -> void:
 		ap_disconnect.visible = true
 		for item in item_boxes:
 			item_boxes[item].value = 0
+		checked_locations.clear()
+		for location in packet.checked_locations:
+			checked_locations[location_id_to_name[location]] = true
+		refresh()
 	)
 	ap.packet_received_items.connect(func(packet):
 		for item in packet.items:
@@ -479,6 +537,11 @@ func _ready() -> void:
 			print("got item ", item.item, " ", Item.find_key(item.item), " ", box)
 			if box != null:
 				box.value += 1
+		refresh()
+	)
+	ap.packet_room_update.connect(func(packet):
+		for location in packet.checked_locations:
+			checked_locations[location_id_to_name[location]] = true
 		refresh()
 	)
 	ap.packet_connection_refused.connect(func(packet):
